@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:25:04.592847+02:00",
+  "generated_at": "2026-12-12T23:54:38.863927+02:00",
   "sa_count": 453,
   "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
   "sa_top": [
@@ -15,6 +15,18 @@
         "News24"
       ],
       "published_at": "2026-12-12T18:05:29+02:00"
+    },
+    {
+      "headline": "LIVE | Premier League: Manchester City v Chelsea",
+      "link": "https://www.news24.com/test/live-champions-league-barcelona-v-manchester-city-20261207-1140",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Sport24",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T00:00:00+02:00"
     },
     {
       "headline": "EXPLAINER | Key logistics before the Carling Knockout final",
@@ -63,18 +75,7 @@
     },
     {
       "headline": "LIVE | Premier League: Liverpool v Leeds",
-      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-liverpool-v-leeds-20261212/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-12T00:00:00+02:00"
-    },
-    {
-      "headline": "LIVE | Premier League: Manchester City v Chelsea",
-      "link": "https://www.news24.com/test/live-champions-league-barcelona-v-manchester-city-20261207-1140",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-chelsea-v-liverpool-20261205-0596",
       "category": "politics",
       "community": false,
       "sources": [
@@ -195,18 +196,6 @@
         "News24"
       ],
       "published_at": "2026-12-08T11:54:25+02:00"
-    },
-    {
-      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-07T21:47+02:00"
     },
     {
       "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
@@ -518,6 +507,16 @@
       "headline": "Manhunt launched after woman killed in Gqeberha",
       "link": "https://www.ewn.co.za/2026/12/12/manhunt-launched-after-woman-killed-in-gqeberha",
       "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-12T00:00:00+02:00"
+    },
+    {
+      "headline": "How Thubelihle Banda went from fearing the surf to racing the world's best",
+      "link": "https://www.ewn.co.za/2026/12/12/how-thubelihle-banda-went-from-fearing-the-surf-to-racing-the-worlds-best",
+      "category": "world",
       "community": false,
       "sources": [
         "EWN"
