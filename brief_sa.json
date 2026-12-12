@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:54:33.523251+02:00",
+  "generated_at": "2026-12-12T21:24:50.207441+02:00",
   "sa_count": 452,
   "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
   "sa_top": [
@@ -29,15 +29,16 @@
       "published_at": "2026-12-12T10:42:20+02:00"
     },
     {
-      "headline": "Ngidi out of first Test against England with viral illness",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-12-ngidi-out-of-first-test-against-england-with-viral-illness/",
-      "category": "sport",
+      "headline": "LIVE | Premier League: Liverpool v Leeds",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-chelsea-v-liverpool-20261205-0596",
+      "category": "politics",
       "community": false,
       "sources": [
-        "TimesLIVE",
-        "News24"
+        "Sport24",
+        "News24",
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-12T09:00:13+02:00"
+      "published_at": "2026-12-12T00:00:00+02:00"
     },
     {
       "headline": "Joburg NPA head lays criminal charges against Batohi over Big 5 cartel claims",
@@ -73,17 +74,6 @@
       "published_at": "2026-12-12T00:00:00+02:00"
     },
     {
-      "headline": "LIVE | Premier League: Liverpool v Leeds",
-      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-liverpool-v-leeds-20261212/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-12T00:00:00+02:00"
-    },
-    {
       "headline": "LIVE | Premier League: Manchester City v Chelsea",
       "link": "https://www.news24.com/test/live-champions-league-barcelona-v-manchester-city-20261207-1140",
       "category": "politics",
@@ -93,6 +83,17 @@
         "News24"
       ],
       "published_at": "2026-12-12T00:00:00+02:00"
+    },
+    {
+      "headline": "Ngidi out of first Test against England with viral illness",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-12-ngidi-out-of-first-test-against-england-with-viral-illness/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-12T09:00:13+02:00"
     },
     {
       "headline": "Dirco fumes after Ethiopian diplomats \u2018bypass\u2019 it to engage Msunduzi over demolitions",
@@ -197,18 +198,6 @@
       "published_at": "2026-12-08T11:54:25+02:00"
     },
     {
-      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-07T21:47+02:00"
-    },
-    {
       "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
       "link": "https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/",
       "category": "business",
@@ -240,6 +229,16 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-12T10:51+02:00"
+    },
+    {
+      "headline": "Liverpool held goalless by Leeds, Brentford beat Fulham to go fourth",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-12-liverpool-held-goalless-by-leeds-brentford-beat-fulham-to-go-fourth/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T21:23:25+02:00"
     },
     {
       "headline": "Gutsy Proteas come within four wickets of unlikely Test win",
