@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:50:03.555905+02:00",
+  "generated_at": "2026-12-12T12:56:16.264834+02:00",
   "sa_count": 459,
   "hero_headline": "EXPLAINER | Key logistics before the Carling Knockout final",
   "sa_top": [
@@ -70,6 +70,26 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-10T21:40:40+02:00"
+    },
+    {
+      "headline": "Ramaphosa pitches SA as Africa\u2019s AI hub in talks with OpenAI\u2019s Sam Altman",
+      "link": "https://www.news24.com/southafrica/news/ramaphosa-pitches-sa-as-africas-ai-hub-in-talks-with-openais-sam-altman-20261212/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-12T10:51:10.005Z"
+    },
+    {
+      "headline": "Rooftop solar: Nersa hits back at outcry over registration rules",
+      "link": "https://www.news24.com/business/rooftop-solar-nersa-hits-back-at-outcry-over-registration-rules-20261212/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-12T10:13:46.133Z"
     },
     {
       "headline": "Money Questions? Answered | How will the end of JIBAR affect my SA Home Loans contract?",
@@ -497,26 +517,6 @@
     {
       "headline": "Buffalo City mayor Princess Faku brushes off calls for her removal",
       "link": "https://www.news24.com/southafrica/news/buffalo-city-mayor-princess-faku-brushes-off-calls-for-her-removal-20261212/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-12T00:00:00+02:00"
-    },
-    {
-      "headline": "The Weekender | AI hubs at the coalface... and a festive chocolate slaboratory taste test",
-      "link": "https://www.news24.com/weekender/the-weekender-ai-hubs-at-the-coalface-and-a-festive-chocolate-slaboratory-taste-test-20261212/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-12T00:00:00+02:00"
-    },
-    {
-      "headline": "Rustenburg coalition cracks as snubbed parties plot to oust ANC mayor",
-      "link": "https://www.news24.com/politics/rustenburg-coalition-cracks-as-snubbed-parties-plot-to-oust-anc-mayor-20261212/",
       "category": "politics",
       "community": false,
       "sources": [
