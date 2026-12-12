@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T16:44:25.218714+02:00",
-  "sa_count": 453,
+  "generated_at": "2026-12-12T16:56:28.681851+02:00",
+  "sa_count": 452,
   "hero_headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
   "sa_top": [
     {
@@ -15,6 +15,18 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-12T11:42:56.808Z"
+    },
+    {
+      "headline": "LIVE | Premier League: Liverpool v Leeds",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-chelsea-v-liverpool-20261205-0596",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Sport24",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T00:00:00+02:00"
     },
     {
       "headline": "Ngidi out of first Test against England with viral illness",
@@ -230,6 +242,26 @@
       "published_at": "2026-12-12T05:00:00+02:00"
     },
     {
+      "headline": "MY BRILLIANT CAREER | I\u2019ve never stopped having a dream",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-12-my-brilliant-career-ive-never-stopped-having-a-dream/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T05:00:00+02:00"
+    },
+    {
+      "headline": "How to be a better leader in 2027",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-12-how-to-be-a-better-leader-in-2027/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T05:00:00+02:00"
+    },
+    {
       "headline": "Pakistan PM sends condolences after militants killed two South Africans",
       "link": "https://www.ewn.co.za/2026/12/06/two-south-africans-killed-in-terror-attack-on-pakistans-reko-diq-mining-project",
       "category": "crime",
@@ -276,18 +308,6 @@
         "News24"
       ],
       "published_at": "2026-12-07T10:59:04+02:00"
-    },
-    {
-      "headline": "South Africa's Transnet declares force\u00a0majeure after cybersecurity incident",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-06T21:42+02:00"
     },
     {
       "headline": "Madlanga Commission: 53-year-old man accused of disrupting hearings appears in court",
@@ -502,26 +522,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-11T21:18:44+02:00"
-    },
-    {
-      "headline": "Poacher jailed for 55 years for killing rhino on KZN farm",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-11-poacher-jailed-for-55-years-for-killing-rhino-on-kzn-farm/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-11T20:33:27+02:00"
-    },
-    {
-      "headline": "Commuters head home from Joburg in numbers as festive season rush begins",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-11-commuters-head-home-from-joburg-in-numbers-as-festive-season-rush-begins/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-11T17:09:24+02:00"
     }
   ]
 }
