@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T12:27:20.675282+02:00",
-  "sa_count": 463,
+  "generated_at": "2026-12-12T12:42:30.806119+02:00",
+  "sa_count": 459,
   "hero_headline": "EXPLAINER | Key logistics before the Carling Knockout final",
   "sa_top": [
     {
@@ -39,6 +39,17 @@
       "published_at": "2026-12-12T09:00:13+02:00"
     },
     {
+      "headline": "Manhunt after wife of slain UDM councillor Luxolo Namette gunned down in Gqeberha",
+      "link": "https://www.ewn.co.za/2026/12/12/widow-of-murdered-udm-councillor-killed-in-gqeberha",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-12T00:00:00+02:00"
+    },
+    {
       "headline": "Chiefs and Pirates clash in mega Knockout Cup final",
       "link": "https://www.dailymaverick.co.za/article/2026-12-11-chiefs-and-pirates-clash-in-mega-knockout-cup-final/",
       "category": "sport",
@@ -59,6 +70,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-10T21:40:40+02:00"
+    },
+    {
+      "headline": "Money Questions? Answered | How will the end of JIBAR affect my SA Home Loans contract?",
+      "link": "https://www.news24.com/business/money-questions-answered-how-will-the-end-of-jibar-affect-my-sa-home-loans-contract-20261212/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Fin24"
+      ],
+      "published_at": "2026-12-12T10:00:00Z"
     },
     {
       "headline": "Transnet in court over supplier blacklist row",
@@ -201,6 +222,18 @@
         "News24"
       ],
       "published_at": "2026-12-08T11:54:25+02:00"
+    },
+    {
+      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-07T21:47+02:00"
     },
     {
       "headline": "Tesla, SpaceX call off merger talks over valuation deadlock",
@@ -462,16 +495,6 @@
       "published_at": "2026-12-11T15:12:15+02:00"
     },
     {
-      "headline": "Nissan\u2019s $1.4bn investment to boost US hybrid production",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-11-nissans-14bn-investment-to-boost-us-hybrid-production/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-11T12:30:30+02:00"
-    },
-    {
       "headline": "Buffalo City mayor Princess Faku brushes off calls for her removal",
       "link": "https://www.news24.com/southafrica/news/buffalo-city-mayor-princess-faku-brushes-off-calls-for-her-removal-20261212/",
       "category": "politics",
@@ -495,26 +518,6 @@
       "headline": "Rustenburg coalition cracks as snubbed parties plot to oust ANC mayor",
       "link": "https://www.news24.com/politics/rustenburg-coalition-cracks-as-snubbed-parties-plot-to-oust-anc-mayor-20261212/",
       "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-12T00:00:00+02:00"
-    },
-    {
-      "headline": "Viral \u2018drugged business card\u2019 warning resurfaces in South Africa after 18 years",
-      "link": "https://www.news24.com/southafrica/debunking/viral-drugged-business-card-warning-resurfaces-in-south-africa-after-18-years-20261212/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-12T00:00:00+02:00"
-    },
-    {
-      "headline": "Treasury blasts new fleet contractor, govt depts in fracas over late payments, ambulances and cop cars",
-      "link": "https://www.news24.com/business/companies/treasury-blasts-new-fleet-contractor-govt-depts-in-fracas-over-late-payments-ambulances-and-cop-cars-20261212/",
-      "category": "business",
       "community": false,
       "sources": [
         "News24"
