@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T16:56:28.681851+02:00",
-  "sa_count": 452,
+  "generated_at": "2026-12-12T17:25:15.615158+02:00",
+  "sa_count": 451,
   "hero_headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
   "sa_top": [
     {
@@ -10,7 +10,6 @@
       "community": false,
       "sources": [
         "Daily Maverick",
-        "Diamond Fields Advertiser",
         "News24",
         "TimesLIVE"
       ],
@@ -29,6 +28,17 @@
       "published_at": "2026-12-12T00:00:00+02:00"
     },
     {
+      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
+      "link": "https://dfa.co.za/sport/2026-12-08-orlando-pirates-and-kaizer-chiefs-set-for-carling-knockout-cup-final-showdown-in-durban/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Diamond Fields Advertiser",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T14:39:00+02:00"
+    },
+    {
       "headline": "Ngidi out of first Test against England with viral illness",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-12-ngidi-out-of-first-test-against-england-with-viral-illness/",
       "category": "sport",
@@ -38,6 +48,17 @@
         "News24"
       ],
       "published_at": "2026-12-12T09:00:13+02:00"
+    },
+    {
+      "headline": "Joburg NPA head lays criminal charges against Batohi over Big 5 cartel claims",
+      "link": "https://www.ewn.co.za/2026/12/12/chauke-files-criminal-complaint-against-batohi",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-12T02:00:00Z"
     },
     {
       "headline": "Signed \u2018Ouman\u2019: SA father\u2019s farewell to son killed in Pakistan mine attack",
@@ -60,6 +81,16 @@
         "News24"
       ],
       "published_at": "2026-12-12T00:00:00+02:00"
+    },
+    {
+      "headline": "Mashaba hits back at Zille over \u2018tantrums\u2019 as name-badge row eclipses Joburg\u2019s cash crisis",
+      "link": "https://www.news24.com/politics/mashaba-hits-back-at-zille-over-tantrums-as-name-badge-row-eclipses-joburgs-cash-crisis-20261212/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-12T14:55:19.367Z"
     },
     {
       "headline": "We\u2019re not winning the war on violence against children",
@@ -130,6 +161,136 @@
         "Fin24"
       ],
       "published_at": "2026-12-12T10:00:00Z"
+    },
+    {
+      "headline": "Pakistan PM sends condolences after militants killed two South Africans",
+      "link": "https://www.ewn.co.za/2026/12/06/two-south-africans-killed-in-terror-attack-on-pakistans-reko-diq-mining-project",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-08T11:54:25+02:00"
+    },
+    {
+      "headline": "Tesla, SpaceX call off merger talks over valuation deadlock",
+      "link": "https://www.news24.com/business/tech/tesla-spacex-call-off-merger-talks-over-valuation-deadlock-20261207-0769",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Fin24",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-07T14:53:19+02:00"
+    },
+    {
+      "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "Fin24",
+        "News24"
+      ],
+      "published_at": "2026-12-07T10:59:04+02:00"
+    },
+    {
+      "headline": "Madlanga Commission: 53-year-old man accused of disrupting hearings appears in court",
+      "link": "https://www.ewn.co.za/2026/12/10/madlanga-commission-53-year-old-man-accused-of-disrupting-hearings-appears-in-court",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-10T00:00:00+02:00"
+    },
+    {
+      "headline": "SA\u2019s Agoa standoff circles back to Obama-era chicken and pork dispute",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-12-sas-agoa-standoff-circles-back-to-obama-era-chicken-and-pork-dispute/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-12T10:51+02:00"
+    },
+    {
+      "headline": "How to fix SA\u2019s hung councils without endless coalition brinkmanship",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-12-how-to-fix-sas-hung-councils-without-endless-coalition-brinkmanship/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-12T08:00+02:00"
+    },
+    {
+      "headline": "Diplomatic deadlocks, children\u2019s rights and the constitutional cost of government inaction",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-12-diplomatic-deadlocks-childrens-rights-and-the-constitutional-cost-of-government-inaction/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-12T08:00+02:00"
+    },
+    {
+      "headline": "Stewards reject McLaren F1 appeal bid, Red Bull stay third in 2026 championship",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-12-stewards-reject-mclaren-f1-appeal-bid-red-bull-stay-third-in-2026-championship/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T12:59:47+02:00"
+    },
+    {
+      "headline": "Sundowns not afraid of anyone, says Sales before Palmeiras match",
+      "link": "https://www.timeslive.co.za/sport/2026-12-12-sundowns-not-afraid-of-anyone-says-sales-before-palmeiras-match/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T09:57:51+02:00"
+    },
+    {
+      "headline": "Anthony Joshua outpoints Tyson Fury in boring fight that has crowd booing",
+      "link": "https://www.timeslive.co.za/sport/2026-12-12-anthony-joshua-outpoints-tyson-fury-in-boring-fight-that-has-crowd-booing/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T05:31:56+02:00"
+    },
+    {
+      "headline": "Cricket SA puts more tickets on sale for Newlands Proteas-England Test",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-06-promise-of-more-tickets-for-newlands-test-after-public-outcry/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-08T10:55:52+02:00"
+    },
+    {
+      "headline": "Bafana mahungela gets life sentence for kirsten kluyts murder",
+      "link": "https://www.ewn.co.za/bafana-mahungela-gets-life-sentence-for-kirsten-kluyts-murder/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-10T12:02:48.070792+02:00"
     },
     {
       "headline": "Transnet in court over supplier blacklist row",
@@ -260,168 +421,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-12T05:00:00+02:00"
-    },
-    {
-      "headline": "Pakistan PM sends condolences after militants killed two South Africans",
-      "link": "https://www.ewn.co.za/2026/12/06/two-south-africans-killed-in-terror-attack-on-pakistans-reko-diq-mining-project",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-08T11:54:25+02:00"
-    },
-    {
-      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-07T21:47+02:00"
-    },
-    {
-      "headline": "Tesla, SpaceX call off merger talks over valuation deadlock",
-      "link": "https://www.news24.com/business/tech/tesla-spacex-call-off-merger-talks-over-valuation-deadlock-20261207-0769",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "Fin24",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-07T14:53:19+02:00"
-    },
-    {
-      "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "Fin24",
-        "News24"
-      ],
-      "published_at": "2026-12-07T10:59:04+02:00"
-    },
-    {
-      "headline": "Madlanga Commission: 53-year-old man accused of disrupting hearings appears in court",
-      "link": "https://www.ewn.co.za/2026/12/10/madlanga-commission-53-year-old-man-accused-of-disrupting-hearings-appears-in-court",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-10T00:00:00+02:00"
-    },
-    {
-      "headline": "SA\u2019s Agoa standoff circles back to Obama-era chicken and pork dispute",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-12-sas-agoa-standoff-circles-back-to-obama-era-chicken-and-pork-dispute/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-12T10:51+02:00"
-    },
-    {
-      "headline": "How to fix SA\u2019s hung councils without endless coalition brinkmanship",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-12-how-to-fix-sas-hung-councils-without-endless-coalition-brinkmanship/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-12T08:00+02:00"
-    },
-    {
-      "headline": "Diplomatic deadlocks, children\u2019s rights and the constitutional cost of government inaction",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-12-diplomatic-deadlocks-childrens-rights-and-the-constitutional-cost-of-government-inaction/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-12T08:00+02:00"
-    },
-    {
-      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-12-makhaula-returns-in-pirates-surprise-for-durban-final-against-chiefs/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-12T14:39:00+02:00"
-    },
-    {
-      "headline": "Stewards reject McLaren F1 appeal bid, Red Bull stay third in 2026 championship",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-12-stewards-reject-mclaren-f1-appeal-bid-red-bull-stay-third-in-2026-championship/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-12T12:59:47+02:00"
-    },
-    {
-      "headline": "Sundowns not afraid of anyone, says Sales before Palmeiras match",
-      "link": "https://www.timeslive.co.za/sport/2026-12-12-sundowns-not-afraid-of-anyone-says-sales-before-palmeiras-match/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-12T09:57:51+02:00"
-    },
-    {
-      "headline": "Anthony Joshua outpoints Tyson Fury in boring fight that has crowd booing",
-      "link": "https://www.timeslive.co.za/sport/2026-12-12-anthony-joshua-outpoints-tyson-fury-in-boring-fight-that-has-crowd-booing/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-12T05:31:56+02:00"
-    },
-    {
-      "headline": "Cricket SA puts more tickets on sale for Newlands Proteas-England Test",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-06-promise-of-more-tickets-for-newlands-test-after-public-outcry/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-08T10:55:52+02:00"
-    },
-    {
-      "headline": "Bafana mahungela gets life sentence for kirsten kluyts murder",
-      "link": "https://www.ewn.co.za/bafana-mahungela-gets-life-sentence-for-kirsten-kluyts-murder/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-10T12:02:48.070792+02:00"
-    },
-    {
-      "headline": "Joburg NPA head lays criminal charges against Batohi over Big 5 cartel claims",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/joburg-npa-head-lays-criminal-charges-against-batohi-over-big-5-cartel-claims-20261212/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-12T02:00:00Z"
     },
     {
       "headline": "Growth-hungry Airlink ends FlySafair\u2019s solo party at Lanseria",
