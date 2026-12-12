@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T19:24:54.694854+02:00",
-  "sa_count": 451,
+  "generated_at": "2026-12-12T19:54:49.047127+02:00",
+  "sa_count": 452,
   "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
   "sa_top": [
     {
@@ -29,8 +29,8 @@
       "published_at": "2026-12-12T10:42:20+02:00"
     },
     {
-      "headline": "LIVE | Premier League: Liverpool v Leeds",
-      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-chelsea-v-liverpool-20261205-0596",
+      "headline": "LIVE | Premier League: Manchester City v Chelsea",
+      "link": "https://www.news24.com/test/live-champions-league-barcelona-v-manchester-city-20261207-1140",
       "category": "politics",
       "community": false,
       "sources": [
@@ -80,17 +80,6 @@
       "community": false,
       "sources": [
         "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-12T00:00:00+02:00"
-    },
-    {
-      "headline": "LIVE | Premier League: Manchester City v Chelsea",
-      "link": "https://www.news24.com/test/live-champions-league-barcelona-v-manchester-city-20261207-1140",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Sport24",
         "News24"
       ],
       "published_at": "2026-12-12T00:00:00+02:00"
@@ -249,6 +238,26 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-12T08:00+02:00"
+    },
+    {
+      "headline": "Gutsy Proteas come within four wickets of unlikely Test win",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-12-gutsy-proteas-come-within-four-wickets-of-unlikely-test-win/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T19:33:06+02:00"
+    },
+    {
+      "headline": "BBK UNPLUGGED | Ride on, Rulani, ride on",
+      "link": "https://www.timeslive.co.za/sport/2026-12-12-bbk-unplugged-ride-on-rulani-ride-on/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T19:14:58+02:00"
     },
     {
       "headline": "KEO UNCUT | Maiden Nations Championship a triumph for rugby",
@@ -507,16 +516,6 @@
       "headline": "Manhunt launched after woman killed in Gqeberha",
       "link": "https://www.ewn.co.za/2026/12/12/manhunt-launched-after-woman-killed-in-gqeberha",
       "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-12T00:00:00+02:00"
-    },
-    {
-      "headline": "How Thubelihle Banda went from fearing the surf to racing the world's best",
-      "link": "https://www.ewn.co.za/2026/12/12/how-thubelihle-banda-went-from-fearing-the-surf-to-racing-the-worlds-best",
-      "category": "world",
       "community": false,
       "sources": [
         "EWN"
