@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:42:30.806119+02:00",
+  "generated_at": "2026-12-12T12:50:03.555905+02:00",
   "sa_count": 459,
   "hero_headline": "EXPLAINER | Key logistics before the Carling Knockout final",
   "sa_top": [
@@ -224,18 +224,6 @@
       "published_at": "2026-12-08T11:54:25+02:00"
     },
     {
-      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-07T21:47+02:00"
-    },
-    {
       "headline": "Tesla, SpaceX call off merger talks over valuation deadlock",
       "link": "https://www.news24.com/business/tech/tesla-spacex-call-off-merger-talks-over-valuation-deadlock-20261207-0769",
       "category": "tech",
@@ -258,6 +246,18 @@
         "News24"
       ],
       "published_at": "2026-12-07T10:59:04+02:00"
+    },
+    {
+      "headline": "South Africa's Transnet declares force\u00a0majeure after cybersecurity incident",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-06T21:42+02:00"
     },
     {
       "headline": "New emfuleni mayor expected to announce his mayoral committee",
