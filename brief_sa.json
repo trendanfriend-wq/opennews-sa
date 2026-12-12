@@ -1,20 +1,32 @@
 {
-  "generated_at": "2026-12-12T17:54:35.156792+02:00",
-  "sa_count": 451,
-  "hero_headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
+  "generated_at": "2026-12-12T18:25:17.538554+02:00",
+  "sa_count": 450,
+  "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
   "sa_top": [
     {
-      "headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-11-chiefs-and-pirates-clash-in-mega-knockout-cup-final/",
+      "headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
+      "link": "https://www.ewn.co.za/2026/12/12/orlando-pirates-retain-carling-knockout-cup-after-3-1-soweto-derby-victory-over-kaizer-chiefs",
       "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick",
+        "EWN",
         "Diamond Fields Advertiser",
-        "News24",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-12T18:05:29+02:00"
+    },
+    {
+      "headline": "EXPLAINER | Key logistics before the Carling Knockout final",
+      "link": "https://dfa.co.za/sport/2026-12-11-soweto-derby-ten-players-who-could-shape-the-carling-knockout-final/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Diamond Fields Advertiser",
+        "EWN",
         "TimesLIVE"
       ],
-      "published_at": "2026-12-12T11:42:56.808Z"
+      "published_at": "2026-12-12T10:42:20+02:00"
     },
     {
       "headline": "LIVE | Premier League: Liverpool v Leeds",
@@ -27,17 +39,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-12T00:00:00+02:00"
-    },
-    {
-      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
-      "link": "https://dfa.co.za/sport/2026-12-08-orlando-pirates-and-kaizer-chiefs-set-for-carling-knockout-cup-final-showdown-in-durban/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Diamond Fields Advertiser",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-12T14:39:00+02:00"
     },
     {
       "headline": "Ngidi out of first Test against England with viral illness",
@@ -239,6 +240,16 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-12T08:00+02:00"
+    },
+    {
+      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-12-makhaula-returns-in-pirates-surprise-for-durban-final-against-chiefs/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T14:39:00+02:00"
     },
     {
       "headline": "Stewards reject McLaren F1 appeal bid, Red Bull stay third in 2026 championship",
@@ -512,16 +523,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-11T21:18:44+02:00"
-    },
-    {
-      "headline": "Poacher jailed for 55 years for killing rhino on KZN farm",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-11-poacher-jailed-for-55-years-for-killing-rhino-on-kzn-farm/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-11T20:33:27+02:00"
     }
   ]
 }
