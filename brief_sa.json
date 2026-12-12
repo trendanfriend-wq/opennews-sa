@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T00:24:34.153030+02:00",
-  "sa_count": 457,
+  "generated_at": "2026-12-13T00:54:35.923657+02:00",
+  "sa_count": 456,
   "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
   "sa_top": [
     {
@@ -372,6 +372,18 @@
       "published_at": "2026-12-08T11:54:25+02:00"
     },
     {
+      "headline": "Tesla, SpaceX call off merger talks over valuation deadlock",
+      "link": "https://www.news24.com/business/tech/tesla-spacex-call-off-merger-talks-over-valuation-deadlock-20261207-0769",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Fin24",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-07T14:53:19+02:00"
+    },
+    {
       "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
       "link": "https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/",
       "category": "business",
@@ -382,6 +394,18 @@
         "News24"
       ],
       "published_at": "2026-12-07T10:59:04+02:00"
+    },
+    {
+      "headline": "South Africa's Transnet declares force\u00a0majeure after cybersecurity incident",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-06T21:42+02:00"
     },
     {
       "headline": "LETTERS | GNU must fix the school sports gap",
@@ -492,26 +516,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-12T18:24:31+02:00"
-    },
-    {
-      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-12-makhaula-returns-in-pirates-surprise-for-durban-final-against-chiefs/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-12T14:39:00+02:00"
-    },
-    {
-      "headline": "Stewards reject McLaren F1 appeal bid, Red Bull stay third in 2026 championship",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-12-stewards-reject-mclaren-f1-appeal-bid-red-bull-stay-third-in-2026-championship/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-12T12:59:47+02:00"
     }
   ]
 }
