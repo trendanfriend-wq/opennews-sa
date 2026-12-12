@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:24:50.207441+02:00",
+  "generated_at": "2026-12-12T21:54:34.610555+02:00",
   "sa_count": 452,
   "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
   "sa_top": [
@@ -24,21 +24,21 @@
       "sources": [
         "Diamond Fields Advertiser",
         "EWN",
-        "TimesLIVE"
+        "TimesLIVE",
+        "News24"
       ],
       "published_at": "2026-12-12T10:42:20+02:00"
     },
     {
-      "headline": "LIVE | Premier League: Liverpool v Leeds",
-      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-chelsea-v-liverpool-20261205-0596",
-      "category": "politics",
+      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
+      "link": "https://dfa.co.za/sport/2026-12-08-orlando-pirates-and-kaizer-chiefs-set-for-carling-knockout-cup-final-showdown-in-durban/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Sport24",
-        "News24",
+        "Diamond Fields Advertiser",
         "TimesLIVE"
       ],
-      "published_at": "2026-12-12T00:00:00+02:00"
+      "published_at": "2026-12-12T14:39:00+02:00"
     },
     {
       "headline": "Joburg NPA head lays criminal charges against Batohi over Big 5 cartel claims",
@@ -70,6 +70,17 @@
       "sources": [
         "EWN",
         "News24"
+      ],
+      "published_at": "2026-12-12T00:00:00+02:00"
+    },
+    {
+      "headline": "LIVE | Premier League: Liverpool v Leeds",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-liverpool-v-leeds-20261212/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24",
+        "TimesLIVE"
       ],
       "published_at": "2026-12-12T00:00:00+02:00"
     },
@@ -279,16 +290,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-12T18:24:31+02:00"
-    },
-    {
-      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-12-makhaula-returns-in-pirates-surprise-for-durban-final-against-chiefs/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-12T14:39:00+02:00"
     },
     {
       "headline": "Stewards reject McLaren F1 appeal bid, Red Bull stay third in 2026 championship",
