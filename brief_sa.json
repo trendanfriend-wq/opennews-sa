@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T10:20:55.281490+02:00",
-  "sa_count": 467,
+  "generated_at": "2026-12-12T10:24:32.474947+02:00",
+  "sa_count": 466,
   "hero_headline": "Signed \u2018Ouman\u2019: SA father\u2019s farewell to son killed in Pakistan mine attack",
   "sa_top": [
     {
@@ -13,6 +13,17 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-12T02:00:00Z"
+    },
+    {
+      "headline": "Ngidi out of first Test against England with viral illness",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-12-ngidi-out-of-first-test-against-england-with-viral-illness/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-12T09:00:13+02:00"
     },
     {
       "headline": "Chiefs and Pirates clash in mega Knockout Cup final",
@@ -231,6 +242,18 @@
       "published_at": "2026-12-08T11:54:25+02:00"
     },
     {
+      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-07T21:47+02:00"
+    },
+    {
       "headline": "Tesla, SpaceX call off merger talks over valuation deadlock",
       "link": "https://www.news24.com/business/tech/tesla-spacex-call-off-merger-talks-over-valuation-deadlock-20261207-0769",
       "category": "tech",
@@ -386,14 +409,24 @@
       "published_at": "2026-12-12T00:00:00+02:00"
     },
     {
-      "headline": "Ngidi out of first Test against England with viral illness",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-12-ngidi-out-of-first-test-against-england-with-viral-illness/",
+      "headline": "Joshua outpoints Fury to win underwhelming heavyweight \u2018Battle of Britain\u2019",
+      "link": "https://www.news24.com/sport/joshua-outpoints-fury-to-win-underwhelming-heavyweight-battle-of-britain-20261212/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-12T00:00:00+02:00"
+    },
+    {
+      "headline": "Sundowns not afraid of anyone, says Sales before Palmeiras match",
+      "link": "https://www.timeslive.co.za/sport/2026-12-12-sundowns-not-afraid-of-anyone-says-sales-before-palmeiras-match/",
       "category": "sport",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-12T09:00:13+02:00"
+      "published_at": "2026-12-12T09:57:51+02:00"
     },
     {
       "headline": "Anthony Joshua outpoints Tyson Fury in boring fight that has crowd booing",
@@ -486,36 +519,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-11T15:15:28+02:00"
-    },
-    {
-      "headline": "Eastern Cape entrepreneurs turn nature into business opportunities",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-11-eastern-cape-entrepreneurs-turn-nature-into-business-opportunities/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-11T15:12:15+02:00"
-    },
-    {
-      "headline": "Nissan\u2019s $1.4bn investment to boost US hybrid production",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-11-nissans-14bn-investment-to-boost-us-hybrid-production/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-11T12:30:30+02:00"
-    },
-    {
-      "headline": "Lerutla hits Cyan Boujee with cease and desist order, she retracts claims",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-11-lerutla-hits-cyan-boujee-with-cease-and-desist-order-she-retracts-claims/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-11T11:57:31+02:00"
     }
   ]
 }
