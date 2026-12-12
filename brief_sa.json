@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T15:08:42.993740+02:00",
-  "sa_count": 462,
+  "generated_at": "2026-12-12T15:42:50.400921+02:00",
+  "sa_count": 453,
   "hero_headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
   "sa_top": [
     {
@@ -28,6 +28,17 @@
       "published_at": "2026-12-12T02:00:00Z"
     },
     {
+      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
+      "link": "https://dfa.co.za/sport/2026-12-08-orlando-pirates-and-kaizer-chiefs-set-for-carling-knockout-cup-final-showdown-in-durban/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Diamond Fields Advertiser",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T14:39:00+02:00"
+    },
+    {
       "headline": "Ngidi out of first Test against England with viral illness",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-12-ngidi-out-of-first-test-against-england-with-viral-illness/",
       "category": "sport",
@@ -48,17 +59,6 @@
         "News24"
       ],
       "published_at": "2026-12-12T00:00:00+02:00"
-    },
-    {
-      "headline": "Nobel laureate Navi Pillay criticises Infantino and Fifa governance",
-      "link": "https://www.ewn.co.za/2026/12/10/nobel-peace-laureate-navi-pillay-warns-of-eroding-global-rule-of-law",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-10T21:40:40+02:00"
     },
     {
       "headline": "We\u2019re not winning the war on violence against children",
@@ -89,6 +89,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-12T13:26:06+02:00"
+    },
+    {
+      "headline": "Whistleblower report triggers pause in R300m UIF call centre tender",
+      "link": "https://www.news24.com/politics/whistleblower-report-triggers-pause-in-r300m-uif-call-centre-tender-20261212/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-12T12:49:28.879Z"
     },
     {
       "headline": "Ramaphosa pitches SA as Africa\u2019s AI hub in talks with OpenAI\u2019s Sam Altman",
@@ -263,6 +273,18 @@
       "published_at": "2026-12-08T11:54:25+02:00"
     },
     {
+      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-07T21:47+02:00"
+    },
+    {
       "headline": "Tesla, SpaceX call off merger talks over valuation deadlock",
       "link": "https://www.news24.com/business/tech/tesla-spacex-call-off-merger-talks-over-valuation-deadlock-20261207-0769",
       "category": "tech",
@@ -285,17 +307,6 @@
         "News24"
       ],
       "published_at": "2026-12-07T10:59:04+02:00"
-    },
-    {
-      "headline": "New emfuleni mayor expected to announce his mayoral committee",
-      "link": "https://www.ewn.co.za/new-emfuleni-mayor-expected-to-announce-his-mayoral-committee/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-10T12:02:48.070792+02:00"
     },
     {
       "headline": "Madlanga Commission: 53-year-old man accused of disrupting hearings appears in court",
@@ -462,6 +473,16 @@
       "published_at": "2026-12-12T00:00:00+02:00"
     },
     {
+      "headline": "Ntshavheni proposes security vetting for Members of Parliament and judiciary",
+      "link": "https://www.ewn.co.za/2026/12/12/ntshavheni-proposes-security-vetting-for-members-of-parliament-and-judiciary",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-12T00:00:00+02:00"
+    },
+    {
       "headline": "SIU to oppose Maumela trust bid to lift asset freeze",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-11-siu-to-oppose-maumela-trust-bid-to-lift-asset-freeze/",
       "category": "news",
@@ -500,26 +521,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-11T15:49:43+02:00"
-    },
-    {
-      "headline": "12-year-old boy drowns in open trench in Soweto",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-11-12-year-old-boy-drowns-in-open-trench-in-soweto/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-11T15:41:04+02:00"
-    },
-    {
-      "headline": "Takealot and Shoprite post record Black Friday sales",
-      "link": "https://www.timeslive.co.za/news/2026-12-11-takealot-and-shoprite-post-record-black-friday-sales/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-11T15:37:29+02:00"
     }
   ]
 }
