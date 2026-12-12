@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:25:00.870433+02:00",
+  "generated_at": "2026-12-12T16:39:39.701222+02:00",
   "sa_count": 453,
   "hero_headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
   "sa_top": [
@@ -10,21 +10,11 @@
       "community": false,
       "sources": [
         "Daily Maverick",
+        "Diamond Fields Advertiser",
         "News24",
         "TimesLIVE"
       ],
       "published_at": "2026-12-12T11:42:56.808Z"
-    },
-    {
-      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
-      "link": "https://dfa.co.za/sport/2026-12-08-orlando-pirates-and-kaizer-chiefs-set-for-carling-knockout-cup-final-showdown-in-durban/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Diamond Fields Advertiser",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-12T14:39:00+02:00"
     },
     {
       "headline": "Ngidi out of first Test against England with viral illness",
@@ -252,6 +242,18 @@
       "published_at": "2026-12-08T11:54:25+02:00"
     },
     {
+      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-07T21:47+02:00"
+    },
+    {
       "headline": "Tesla, SpaceX call off merger talks over valuation deadlock",
       "link": "https://www.news24.com/business/tech/tesla-spacex-call-off-merger-talks-over-valuation-deadlock-20261207-0769",
       "category": "tech",
@@ -327,6 +329,16 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-12T08:00+02:00"
+    },
+    {
+      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-12-makhaula-returns-in-pirates-surprise-for-durban-final-against-chiefs/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T14:39:00+02:00"
     },
     {
       "headline": "Stewards reject McLaren F1 appeal bid, Red Bull stay third in 2026 championship",
@@ -510,16 +522,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-11T17:09:24+02:00"
-    },
-    {
-      "headline": "Buffalo City mayor Princess Faku brushes off calls for her removal",
-      "link": "https://www.news24.com/southafrica/news/buffalo-city-mayor-princess-faku-brushes-off-calls-for-her-removal-20261212/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-12T00:00:00+02:00"
     }
   ]
 }
