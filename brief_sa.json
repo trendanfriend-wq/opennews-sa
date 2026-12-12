@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:54:49.047127+02:00",
+  "generated_at": "2026-12-12T20:24:39.800665+02:00",
   "sa_count": 452,
   "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
   "sa_top": [
@@ -29,8 +29,8 @@
       "published_at": "2026-12-12T10:42:20+02:00"
     },
     {
-      "headline": "LIVE | Premier League: Manchester City v Chelsea",
-      "link": "https://www.news24.com/test/live-champions-league-barcelona-v-manchester-city-20261207-1140",
+      "headline": "LIVE | Premier League: Liverpool v Leeds",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-chelsea-v-liverpool-20261205-0596",
       "category": "politics",
       "community": false,
       "sources": [
@@ -39,6 +39,17 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-12T00:00:00+02:00"
+    },
+    {
+      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
+      "link": "https://dfa.co.za/sport/2026-12-08-orlando-pirates-and-kaizer-chiefs-set-for-carling-knockout-cup-final-showdown-in-durban/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Diamond Fields Advertiser",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T14:39:00+02:00"
     },
     {
       "headline": "Ngidi out of first Test against England with viral illness",
@@ -80,6 +91,17 @@
       "community": false,
       "sources": [
         "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-12T00:00:00+02:00"
+    },
+    {
+      "headline": "LIVE | Premier League: Manchester City v Chelsea",
+      "link": "https://www.news24.com/test/live-champions-league-barcelona-v-manchester-city-20261207-1140",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Sport24",
         "News24"
       ],
       "published_at": "2026-12-12T00:00:00+02:00"
@@ -220,26 +242,6 @@
       "published_at": "2026-12-12T10:51+02:00"
     },
     {
-      "headline": "How to fix SA\u2019s hung councils without endless coalition brinkmanship",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-12-how-to-fix-sas-hung-councils-without-endless-coalition-brinkmanship/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-12T08:00+02:00"
-    },
-    {
-      "headline": "Diplomatic deadlocks, children\u2019s rights and the constitutional cost of government inaction",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-12-diplomatic-deadlocks-childrens-rights-and-the-constitutional-cost-of-government-inaction/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-12T08:00+02:00"
-    },
-    {
       "headline": "Gutsy Proteas come within four wickets of unlikely Test win",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-12-gutsy-proteas-come-within-four-wickets-of-unlikely-test-win/",
       "category": "sport",
@@ -278,16 +280,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-12T18:24:31+02:00"
-    },
-    {
-      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-12-makhaula-returns-in-pirates-surprise-for-durban-final-against-chiefs/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-12T14:39:00+02:00"
     },
     {
       "headline": "Stewards reject McLaren F1 appeal bid, Red Bull stay third in 2026 championship",
@@ -516,6 +508,16 @@
       "headline": "Manhunt launched after woman killed in Gqeberha",
       "link": "https://www.ewn.co.za/2026/12/12/manhunt-launched-after-woman-killed-in-gqeberha",
       "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-12T00:00:00+02:00"
+    },
+    {
+      "headline": "How Thubelihle Banda went from fearing the surf to racing the world's best",
+      "link": "https://www.ewn.co.za/2026/12/12/how-thubelihle-banda-went-from-fearing-the-surf-to-racing-the-worlds-best",
+      "category": "world",
       "community": false,
       "sources": [
         "EWN"
