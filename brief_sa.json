@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-12T13:25:07.704776+02:00",
-  "sa_count": 459,
-  "hero_headline": "EXPLAINER | Key logistics before the Carling Knockout final",
+  "generated_at": "2026-12-12T13:55:58.520422+02:00",
+  "sa_count": 461,
+  "hero_headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
   "sa_top": [
     {
-      "headline": "EXPLAINER | Key logistics before the Carling Knockout final",
-      "link": "https://dfa.co.za/sport/2026-12-11-soweto-derby-ten-players-who-could-shape-the-carling-knockout-final/",
+      "headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-11-chiefs-and-pirates-clash-in-mega-knockout-cup-final/",
       "category": "sport",
       "community": false,
       "sources": [
+        "Daily Maverick",
         "Diamond Fields Advertiser",
-        "EWN",
-        "TimesLIVE",
-        "News24"
+        "News24",
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-12T10:42:20+02:00"
+      "published_at": "2026-12-12T11:42:56.808Z"
     },
     {
       "headline": "Signed \u2018Ouman\u2019: SA father\u2019s farewell to son killed in Pakistan mine attack",
@@ -50,17 +50,6 @@
       "published_at": "2026-12-12T00:00:00+02:00"
     },
     {
-      "headline": "Chiefs and Pirates clash in mega Knockout Cup final",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-11-chiefs-and-pirates-clash-in-mega-knockout-cup-final/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "Diamond Fields Advertiser"
-      ],
-      "published_at": "2026-12-11T15:01+02:00"
-    },
-    {
       "headline": "Nobel laureate Navi Pillay criticises Infantino and Fifa governance",
       "link": "https://www.ewn.co.za/2026/12/10/nobel-peace-laureate-navi-pillay-warns-of-eroding-global-rule-of-law",
       "category": "politics",
@@ -70,6 +59,26 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-10T21:40:40+02:00"
+    },
+    {
+      "headline": "Alice Huang ran a Megaspeed-linked Chinese firm for months after her official departure",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-12-alice-huang-ran-a-megaspeed-linked-chinese-firm-for-months-after-her-official-departure/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T13:48:43+02:00"
+    },
+    {
+      "headline": "Rise in kidnappings and attempted murders in  Gauteng amid violent crime concerns",
+      "link": "https://www.timeslive.co.za/news/2026-12-12-rise-in-kidnappings-and-attempted-murders-in-gauteng-amid-violent-crime-concerns/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T13:26:06+02:00"
     },
     {
       "headline": "Ramaphosa pitches SA as Africa\u2019s AI hub in talks with OpenAI\u2019s Sam Altman",
@@ -266,18 +275,6 @@
         "News24"
       ],
       "published_at": "2026-12-07T10:59:04+02:00"
-    },
-    {
-      "headline": "South Africa's Transnet declares force\u00a0majeure after cybersecurity incident",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-06T21:42+02:00"
     },
     {
       "headline": "New emfuleni mayor expected to announce his mayoral committee",
