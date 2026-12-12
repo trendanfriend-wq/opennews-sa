@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:25:15.615158+02:00",
+  "generated_at": "2026-12-12T17:54:35.156792+02:00",
   "sa_count": 451,
   "hero_headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
   "sa_top": [
@@ -10,6 +10,7 @@
       "community": false,
       "sources": [
         "Daily Maverick",
+        "Diamond Fields Advertiser",
         "News24",
         "TimesLIVE"
       ],
@@ -258,16 +259,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-12T09:57:51+02:00"
-    },
-    {
-      "headline": "Anthony Joshua outpoints Tyson Fury in boring fight that has crowd booing",
-      "link": "https://www.timeslive.co.za/sport/2026-12-12-anthony-joshua-outpoints-tyson-fury-in-boring-fight-that-has-crowd-booing/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-12T05:31:56+02:00"
     },
     {
       "headline": "Cricket SA puts more tickets on sale for Newlands Proteas-England Test",
@@ -521,6 +512,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-11T21:18:44+02:00"
+    },
+    {
+      "headline": "Poacher jailed for 55 years for killing rhino on KZN farm",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-11-poacher-jailed-for-55-years-for-killing-rhino-on-kzn-farm/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-11T20:33:27+02:00"
     }
   ]
 }
