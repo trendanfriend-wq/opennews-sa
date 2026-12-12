@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:56:16.264834+02:00",
+  "generated_at": "2026-12-12T13:18:14.090212+02:00",
   "sa_count": 459,
   "hero_headline": "EXPLAINER | Key logistics before the Carling Knockout final",
   "sa_top": [
@@ -268,18 +268,6 @@
       "published_at": "2026-12-07T10:59:04+02:00"
     },
     {
-      "headline": "South Africa's Transnet declares force\u00a0majeure after cybersecurity incident",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-06T21:42+02:00"
-    },
-    {
       "headline": "New emfuleni mayor expected to announce his mayoral committee",
       "link": "https://www.ewn.co.za/new-emfuleni-mayor-expected-to-announce-his-mayoral-committee/",
       "category": "politics",
@@ -518,6 +506,16 @@
       "headline": "Buffalo City mayor Princess Faku brushes off calls for her removal",
       "link": "https://www.news24.com/southafrica/news/buffalo-city-mayor-princess-faku-brushes-off-calls-for-her-removal-20261212/",
       "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-12T00:00:00+02:00"
+    },
+    {
+      "headline": "The Weekender | AI hubs at the coalface... and a festive chocolate slaboratory taste test",
+      "link": "https://www.news24.com/weekender/the-weekender-ai-hubs-at-the-coalface-and-a-festive-chocolate-slaboratory-taste-test-20261212/",
+      "category": "tech",
       "community": false,
       "sources": [
         "News24"
