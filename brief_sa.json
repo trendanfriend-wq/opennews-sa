@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T13:55:58.520422+02:00",
-  "sa_count": 461,
+  "generated_at": "2026-12-12T15:08:42.993740+02:00",
+  "sa_count": 462,
   "hero_headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
   "sa_top": [
     {
@@ -59,6 +59,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-10T21:40:40+02:00"
+    },
+    {
+      "headline": "We\u2019re not winning the war on violence against children",
+      "link": "https://www.timeslive.co.za/opinion/2026-12-12-were-not-winning-the-war-on-violence-against-children/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T13:56:38+02:00"
     },
     {
       "headline": "Alice Huang ran a Megaspeed-linked Chinese firm for months after her official departure",
@@ -442,6 +452,16 @@
       "published_at": "2026-12-12T00:00:00+02:00"
     },
     {
+      "headline": "'Respect me as a driver, not just a female': Dakar history maker Puck Klaassen",
+      "link": "https://www.ewn.co.za/2026/12/12/respect-me-as-a-driver-not-just-a-female-dakar-history-maker-puck-klaassen",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-12T00:00:00+02:00"
+    },
+    {
       "headline": "SIU to oppose Maumela trust bid to lift asset freeze",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-11-siu-to-oppose-maumela-trust-bid-to-lift-asset-freeze/",
       "category": "news",
@@ -500,26 +520,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-11T15:37:29+02:00"
-    },
-    {
-      "headline": "\u2018Bring your own Tupperware\u2019: no more free lunches for NMB councillors during meetings",
-      "link": "https://www.timeslive.co.za/politics/2026-12-11-bring-your-own-tupperware-no-more-free-lunches-for-nmb-councillors-during-meetings/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-11T15:15:28+02:00"
-    },
-    {
-      "headline": "Eastern Cape entrepreneurs turn nature into business opportunities",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-11-eastern-cape-entrepreneurs-turn-nature-into-business-opportunities/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-11T15:12:15+02:00"
     }
   ]
 }
