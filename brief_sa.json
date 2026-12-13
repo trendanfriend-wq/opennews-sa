@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-13T13:54:49.998089+02:00",
+  "generated_at": "2026-12-13T14:25:33.077379+02:00",
   "sa_count": 465,
-  "hero_headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
+  "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
   "sa_top": [
+    {
+      "headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
+      "link": "https://dfa.co.za/sport/2026-12-08-orlando-pirates-and-kaizer-chiefs-set-for-carling-knockout-cup-final-showdown-in-durban/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Diamond Fields Advertiser",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-12T18:05:29+02:00"
+    },
     {
       "headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
       "link": "https://www.ewn.co.za/2026/12/13/inquest-opened-after-bodies-of-two-siblings-found-in-deep-freezer-in-peddie",
@@ -13,28 +25,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-13T12:55:02+02:00"
-    },
-    {
-      "headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-12-mbuthuma-brace-leads-pirates-to-carling-cup-glory-over-chiefs/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-12T18:05:29+02:00"
-    },
-    {
-      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
-      "link": "https://dfa.co.za/sport/2026-12-08-orlando-pirates-and-kaizer-chiefs-set-for-carling-knockout-cup-final-showdown-in-durban/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Diamond Fields Advertiser",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-12T14:39:00+02:00"
     },
     {
       "headline": "Signed \u2018Ouman\u2019: SA father\u2019s farewell to son killed in Pakistan mine attack",
@@ -142,6 +132,18 @@
         "News24"
       ],
       "published_at": "2026-12-07T10:59:04+02:00"
+    },
+    {
+      "headline": "South Africa's Transnet declares force\u00a0majeure after cybersecurity incident",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-06T21:42+02:00"
     },
     {
       "headline": "Five years on, justice for Babita Deokaran remains elusive, whistleblowers remain exposed",
