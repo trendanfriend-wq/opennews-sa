@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:55:16.829173+02:00",
+  "generated_at": "2026-12-13T19:25:49.853932+02:00",
   "sa_count": 471,
   "hero_headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
   "sa_top": [
@@ -163,18 +163,6 @@
       "published_at": "2026-12-13T11:15:43+02:00"
     },
     {
-      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-07T21:47+02:00"
-    },
-    {
       "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
       "link": "https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/",
       "category": "business",
@@ -197,6 +185,16 @@
         "News24"
       ],
       "published_at": "2026-12-06T21:42+02:00"
+    },
+    {
+      "headline": "Black gold \u2014 why coal is defying the odds and delivering big returns",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-black-gold-why-coal-is-defying-the-odds-and-delivering-big-returns/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T19:22+02:00"
     },
     {
       "headline": "Ambassador Roelf Meyer\u2019s \u2018non-paper\u2019 sparks controversy, confusion",
