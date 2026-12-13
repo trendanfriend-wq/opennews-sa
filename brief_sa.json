@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-13T14:55:19.053684+02:00",
-  "sa_count": 465,
-  "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
+  "generated_at": "2026-12-13T15:24:39.425337+02:00",
+  "sa_count": 464,
+  "hero_headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
   "sa_top": [
+    {
+      "headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
+      "link": "https://www.ewn.co.za/2026/12/13/inquest-opened-after-bodies-of-two-siblings-found-in-deep-freezer-in-peddie",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-13T12:55:02+02:00"
+    },
     {
       "headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
       "link": "https://dfa.co.za/sport/2026-12-08-orlando-pirates-and-kaizer-chiefs-set-for-carling-knockout-cup-final-showdown-in-durban/",
@@ -16,15 +28,26 @@
       "published_at": "2026-12-12T18:05:29+02:00"
     },
     {
-      "headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
-      "link": "https://www.ewn.co.za/2026/12/13/inquest-opened-after-bodies-of-two-siblings-found-in-deep-freezer-in-peddie",
+      "headline": "\u2018I will not allow Zille\u2019s tantrums\u2019: Mashaba weighs in on Joburg name badge row",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-13-i-will-not-allow-zilles-tantrums-mashaba-weighs-in-on-joburg-name-badge-row/",
       "category": "news",
       "community": false,
       "sources": [
-        "EWN",
-        "TimesLIVE"
+        "TimesLIVE",
+        "News24"
       ],
-      "published_at": "2026-12-13T12:55:02+02:00"
+      "published_at": "2026-12-13T15:02:00+02:00"
+    },
+    {
+      "headline": "Sundowns \u2018among the best teams in the world\u2019, raves Cardoso after setting up PSG final",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-13-sundowns-among-the-best-teams-in-the-world-raves-cardoso-after-setting-up-psg-final/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-13T12:35:00+02:00"
     },
     {
       "headline": "ANC warns ambassadors to stick to mandates amid row over Roelf Meyer's reported US minerals offer",
@@ -131,18 +154,6 @@
       "published_at": "2026-12-08T11:54:25+02:00"
     },
     {
-      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-07T21:47+02:00"
-    },
-    {
       "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
       "link": "https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/",
       "category": "business",
@@ -153,6 +164,16 @@
         "News24"
       ],
       "published_at": "2026-12-07T10:59:04+02:00"
+    },
+    {
+      "headline": "Ambassador Roelf Meyer\u2019s \u2018non-paper\u2019 sparks controversy, confusion",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-ambassador-roelf-meyers-non-paper-sparks-controversy-confusion/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T15:20+02:00"
     },
     {
       "headline": "Five years on, justice for Babita Deokaran remains elusive, whistleblowers remain exposed",
@@ -225,6 +246,16 @@
       "published_at": "2026-12-13T08:57+02:00"
     },
     {
+      "headline": "Netflix\u2019s reported World Cup deal latest test of sport\u2019s love affair with streaming",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-13-netflixs-reported-world-cup-deal-latest-test-of-sports-love-affair-with-streaming/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-13T15:05:00+02:00"
+    },
+    {
       "headline": "Wolvaardt praises Proteas\u2019 mindset after exciting draw with India",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-13-wolvaardt-praises-proteas-mindset-after-exciting-draw-with-india/",
       "category": "sport",
@@ -233,16 +264,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-13T13:50:00+02:00"
-    },
-    {
-      "headline": "Sundowns \u2018among the best teams in the world\u2019, raves Cardoso after setting up PSG final",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-13-sundowns-among-the-best-teams-in-the-world-raves-cardoso-after-setting-up-psg-final/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T12:35:00+02:00"
     },
     {
       "headline": "WATCH | Pirates\u2019 final hero Mbuthuma tells critics they add no value in his life",
@@ -490,26 +511,6 @@
       "headline": "KEVIN MILEHAM | Private sector not to blame for rising power costs",
       "link": "https://www.timeslive.co.za/opinion/2026-12-12-kevin-mileham-private-sector-not-to-blame-for-rising-power-costs/",
       "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "AfriForum asks court to set aside new Joburg water tariffs",
-      "link": "https://www.timeslive.co.za/news/2026-12-12-afriforum-asks-court-to-set-aside-new-joburg-water-tariffs/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "Q&A with MEC Anroux Marais on gang-related mass shootings on Cape Flats",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-12-qa-with-anroux-marais-western-cape-minister-of-police-oversight-and-community-safety/",
-      "category": "crime",
       "community": false,
       "sources": [
         "TimesLIVE"
