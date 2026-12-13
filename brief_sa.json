@@ -1,20 +1,8 @@
 {
-  "generated_at": "2026-12-13T04:24:33.724067+02:00",
+  "generated_at": "2026-12-13T04:54:30.706817+02:00",
   "sa_count": 463,
-  "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
+  "hero_headline": "EXPLAINER | Key logistics before the Carling Knockout final",
   "sa_top": [
-    {
-      "headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
-      "link": "https://dfa.co.za/sport/2026-12-08-orlando-pirates-and-kaizer-chiefs-set-for-carling-knockout-cup-final-showdown-in-durban/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Diamond Fields Advertiser",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-12T18:05:29+02:00"
-    },
     {
       "headline": "EXPLAINER | Key logistics before the Carling Knockout final",
       "link": "https://dfa.co.za/sport/2026-12-11-soweto-derby-ten-players-who-could-shape-the-carling-knockout-final/",
@@ -23,9 +11,21 @@
       "sources": [
         "Diamond Fields Advertiser",
         "EWN",
-        "TimesLIVE"
+        "TimesLIVE",
+        "News24"
       ],
       "published_at": "2026-12-12T10:42:20+02:00"
+    },
+    {
+      "headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
+      "link": "https://dfa.co.za/sport/2026-12-08-orlando-pirates-and-kaizer-chiefs-set-for-carling-knockout-cup-final-showdown-in-durban/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Diamond Fields Advertiser",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T18:05:29+02:00"
     },
     {
       "headline": "Ngidi out of first Test against England with viral illness",
@@ -374,18 +374,6 @@
       "published_at": "2026-12-07T10:59:04+02:00"
     },
     {
-      "headline": "South Africa's Transnet declares force\u00a0majeure after cybersecurity incident",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-06T21:42+02:00"
-    },
-    {
       "headline": "Community radio stations accuse IEC of not paying for election adverts",
       "link": "https://www.news24.com/politics/community-radio-stations-accuse-iec-of-not-paying-for-election-adverts-20261213/",
       "category": "politics",
@@ -509,6 +497,16 @@
       "headline": "It\u2019s whaaaaat?! The fake news AI pics that made everyone holler this year",
       "link": "https://www.news24.com/life/lifestyle-trends/its-whaaaaat-the-fake-news-ai-pics-that-made-everyone-holler-this-year-20261213/",
       "category": "tech",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-13T00:00:00+02:00"
+    },
+    {
+      "headline": "Paws and peace: How to make this festive season stress-free for your pets",
+      "link": "https://www.news24.com/life/home/decor/paws-and-peace-how-to-make-this-festive-season-stress-free-for-your-pets-20261213/",
+      "category": "news",
       "community": false,
       "sources": [
         "News24"
