@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:25:00.677605+02:00",
+  "generated_at": "2026-12-13T17:38:37.049724+02:00",
   "sa_count": 471,
   "hero_headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
   "sa_top": [
@@ -185,18 +185,6 @@
         "News24"
       ],
       "published_at": "2026-12-07T10:59:04+02:00"
-    },
-    {
-      "headline": "South Africa's Transnet declares force\u00a0majeure after cybersecurity incident",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-06T21:42+02:00"
     },
     {
       "headline": "Ambassador Roelf Meyer\u2019s \u2018non-paper\u2019 sparks controversy, confusion",
@@ -512,6 +500,16 @@
       "headline": "OLIVER VARGAS | G20 summit in US sidelines Global South priorities",
       "link": "https://www.timeslive.co.za/opinion/2026-12-12-oliver-vargas-g20-summit-in-us-sidelines-global-south-priorities/",
       "category": "world",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-13T00:00:00+02:00"
+    },
+    {
+      "headline": "Chauke accuses Batohi of \u2018personal vendetta\u2019 against him",
+      "link": "https://www.timeslive.co.za/opinion/2026-12-12-chauke-accuses-batohi-of-personal-vendetta-against-him/",
+      "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
