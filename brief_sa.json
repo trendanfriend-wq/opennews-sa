@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-13T08:54:43.011700+02:00",
-  "sa_count": 456,
-  "hero_headline": "EXPLAINER | Key logistics before the Carling Knockout final",
+  "generated_at": "2026-12-13T09:24:36.063102+02:00",
+  "sa_count": 457,
+  "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
   "sa_top": [
+    {
+      "headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
+      "link": "https://dfa.co.za/sport/2026-12-08-orlando-pirates-and-kaizer-chiefs-set-for-carling-knockout-cup-final-showdown-in-durban/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Diamond Fields Advertiser",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-12T18:05:29+02:00"
+    },
     {
       "headline": "EXPLAINER | Key logistics before the Carling Knockout final",
       "link": "https://dfa.co.za/sport/2026-12-11-soweto-derby-ten-players-who-could-shape-the-carling-knockout-final/",
@@ -11,32 +23,9 @@
       "sources": [
         "Diamond Fields Advertiser",
         "EWN",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-12T10:42:20+02:00"
-    },
-    {
-      "headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
-      "link": "https://dfa.co.za/sport/2026-12-08-carling-ko-cup-pirates-and-chiefs-prepare-for-another-soweto-derby-final/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Diamond Fields Advertiser",
         "TimesLIVE"
       ],
-      "published_at": "2026-12-12T18:05:29+02:00"
-    },
-    {
-      "headline": "Ngidi out of first Test against England with viral illness",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-12-ngidi-out-of-first-test-against-england-with-viral-illness/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-12T09:00:13+02:00"
+      "published_at": "2026-12-12T10:42:20+02:00"
     },
     {
       "headline": "Signed \u2018Ouman\u2019: SA father\u2019s farewell to son killed in Pakistan mine attack",
@@ -58,6 +47,16 @@
         "News24"
       ],
       "published_at": "2026-12-13T03:41:12.517Z"
+    },
+    {
+      "headline": "Jeffreys Bay murder: Teen accused racked up 34 school offences since April, court hears",
+      "link": "https://www.news24.com/southafrica/news/jeffreys-bay-murder-teen-accused-racked-up-34-school-offences-since-april-court-hears-20261213/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-13T02:00:00Z"
     },
     {
       "headline": "BARNEY MTHOMBOTHI | We need to wait Trump out, not sell him the family silver",
@@ -382,6 +381,18 @@
       "published_at": "2026-12-08T11:54:25+02:00"
     },
     {
+      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-07T21:47+02:00"
+    },
+    {
       "headline": "Tesla, SpaceX call off merger talks over valuation deadlock",
       "link": "https://www.news24.com/business/tech/tesla-spacex-call-off-merger-talks-over-valuation-deadlock-20261207-0769",
       "category": "tech",
@@ -499,16 +510,6 @@
       "headline": "You\u2019re feeling utterly exhausted, right? Here are expert tips for how to switch off, rest and reset",
       "link": "https://www.news24.com/life/advice/youre-feeling-utterly-exhausted-right-here-are-expert-tips-for-how-to-switch-off-rest-and-reset-20261213/",
       "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "It\u2019s whaaaaat?! The fake news AI pics that made everyone holler this year",
-      "link": "https://www.news24.com/life/lifestyle-trends/its-whaaaaat-the-fake-news-ai-pics-that-made-everyone-holler-this-year-20261213/",
-      "category": "tech",
       "community": false,
       "sources": [
         "News24"
