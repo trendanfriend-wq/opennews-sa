@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:24:32.873026+02:00",
+  "generated_at": "2026-12-13T02:54:37.836988+02:00",
   "sa_count": 456,
   "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
   "sa_top": [
@@ -500,16 +500,6 @@
       "published_at": "2026-12-12T18:24:31+02:00"
     },
     {
-      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-12-makhaula-returns-in-pirates-surprise-for-durban-final-against-chiefs/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-12T14:39:00+02:00"
-    },
-    {
       "headline": "Cricket SA puts more tickets on sale for Newlands Proteas-England Test",
       "link": "https://www.dailymaverick.co.za/article/2026-12-06-promise-of-more-tickets-for-newlands-test-after-public-outcry/",
       "category": "sport",
@@ -520,6 +510,17 @@
         "News24"
       ],
       "published_at": "2026-12-08T10:55:52+02:00"
+    },
+    {
+      "headline": "Bafana mahungela gets life sentence for kirsten kluyts murder",
+      "link": "https://www.ewn.co.za/bafana-mahungela-gets-life-sentence-for-kirsten-kluyts-murder/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-10T12:02:48.070792+02:00"
     }
   ]
 }
