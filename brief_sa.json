@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T20:56:06.654488+02:00",
-  "sa_count": 475,
+  "generated_at": "2026-12-13T22:03:33.379284+02:00",
+  "sa_count": 476,
   "hero_headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
   "sa_top": [
     {
@@ -49,8 +49,8 @@
       "published_at": "2026-12-13T00:00:00+02:00"
     },
     {
-      "headline": "LIVE | Premier League: Arsenal v Bournemouth",
-      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-tottenham-hotspur-v-arsenal-20261206-0681",
+      "headline": "LIVE | Premier League: Crystal Palace v Man United",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/man-city-appeal-ruling-set-for-2027-as-premier-league-releases-full-judgement-20261207-0300",
       "category": "politics",
       "community": false,
       "sources": [
@@ -162,6 +162,58 @@
       "published_at": "2026-12-13T11:15:43+02:00"
     },
     {
+      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-07T21:47+02:00"
+    },
+    {
+      "headline": "The festering wound at the heart of Ramaphosa\u2019s SANDF",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-the-festering-wound-at-the-heart-of-ramaphosas-sandf/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T21:20+02:00"
+    },
+    {
+      "headline": "Mozambique meltdown \u2014 how a power dispute crippled mega-smelter, left thousands destitute",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-mozambique-meltdown-how-a-power-dispute-crippled-mega-smelter-left-thousands-destitute/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T21:19+02:00"
+    },
+    {
+      "headline": "Community-focused fintech holds promise, but faces uncompromising market",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-community-focused-fintech-holds-promise-but-faces-uncompromising-market/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T21:12+02:00"
+    },
+    {
+      "headline": "What the d6 breach reveals about school cybersecurity and scam risks",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-what-the-d6-breach-reveals-about-school-cybersecurity-and-scam-risks/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T21:09+02:00"
+    },
+    {
       "headline": "\u2018We\u2019re going to shoot everyone\u2019: Extortion syndicates threaten Cape Town ECD workers",
       "link": "https://www.dailymaverick.co.za/article/2026-12-13-were-going-to-shoot-everyone-extortion-syndicates-threaten-cape-town-ecd-workers/",
       "category": "crime",
@@ -252,66 +304,6 @@
       "published_at": "2026-12-13T10:06+02:00"
     },
     {
-      "headline": "Watch \u2013 Inside a Zapiro cartoon: Grand Theft Metro",
-      "link": "https://www.dailymaverick.co.za/video/2026-12-13-watch-inside-a-zapiro-cartoon-grand-theft-metro/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-13T09:44+02:00"
-    },
-    {
-      "headline": "Watch \u2013 Johannesburg residents repeatedly told tap water may be unsafe",
-      "link": "https://www.dailymaverick.co.za/video/2026-12-13-watch-johannesburg-residents-repeatedly-told-tap-water-may-be-unsafe/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-13T09:00+02:00"
-    },
-    {
-      "headline": "Stop treating initiation deaths as cultural collateral damage",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-13-stop-treating-initiation-deaths-as-cultural-collateral-damage/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-13T09:00+02:00"
-    },
-    {
-      "headline": "A confusing act of protection left an indelible mark on a young girl",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-13-a-confusing-act-of-protection-left-an-indelible-mark-on-a-young-girl/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-13T09:00+02:00"
-    },
-    {
-      "headline": "Shacks on sand and booming Airbnbs expose Cape Town\u2019s lack of a housing strategy",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-13-shacks-on-sand-and-booming-airbnbs-expose-cape-towns-lack-of-a-housing-strategy/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-13T09:00+02:00"
-    },
-    {
-      "headline": "Agoa\u2019s chicken & pork pickle",
-      "link": "https://www.dailymaverick.co.za/article/3000850-agoas-chicken-pork-pickle",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-13T08:57+02:00"
-    },
-    {
       "headline": "Odegaard double helps Arsenal thrash Bournemouth, stretch lead to six points",
       "link": "https://www.timeslive.co.za/sport/soccer/2026-12-13-odegaard-double-helps-arsenal-thrash-bournemouth-stretch-lead-to-six-points/",
       "category": "sport",
@@ -400,16 +392,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-13T10:10:35+02:00"
-    },
-    {
-      "headline": "No result in rain-affected second T20 between Proteas and Bangladesh",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-13-no-result-in-rain-affected-second-t20-between-proteas-and-bangladesh/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T09:59:30+02:00"
     },
     {
       "headline": "In Sunday. | Roelf Meyer\u2019s mandate row, Ramaphosa ready for Madlanga, no IV feeding bags",
@@ -505,6 +487,26 @@
       "headline": "\u2018I was testing ideas\u2019: Roelf Meyer insists he never offered US $31bn deal",
       "link": "https://www.timeslive.co.za/politics/2026-12-12-meyer-i-never-offered-us-a-31bn-deal/",
       "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-13T00:00:00+02:00"
+    },
+    {
+      "headline": "EDITORIAL | The Constitution can\u2019t be blamed for misgovernance",
+      "link": "https://www.timeslive.co.za/opinion/2026-12-12-editorial-the-constitution-cant-be-blamed-for-misgovernance/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-13T00:00:00+02:00"
+    },
+    {
+      "headline": "LUCKY MATHEBULA | SA\u2019s democracy isn\u2019t dying; it\u2019s being left to rot",
+      "link": "https://www.timeslive.co.za/opinion/2026-12-12-lucky-mathebula-sas-democracy-isnt-collapsing-its-being-left-to-rot/",
+      "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
