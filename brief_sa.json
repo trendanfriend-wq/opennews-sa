@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:03:33.379284+02:00",
+  "generated_at": "2026-12-13T22:25:14.467575+02:00",
   "sa_count": 476,
   "hero_headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
   "sa_top": [
@@ -162,16 +162,54 @@
       "published_at": "2026-12-13T11:15:43+02:00"
     },
     {
-      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
+      "headline": "CORRECTED-UPDATE 6-Death toll from Serbian blasts rises to 13, government seeks cause",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-corrected-update-6-death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T22:12+02:00"
+    },
+    {
+      "headline": "El Ni\u00f1o and SA\u2019s water security \u2014\u00a0 Turning climate warnings into action",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-13-el-nino-and-sas-water-security-turning-climate-warnings-into-action/",
       "category": "news",
       "community": false,
       "sources": [
-        "Daily Maverick",
-        "EWN",
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-07T21:47+02:00"
+      "published_at": "2026-12-13T22:03+02:00"
+    },
+    {
+      "headline": "Fear replaces festive cheer on the Cape Flats as gang turf wars escalate",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-fear-replaces-festive-cheer-on-the-cape-flats-as-gang-turf-wars-escalate/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T21:57+02:00"
+    },
+    {
+      "headline": "Netanyahu says 'We've only just begun' after protest ends in violence",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-netanyahu-says-weve-only-just-begun-after-protest-ends-in-violence/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T21:55+02:00"
+    },
+    {
+      "headline": "Newlands fans left frustrated by in-person ticket sale",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-newlands-fans-left-frustrated-by-in-person-ticket-sale/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T21:35+02:00"
     },
     {
       "headline": "The festering wound at the heart of Ramaphosa\u2019s SANDF",
@@ -294,16 +332,6 @@
       "published_at": "2026-12-13T15:20+02:00"
     },
     {
-      "headline": "Five years on, justice for Babita Deokaran remains elusive, whistleblowers remain exposed",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-13-five-years-on-justice-for-babita-deokaran-remains-elusive-whistleblowers-remain-exposed/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-13T10:06+02:00"
-    },
-    {
       "headline": "Odegaard double helps Arsenal thrash Bournemouth, stretch lead to six points",
       "link": "https://www.timeslive.co.za/sport/soccer/2026-12-13-odegaard-double-helps-arsenal-thrash-bournemouth-stretch-lead-to-six-points/",
       "category": "sport",
@@ -382,16 +410,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-13T11:11:00+02:00"
-    },
-    {
-      "headline": "Man City\u2019s title hopes take another hit in chaotic Chelsea draw",
-      "link": "https://www.timeslive.co.za/sport/2026-12-13-man-citys-title-hopes-take-another-hit-in-chaotic-chelsea-draw/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T10:10:35+02:00"
     },
     {
       "headline": "In Sunday. | Roelf Meyer\u2019s mandate row, Ramaphosa ready for Madlanga, no IV feeding bags",
@@ -487,26 +505,6 @@
       "headline": "\u2018I was testing ideas\u2019: Roelf Meyer insists he never offered US $31bn deal",
       "link": "https://www.timeslive.co.za/politics/2026-12-12-meyer-i-never-offered-us-a-31bn-deal/",
       "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "EDITORIAL | The Constitution can\u2019t be blamed for misgovernance",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-12-editorial-the-constitution-cant-be-blamed-for-misgovernance/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "LUCKY MATHEBULA | SA\u2019s democracy isn\u2019t dying; it\u2019s being left to rot",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-12-lucky-mathebula-sas-democracy-isnt-collapsing-its-being-left-to-rot/",
-      "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
