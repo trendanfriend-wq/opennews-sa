@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T22:25:14.467575+02:00",
-  "sa_count": 476,
+  "generated_at": "2026-12-13T22:58:34.345826+02:00",
+  "sa_count": 474,
   "hero_headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
   "sa_top": [
     {
@@ -14,6 +14,18 @@
         "News24"
       ],
       "published_at": "2026-12-13T12:55:02+02:00"
+    },
+    {
+      "headline": "Proteas\u2019 third T20 against Bangladesh abandoned due to bad weather",
+      "link": "https://dfa.co.za/sport/2026-12-07-proteas-set-for-kimberley-showdown-against-bangladesh-in-t20-opener/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Diamond Fields Advertiser",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-13T22:45:18+02:00"
     },
     {
       "headline": "\u2018I will not allow Zille\u2019s tantrums\u2019: Mashaba weighs in on Joburg name badge row",
@@ -350,16 +362,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-13T15:39:09+02:00"
-    },
-    {
-      "headline": "LIVE | Third T20I: Proteas v Bangladesh",
-      "link": "https://www.news24.com/sport/cricket/proteas/live-third-t20i-proteas-v-bangladesh-20261213/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-13T15:32:46.068Z"
     },
     {
       "headline": "LIVE | Champions Cup: Bordeaux-Begles v Stormers",
