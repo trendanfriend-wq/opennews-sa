@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:38:37.049724+02:00",
+  "generated_at": "2026-12-13T17:54:53.956824+02:00",
   "sa_count": 471,
   "hero_headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
   "sa_top": [
@@ -153,16 +153,6 @@
       "published_at": "2026-12-13T11:15:43+02:00"
     },
     {
-      "headline": "In Sunday. | Roelf Meyer\u2019s mandate row, Ramaphosa ready for Madlanga, no IV feeding bags",
-      "link": "https://www.news24.com/southafrica/in-sunday-roelf-meyers-mandate-row-ramaphosa-ready-for-madlanga-no-iv-feeding-bags-20261213/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-13T03:41:12.517Z"
-    },
-    {
       "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
       "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
       "category": "news",
@@ -277,6 +267,16 @@
       "published_at": "2026-12-13T15:39:09+02:00"
     },
     {
+      "headline": "LIVE | Third T20I: Proteas v Bangladesh",
+      "link": "https://www.news24.com/sport/cricket/proteas/live-third-t20i-proteas-v-bangladesh-20261213/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-13T15:32:46.068Z"
+    },
+    {
       "headline": "LIVE | Champions Cup: Bordeaux-Begles v Stormers",
       "link": "https://www.news24.com/sport/rugby/urc/live-champions-cup-bordeaux-begles-v-stormers-20261213/",
       "category": "sport",
@@ -345,6 +345,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-13T09:59:30+02:00"
+    },
+    {
+      "headline": "In Sunday. | Roelf Meyer\u2019s mandate row, Ramaphosa ready for Madlanga, no IV feeding bags",
+      "link": "https://www.news24.com/southafrica/in-sunday-roelf-meyers-mandate-row-ramaphosa-ready-for-madlanga-no-iv-feeding-bags-20261213/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-13T03:41:12.517Z"
     },
     {
       "headline": "Jeffreys Bay murder: Teen accused racked up 34 school offences since April, court hears",
@@ -500,16 +510,6 @@
       "headline": "OLIVER VARGAS | G20 summit in US sidelines Global South priorities",
       "link": "https://www.timeslive.co.za/opinion/2026-12-12-oliver-vargas-g20-summit-in-us-sidelines-global-south-priorities/",
       "category": "world",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "Chauke accuses Batohi of \u2018personal vendetta\u2019 against him",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-12-chauke-accuses-batohi-of-personal-vendetta-against-him/",
-      "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
