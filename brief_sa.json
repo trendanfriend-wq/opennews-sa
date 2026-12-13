@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:54:45.779719+02:00",
+  "generated_at": "2026-12-13T20:25:23.910133+02:00",
   "sa_count": 471,
   "hero_headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
   "sa_top": [
@@ -93,6 +93,16 @@
       "published_at": "2026-12-12T09:16:03.962Z"
     },
     {
+      "headline": "R360m Medicare24 contract: Dimpane and 2 top cops could face suspension",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/r360m-medicare24-contract-dimpane-and-2-top-cops-could-face-suspension-20261213/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-13T17:56:45.957Z"
+    },
+    {
       "headline": "Fake tickets, stolen phones and bank cards: Six arrested at J. Cole\u2019s sold-out Joburg show",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-13-fake-tickets-stolen-phones-and-bank-cards-six-arrested-at-j-coles-sold-out-joburg-show/",
       "category": "business",
@@ -163,6 +173,18 @@
       "published_at": "2026-12-13T11:15:43+02:00"
     },
     {
+      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-07T21:47+02:00"
+    },
+    {
       "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
       "link": "https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/",
       "category": "business",
@@ -175,16 +197,34 @@
       "published_at": "2026-12-07T10:59:04+02:00"
     },
     {
-      "headline": "South Africa's Transnet declares force\u00a0majeure after cybersecurity incident",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/",
-      "category": "tech",
+      "headline": "The Inspector-General of Intelligence\u2019s fight for survival, and our fight against secrecy",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-the-inspector-general-of-intelligences-fight-for-survival-and-our-fight-against-secrecy/",
+      "category": "news",
       "community": false,
       "sources": [
-        "Daily Maverick",
-        "TimesLIVE",
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-06T21:42+02:00"
+      "published_at": "2026-12-13T20:18+02:00"
+    },
+    {
+      "headline": "SA's basket of agricultural exports is still bountiful, but there's room for growth",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-sas-basket-of-agricultural-exports-is-still-bountiful-but-theres-room-for-growth/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T19:55+02:00"
+    },
+    {
+      "headline": "Young children orphaned after UDM councillor and wife slain five weeks apart",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-young-children-orphaned-after-udm-councillor-and-wife-slain-five-weeks-apart/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T19:47+02:00"
     },
     {
       "headline": "Black gold \u2014 why coal is defying the odds and delivering big returns",
@@ -469,46 +509,6 @@
     {
       "headline": "\u2018I was testing ideas\u2019: Roelf Meyer insists he never offered US $31bn deal",
       "link": "https://www.timeslive.co.za/politics/2026-12-12-meyer-i-never-offered-us-a-31bn-deal/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "EDITORIAL | The Constitution can\u2019t be blamed for misgovernance",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-12-editorial-the-constitution-cant-be-blamed-for-misgovernance/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "LUCKY MATHEBULA | SA\u2019s democracy isn\u2019t dying; it\u2019s being left to rot",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-12-lucky-mathebula-sas-democracy-isnt-collapsing-its-being-left-to-rot/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "DAN BROCKLEBANK | Cathedrals or casinos? The choice facing modern investors",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-12-dan-brocklebank-cathedrals-or-casinos-the-choice-facing-modern-investors/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "\u2018Struggle parties\u2019 lose their appeal as voters insist on solutions",
-      "link": "https://www.timeslive.co.za/politics/2026-12-12-struggle-parties-lose-their-appeal-as-voters-insist-on-solutions/",
       "category": "politics",
       "community": false,
       "sources": [
