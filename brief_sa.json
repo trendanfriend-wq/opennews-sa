@@ -1,19 +1,29 @@
 {
-  "generated_at": "2026-12-13T11:54:54.915653+02:00",
+  "generated_at": "2026-12-13T12:24:52.537124+02:00",
   "sa_count": 465,
   "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
   "sa_top": [
     {
       "headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-12-mbuthuma-brace-leads-pirates-to-carling-cup-glory-over-chiefs/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-12T18:05:29+02:00"
+    },
+    {
+      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
       "link": "https://dfa.co.za/sport/2026-12-08-orlando-pirates-and-kaizer-chiefs-set-for-carling-knockout-cup-final-showdown-in-durban/",
       "category": "sport",
       "community": false,
       "sources": [
         "Diamond Fields Advertiser",
-        "TimesLIVE",
-        "News24"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-12T18:05:29+02:00"
+      "published_at": "2026-12-12T14:39:00+02:00"
     },
     {
       "headline": "Signed \u2018Ouman\u2019: SA father\u2019s farewell to son killed in Pakistan mine attack",
@@ -65,6 +75,152 @@
         "News24"
       ],
       "published_at": "2026-12-13T02:00:00Z"
+    },
+    {
+      "headline": "Pakistan PM sends condolences after militants killed two South Africans",
+      "link": "https://www.ewn.co.za/2026/12/06/two-south-africans-killed-in-terror-attack-on-pakistans-reko-diq-mining-project",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-08T11:54:25+02:00"
+    },
+    {
+      "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "Fin24",
+        "News24"
+      ],
+      "published_at": "2026-12-07T10:59:04+02:00"
+    },
+    {
+      "headline": "Five years on, justice for Babita Deokaran remains elusive, whistleblowers remain exposed",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-five-years-on-justice-for-babita-deokaran-remains-elusive-whistleblowers-remain-exposed/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T10:06+02:00"
+    },
+    {
+      "headline": "Watch \u2013 Inside a Zapiro cartoon: Grand Theft Metro",
+      "link": "https://www.dailymaverick.co.za/video/2026-12-13-watch-inside-a-zapiro-cartoon-grand-theft-metro/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T09:44+02:00"
+    },
+    {
+      "headline": "Watch \u2013 Johannesburg residents repeatedly told tap water may be unsafe",
+      "link": "https://www.dailymaverick.co.za/video/2026-12-13-watch-johannesburg-residents-repeatedly-told-tap-water-may-be-unsafe/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T09:00+02:00"
+    },
+    {
+      "headline": "Stop treating initiation deaths as cultural collateral damage",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-stop-treating-initiation-deaths-as-cultural-collateral-damage/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T09:00+02:00"
+    },
+    {
+      "headline": "A confusing act of protection left an indelible mark on a young girl",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-a-confusing-act-of-protection-left-an-indelible-mark-on-a-young-girl/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T09:00+02:00"
+    },
+    {
+      "headline": "Shacks on sand and booming Airbnbs expose Cape Town\u2019s lack of a housing strategy",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-13-shacks-on-sand-and-booming-airbnbs-expose-cape-towns-lack-of-a-housing-strategy/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T09:00+02:00"
+    },
+    {
+      "headline": "Agoa\u2019s chicken & pork pickle",
+      "link": "https://www.dailymaverick.co.za/article/3000850-agoas-chicken-pork-pickle",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-13T08:57+02:00"
+    },
+    {
+      "headline": "WATCH | Pirates\u2019 final hero Mbuthuma tells critics they add no value in his life",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-13-watch-pirates-final-hero-mbuthuma-tells-critics-they-add-no-value-in-his-life/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-13T11:35:00+02:00"
+    },
+    {
+      "headline": "Proteas\u2019 greater depth gives them an advantage against England",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-13-proteas-greater-depth-gives-them-advantage-against-england/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-13T11:11:00+02:00"
+    },
+    {
+      "headline": "Man City\u2019s title hopes take another hit in chaotic Chelsea draw",
+      "link": "https://www.timeslive.co.za/sport/2026-12-13-man-citys-title-hopes-take-another-hit-in-chaotic-chelsea-draw/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-13T10:10:35+02:00"
+    },
+    {
+      "headline": "No result in rain-affected second T20 between Proteas and Bangladesh",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-13-no-result-in-rain-affected-second-t20-between-proteas-and-bangladesh/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-13T09:59:30+02:00"
+    },
+    {
+      "headline": "Cricket SA puts more tickets on sale for Newlands Proteas-England Test",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-06-promise-of-more-tickets-for-newlands-test-after-public-outcry/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-08T10:55:52+02:00"
     },
     {
       "headline": "BARNEY MTHOMBOTHI | We need to wait Trump out, not sell him the family silver",
@@ -350,160 +506,6 @@
       "headline": "One in 6 state medicines out of stock or running low amid SA\u2019s worst shortage yet",
       "link": "https://www.news24.com/southafrica/news/one-in-6-state-medicines-out-of-stock-or-running-low-amid-sas-worst-shortage-yet-20261213/",
       "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "Storeroom of unregistered weapons: Hawks raid Denel over lapsed firearms licences",
-      "link": "https://www.news24.com/southafrica/news/storeroom-of-unregistered-weapons-hawks-raid-denel-over-lapsed-firearms-licences-20261213/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "Roelf Meyer will pay for blunder in lost credibility",
-      "link": "https://www.news24.com/politics/roelf-meyer-will-pay-for-blunder-in-lost-credibility-20261213/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "Jonathan Jansen | The single biggest obstacle to transforming SA education? The curriculum",
-      "link": "https://www.news24.com/opinions/columnists/jonathan-jansen-the-single-biggest-obstacle-to-transforming-sa-education-the-curriculum-20261213/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "Six arrested after police uncover multimillion-rand illicit liquor plant on Fochville farm",
-      "link": "https://www.ewn.co.za/2026/12/13/six-arrested-after-police-uncover-multimillion-rand-illicit-liquor-plant-on-fochville-farm",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "\ud83d\udce2 Breaking News Trending Inquest opened after bodies of two siblings found in deep freezer in Peddie",
-      "link": "https://www.ewn.co.za/2026/12/13/inquest-opened-after-bodies-of-two-siblings-found-in-deep-freezer-in-peddie",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "Pakistan PM sends condolences after militants killed two South Africans",
-      "link": "https://www.ewn.co.za/2026/12/06/two-south-africans-killed-in-terror-attack-on-pakistans-reko-diq-mining-project",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-08T11:54:25+02:00"
-    },
-    {
-      "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "Fin24",
-        "News24"
-      ],
-      "published_at": "2026-12-07T10:59:04+02:00"
-    },
-    {
-      "headline": "Five years on, justice for Babita Deokaran remains elusive, whistleblowers remain exposed",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-13-five-years-on-justice-for-babita-deokaran-remains-elusive-whistleblowers-remain-exposed/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-13T10:06+02:00"
-    },
-    {
-      "headline": "Watch \u2013 Inside a Zapiro cartoon: Grand Theft Metro",
-      "link": "https://www.dailymaverick.co.za/video/2026-12-13-watch-inside-a-zapiro-cartoon-grand-theft-metro/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-13T09:44+02:00"
-    },
-    {
-      "headline": "Watch \u2013 Johannesburg residents repeatedly told tap water may be unsafe",
-      "link": "https://www.dailymaverick.co.za/video/2026-12-13-watch-johannesburg-residents-repeatedly-told-tap-water-may-be-unsafe/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-13T09:00+02:00"
-    },
-    {
-      "headline": "Stop treating initiation deaths as cultural collateral damage",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-13-stop-treating-initiation-deaths-as-cultural-collateral-damage/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-13T09:00+02:00"
-    },
-    {
-      "headline": "A confusing act of protection left an indelible mark on a young girl",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-13-a-confusing-act-of-protection-left-an-indelible-mark-on-a-young-girl/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-13T09:00+02:00"
-    },
-    {
-      "headline": "Shacks on sand and booming Airbnbs expose Cape Town\u2019s lack of a housing strategy",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-13-shacks-on-sand-and-booming-airbnbs-expose-cape-towns-lack-of-a-housing-strategy/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-13T09:00+02:00"
-    },
-    {
-      "headline": "Agoa\u2019s chicken & pork pickle",
-      "link": "https://www.dailymaverick.co.za/article/3000850-agoas-chicken-pork-pickle",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-13T08:57+02:00"
-    },
-    {
-      "headline": "Community radio stations accuse IEC of not paying for election adverts",
-      "link": "https://www.news24.com/politics/community-radio-stations-accuse-iec-of-not-paying-for-election-adverts-20261213/",
-      "category": "politics",
       "community": false,
       "sources": [
         "News24"
