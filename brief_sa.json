@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:54:34.846722+02:00",
+  "generated_at": "2026-12-13T07:24:36.847117+02:00",
   "sa_count": 456,
   "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
   "sa_top": [
@@ -382,6 +382,18 @@
       "published_at": "2026-12-08T11:54:25+02:00"
     },
     {
+      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-07T21:47+02:00"
+    },
+    {
       "headline": "Tesla, SpaceX call off merger talks over valuation deadlock",
       "link": "https://www.news24.com/business/tech/tesla-spacex-call-off-merger-talks-over-valuation-deadlock-20261207-0769",
       "category": "tech",
@@ -404,6 +416,18 @@
         "News24"
       ],
       "published_at": "2026-12-07T10:59:04+02:00"
+    },
+    {
+      "headline": "South Africa's Transnet declares force\u00a0majeure after cybersecurity incident",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-06T21:42+02:00"
     },
     {
       "headline": "Community radio stations accuse IEC of not paying for election adverts",
@@ -489,26 +513,6 @@
       "headline": "MSC-owned consortium lined up for R120m Port of Cape Town cold-storage deal",
       "link": "https://www.news24.com/business/economy/msc-owned-consortium-lined-up-for-r120m-port-of-cape-town-cold-storage-deal-20261213/",
       "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "You\u2019re feeling utterly exhausted, right? Here are expert tips for how to switch off, rest and reset",
-      "link": "https://www.news24.com/life/advice/youre-feeling-utterly-exhausted-right-here-are-expert-tips-for-how-to-switch-off-rest-and-reset-20261213/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "It\u2019s whaaaaat?! The fake news AI pics that made everyone holler this year",
-      "link": "https://www.news24.com/life/lifestyle-trends/its-whaaaaat-the-fake-news-ai-pics-that-made-everyone-holler-this-year-20261213/",
-      "category": "tech",
       "community": false,
       "sources": [
         "News24"
