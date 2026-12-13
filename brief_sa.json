@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:54:37.836988+02:00",
+  "generated_at": "2026-12-13T03:24:33.357556+02:00",
   "sa_count": 456,
   "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
   "sa_top": [
@@ -342,18 +342,6 @@
       "published_at": "2026-12-08T11:54:25+02:00"
     },
     {
-      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-07T21:47+02:00"
-    },
-    {
       "headline": "Tesla, SpaceX call off merger talks over valuation deadlock",
       "link": "https://www.news24.com/business/tech/tesla-spacex-call-off-merger-talks-over-valuation-deadlock-20261207-0769",
       "category": "tech",
@@ -521,6 +509,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-10T12:02:48.070792+02:00"
+    },
+    {
+      "headline": "We\u2019re not winning the war on violence against children",
+      "link": "https://www.timeslive.co.za/opinion/2026-12-12-were-not-winning-the-war-on-violence-against-children/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T13:56:38+02:00"
     }
   ]
 }
