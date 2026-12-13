@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:25:04.729271+02:00",
+  "generated_at": "2026-12-13T13:45:55.992135+02:00",
   "sa_count": 465,
   "hero_headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
   "sa_top": [
@@ -108,6 +108,18 @@
         "News24"
       ],
       "published_at": "2026-12-08T11:54:25+02:00"
+    },
+    {
+      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-07T21:47+02:00"
     },
     {
       "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
@@ -496,16 +508,6 @@
     {
       "headline": "PETER BRUCE | Little yuletide cheer for our man in DC",
       "link": "https://www.timeslive.co.za/opinion/2026-12-12-peter-bruce-little-yuletide-cheer-for-our-man-in-dc/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "Clamped car leaves family facing R25k bill",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-12-clamped-car-leaves-family-facing-r25k-bill/",
       "category": "news",
       "community": false,
       "sources": [
