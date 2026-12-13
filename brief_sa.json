@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T11:24:45.086877+02:00",
-  "sa_count": 464,
+  "generated_at": "2026-12-13T11:54:54.915653+02:00",
+  "sa_count": 465,
   "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
   "sa_top": [
     {
@@ -25,6 +25,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-12T02:00:00Z"
+    },
+    {
+      "headline": "WATCH | Ouaddou splashes trophy in face of Middendorp, Da Gama and other critics while praising Teko",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-13-watch-ouaddou-splashes-trophy-in-face-of-middendorp-da-gama-and-other-critics-while-praising-teko/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-13T11:45:00+02:00"
     },
     {
       "headline": "ANCYL wants Roelf Meyer recalled over controversial US mineral and gas proposals",
@@ -387,6 +397,16 @@
       "published_at": "2026-12-13T00:00:00+02:00"
     },
     {
+      "headline": "\ud83d\udce2 Breaking News Trending Inquest opened after bodies of two siblings found in deep freezer in Peddie",
+      "link": "https://www.ewn.co.za/2026/12/13/inquest-opened-after-bodies-of-two-siblings-found-in-deep-freezer-in-peddie",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-13T00:00:00+02:00"
+    },
+    {
       "headline": "Pakistan PM sends condolences after militants killed two South Africans",
       "link": "https://www.ewn.co.za/2026/12/06/two-south-africans-killed-in-terror-attack-on-pakistans-reko-diq-mining-project",
       "category": "crime",
@@ -397,18 +417,6 @@
         "News24"
       ],
       "published_at": "2026-12-08T11:54:25+02:00"
-    },
-    {
-      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-07T21:47+02:00"
     },
     {
       "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
@@ -496,16 +504,6 @@
       "headline": "Community radio stations accuse IEC of not paying for election adverts",
       "link": "https://www.news24.com/politics/community-radio-stations-accuse-iec-of-not-paying-for-election-adverts-20261213/",
       "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "Scam-accused woman from Randfontein was convicted of 29 counts of fraud in 2019",
-      "link": "https://www.news24.com/southafrica/news/scam-accused-woman-from-randfontein-was-convicted-of-29-counts-of-fraud-in-2019-20261213/",
-      "category": "crime",
       "community": false,
       "sources": [
         "News24"
