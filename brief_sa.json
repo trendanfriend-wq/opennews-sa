@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T16:48:00.284981+02:00",
-  "sa_count": 467,
+  "generated_at": "2026-12-13T16:55:13.982157+02:00",
+  "sa_count": 469,
   "hero_headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
   "sa_top": [
     {
@@ -56,6 +56,17 @@
       "community": false,
       "sources": [
         "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-13T00:00:00+02:00"
+    },
+    {
+      "headline": "LIVE | Premier League: Arsenal v Bournemouth",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-tottenham-hotspur-v-arsenal-20261206-0681",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Sport24",
         "News24"
       ],
       "published_at": "2026-12-13T00:00:00+02:00"
@@ -154,18 +165,6 @@
       "published_at": "2026-12-07T10:59:04+02:00"
     },
     {
-      "headline": "South Africa's Transnet declares force\u00a0majeure after cybersecurity incident",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-06T21:42+02:00"
-    },
-    {
       "headline": "Ambassador Roelf Meyer\u2019s \u2018non-paper\u2019 sparks controversy, confusion",
       "link": "https://www.dailymaverick.co.za/article/2026-12-13-ambassador-roelf-meyers-non-paper-sparks-controversy-confusion/",
       "category": "news",
@@ -244,6 +243,16 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-13T08:57+02:00"
+    },
+    {
+      "headline": "Ndwandwe overcomes teen drug addiction to become SA boxing champ",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-13-ndwandwe-overcomes-teen-drug-addiction-to-become-sa-boxing-champ/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-13T15:39:09+02:00"
     },
     {
       "headline": "Netflix\u2019s reported World Cup deal latest test of sport\u2019s love affair with streaming",
@@ -501,16 +510,6 @@
       "headline": "IZAAK BREITENBACH | How the humble chicken supports economic growth",
       "link": "https://www.timeslive.co.za/opinion/2026-12-12-izaak-breitenbach-how-the-humble-chicken-supports-economic-growth/",
       "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "MAKHUDU SEFARA | All cried out over the inevitable demise of \u2018The Star\u2019",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-12-makhudu-sefara-all-cried-out-over-the-inevitable-demise-of-the-star/",
-      "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
