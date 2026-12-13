@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:24:56.432423+02:00",
-  "sa_count": 472,
+  "generated_at": "2026-12-13T18:55:16.829173+02:00",
+  "sa_count": 471,
   "hero_headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
   "sa_top": [
     {
@@ -55,6 +55,17 @@
       "community": false,
       "sources": [
         "Sport24",
+        "News24"
+      ],
+      "published_at": "2026-12-13T00:00:00+02:00"
+    },
+    {
+      "headline": "Monday\u2019s weather: thunderstorms in Gauteng, rain in KZN, heat in the Northern Cape",
+      "link": "https://www.ewn.co.za/weather-hot-in-cape-town-on-thursday-as-gauteng-braces-for-thunderstorms/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN",
         "News24"
       ],
       "published_at": "2026-12-13T00:00:00+02:00"
@@ -150,6 +161,18 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-13T11:15:43+02:00"
+    },
+    {
+      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-07T21:47+02:00"
     },
     {
       "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
@@ -254,6 +277,16 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-13T08:57+02:00"
+    },
+    {
+      "headline": "Odegaard double helps Arsenal thrash Bournemouth, stretch lead to six points",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-13-odegaard-double-helps-arsenal-thrash-bournemouth-stretch-lead-to-six-points/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-13T18:29:57+02:00"
     },
     {
       "headline": "Ndwandwe overcomes teen drug addiction to become SA boxing champ",
@@ -479,36 +512,6 @@
       "headline": "\u2018Struggle parties\u2019 lose their appeal as voters insist on solutions",
       "link": "https://www.timeslive.co.za/politics/2026-12-12-struggle-parties-lose-their-appeal-as-voters-insist-on-solutions/",
       "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "EDITORIAL | The G20 is bigger than Trump\u2019s prejudices",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-12-editorial-the-g20-is-bigger-than-trumps-prejudices/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "MATHATHA TSEDU | Don\u2019t walk away from the fight for transformation, judge Motha",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-12-mathatha-tsedu-dont-walk-away-from-the-fight-for-transformation-judge-motha/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "OLIVER VARGAS | G20 summit in US sidelines Global South priorities",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-12-oliver-vargas-g20-summit-in-us-sidelines-global-south-priorities/",
-      "category": "world",
       "community": false,
       "sources": [
         "TimesLIVE"
