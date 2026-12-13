@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:25:33.077379+02:00",
+  "generated_at": "2026-12-13T14:55:19.053684+02:00",
   "sa_count": 465,
   "hero_headline": "Mbuthuma brace leads Pirates to Carling Cup glory over Chiefs",
   "sa_top": [
@@ -27,6 +27,17 @@
       "published_at": "2026-12-13T12:55:02+02:00"
     },
     {
+      "headline": "ANC warns ambassadors to stick to mandates amid row over Roelf Meyer's reported US minerals offer",
+      "link": "https://www.ewn.co.za/2026/12/13/anc-warns-ambassadors-to-stick-to-mandates-amid-row-over-roelf-meyers-reported-us-minerals-offer",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-13T00:00:00+02:00"
+    },
+    {
       "headline": "Signed \u2018Ouman\u2019: SA father\u2019s farewell to son killed in Pakistan mine attack",
       "link": "https://www.news24.com/southafrica/crime-and-courts/signed-ouman-sa-fathers-farewell-to-son-killed-in-pakistan-mine-attack-20261212/",
       "category": "crime",
@@ -36,6 +47,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-12T02:00:00Z"
+    },
+    {
+      "headline": "Three bodies found in Toyota Avanza after Khayelitsha shooting",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-13-three-bodies-found-in-toyota-avanza-after-khayelitsha-shooting/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-13T14:22:56+02:00"
     },
     {
       "headline": "\u2018This is sexist bullying\u2019: Zille clashes with Joburg councillors over her name",
@@ -132,18 +153,6 @@
         "News24"
       ],
       "published_at": "2026-12-07T10:59:04+02:00"
-    },
-    {
-      "headline": "South Africa's Transnet declares force\u00a0majeure after cybersecurity incident",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-06T21:42+02:00"
     },
     {
       "headline": "Five years on, justice for Babita Deokaran remains elusive, whistleblowers remain exposed",
@@ -501,16 +510,6 @@
       "headline": "Q&A with MEC Anroux Marais on gang-related mass shootings on Cape Flats",
       "link": "https://www.timeslive.co.za/opinion/2026-12-12-qa-with-anroux-marais-western-cape-minister-of-police-oversight-and-community-safety/",
       "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T00:00:00+02:00"
-    },
-    {
-      "headline": "It\u2019s time to cast your vote for Mampara of the Year",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-12-its-time-to-cast-your-vote-for-mampara-of-the-year/",
-      "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
