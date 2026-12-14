@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:54:49.458885+02:00",
+  "generated_at": "2026-12-14T23:25:15.364420+02:00",
   "sa_count": 499,
   "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
   "sa_top": [
@@ -46,6 +46,17 @@
         "News24"
       ],
       "published_at": "2026-12-14T21:35+02:00"
+    },
+    {
+      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
+      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T18:02:34.337Z"
     },
     {
       "headline": "England recall Carse for Proteas Tests after nightclub incident",
@@ -294,46 +305,6 @@
       "published_at": "2026-12-14T12:20:34+02:00"
     },
     {
-      "headline": "Airburn Sounds lands first sync deal with \u2018Spinners\u2019 drama",
-      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-14-airburn-sounds-lands-first-sync-deal-with-spinners-drama/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T11:16:46+02:00"
-    },
-    {
-      "headline": "Hefty $1.2bn tax could force Volkswagen to quit India",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-14-hefty-12bn-tax-could-force-volkswagen-to-quit-india/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T11:11:25+02:00"
-    },
-    {
-      "headline": "One drunk-driving arrest every hour in Joburg",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-one-drunk-driving-arrest-every-hour-in-joburg/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T11:01:48+02:00"
-    },
-    {
-      "headline": "Price beats promotions for stokvel grocery shoppers",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-price-beats-promotions-for-stokvel-grocery-shoppers/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T11:00:00+02:00"
-    },
-    {
       "headline": "Imports destroying local production in SA\u2019s renewable industry",
       "link": "https://www.dailymaverick.co.za/opinionista/2026-12-14-imports-destroying-local-production-in-sas-renewable-industry/",
       "category": "news",
@@ -494,24 +465,54 @@
       "published_at": "2026-12-14T11:34+02:00"
     },
     {
-      "headline": "Man United fans show up for their team and themselves",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-man-united-fans-show-up-for-their-team-and-themselves/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-14T10:59+02:00"
-    },
-    {
-      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
-      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
+      "headline": "Pieter Coetz\u00e9 stresses the importance of paying for swimmers to compete internationally",
+      "link": "https://www.timeslive.co.za/sport/2026-12-14-pieter-coetze-stresses-the-importance-of-paying-for-swimmers-to-compete-internationally/",
       "category": "sport",
       "community": false,
       "sources": [
-        "News24"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-14T18:02:34.337Z"
+      "published_at": "2026-12-14T17:05:00+02:00"
+    },
+    {
+      "headline": "Moremi adamant Pirates can win treble again after Carling triumph",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-moremi-adamant-pirates-can-win-treble-again-after-carling-triumph/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T15:25:00+02:00"
+    },
+    {
+      "headline": "Hlatshwayo\u2019s stable must quickly overcome weekend defeats",
+      "link": "https://www.timeslive.co.za/sport/2026-12-14-hlatshwayos-stable-must-quickly-overcome-weekend-defeats/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T14:24:29+02:00"
+    },
+    {
+      "headline": "\u2018We must embrace and celebrate this moment\u2019, says Williams ahead of PSG clash",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-we-must-embrace-and-celebrate-this-moment-says-williams-ahead-of-psg-clash/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T13:55:35+02:00"
+    },
+    {
+      "headline": "BMA deploys more staff at OR Tambo after passport control delays",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-bma-deploys-more-staff-at-or-tambo-after-passport-control-delays/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T13:36:46+02:00"
     }
   ]
 }
