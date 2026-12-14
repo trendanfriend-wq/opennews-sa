@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T06:55:29.586366+02:00",
-  "sa_count": 463,
+  "generated_at": "2026-12-14T07:37:31.254018+02:00",
+  "sa_count": 466,
   "hero_headline": "Pirates coach Ouaddou says KO hero Mbuthuma nearly quit football due to critics",
   "sa_top": [
     {
@@ -160,16 +160,24 @@
       "published_at": "2026-12-14T00:00:00+02:00"
     },
     {
-      "headline": "Pakistan PM sends condolences after militants killed two South Africans",
-      "link": "https://www.ewn.co.za/2026/12/06/two-south-africans-killed-in-terror-attack-on-pakistans-reko-diq-mining-project",
-      "category": "crime",
+      "headline": "Operations stabilised at SA\u2019s ports of entry after OR Tambo International Airport delays: BMA",
+      "link": "https://www.ewn.co.za/2026/12/14/operations-stabilised-at-sa-s-ports-of-entry-after-or-tambo-international-airport-delays-bma",
+      "category": "world",
       "community": false,
       "sources": [
-        "EWN",
-        "TimesLIVE",
-        "News24"
+        "EWN"
       ],
-      "published_at": "2026-12-08T11:54:25+02:00"
+      "published_at": "2026-12-14T00:00:00+02:00"
+    },
+    {
+      "headline": "Somali Airlines takes wing again, 35 years after ceasing operations",
+      "link": "https://www.ewn.co.za/2026/12/14/somali-airlines-takes-wing-again-35-years-after-ceasing-operations",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-14T00:00:00+02:00"
     },
     {
       "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
@@ -335,6 +343,16 @@
       "published_at": "2026-12-14T00:00:00+02:00"
     },
     {
+      "headline": "Man United facing Premier League relegation, but Pochettino urges players to believe",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/man-united-facing-premier-league-relegation-but-pochettino-urges-players-to-believe-20261214/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-14T00:00:00+02:00"
+    },
+    {
       "headline": "CORRECTED-UPDATE 6-Death toll from Serbian blasts rises to 13, government seeks cause",
       "link": "https://www.dailymaverick.co.za/article/2026-12-13-corrected-update-6-death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause/",
       "category": "politics",
@@ -475,16 +493,6 @@
       "published_at": "2026-12-13T19:47+02:00"
     },
     {
-      "headline": "Black gold \u2014 why coal is defying the odds and delivering big returns",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-13-black-gold-why-coal-is-defying-the-odds-and-delivering-big-returns/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-13T19:22+02:00"
-    },
-    {
       "headline": "BLAST FROM THE PAST | Nice weather for ducks as the Proteas are thumped in Sydney",
       "link": "https://www.timeslive.co.za/sport/2026-12-14-blast-from-the-past-nice-weather-for-ducks-as-the-proteas-are-thumped-in-sydney/",
       "category": "sport",
@@ -503,18 +511,6 @@
         "EWN"
       ],
       "published_at": "2026-12-14T00:00:00+02:00"
-    },
-    {
-      "headline": "Cricket SA puts more tickets on sale for Newlands Proteas-England Test",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-06-promise-of-more-tickets-for-newlands-test-after-public-outcry/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-08T10:55:52+02:00"
     }
   ]
 }
