@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T00:56:24.296497+02:00",
-  "sa_count": 484,
+  "generated_at": "2026-12-15T01:25:10.722037+02:00",
+  "sa_count": 485,
   "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
   "sa_top": [
     {
@@ -24,17 +24,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T15:45+02:00"
-    },
-    {
-      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
-      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T18:02:34.337Z"
     },
     {
       "headline": "WATCH LIVE | Manamela outlines higher education plans for 2027",
@@ -201,16 +190,6 @@
       "published_at": "2026-12-14T13:25:56+02:00"
     },
     {
-      "headline": "Warehouse owner allegedly offered cop R100k bribe during immigration bust",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-warehouse-owner-allegedly-offered-cop-r100k-bribe-during-immigration-bust/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T12:56:30+02:00"
-    },
-    {
       "headline": "Barclays reviewing return to office policy after staff backlash, memo\u00a0shows",
       "link": "https://www.dailymaverick.co.za/article/2026-12-14-barclays-reviewing-return-to-office-policy-after-staff-backlash-memo-shows/",
       "category": "news",
@@ -361,6 +340,16 @@
       "published_at": "2026-12-14T15:26+02:00"
     },
     {
+      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
+      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-14T18:02:34.337Z"
+    },
+    {
       "headline": "Pieter Coetz\u00e9 stresses the importance of paying for swimmers to compete internationally",
       "link": "https://www.timeslive.co.za/sport/2026-12-14-pieter-coetze-stresses-the-importance-of-paying-for-swimmers-to-compete-internationally/",
       "category": "sport",
@@ -421,16 +410,6 @@
       "published_at": "2026-12-14T13:36:46+02:00"
     },
     {
-      "headline": "Australia coach McDonald dismisses talk of Lyon slipping to fourth-choice spinner",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-14-australia-coach-mcdonald-dismisses-talk-of-lyon-slipping-to-fourth-choice-spinner/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T13:10:00+02:00"
-    },
-    {
       "headline": "BIG READ | Can academy graduates drive Pirates and Chiefs to glory in Soweto derby Carling Knockout final?",
       "link": "https://dfa.co.za/sport/2026-12-11-soweto-derby-ten-players-who-could-shape-the-carling-knockout-final/",
       "category": "sport",
@@ -440,6 +419,16 @@
         "News24"
       ],
       "published_at": "2026-12-12T09:16:03.962Z"
+    },
+    {
+      "headline": "Warehouse owner allegedly offered cop R100k bribe during immigration bust",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-warehouse-owner-allegedly-offered-cop-r100k-bribe-during-immigration-bust/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T12:56:30+02:00"
     },
     {
       "headline": "Accused fake cop in court over alleged mine takeover",
@@ -510,6 +499,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T09:17:58+02:00"
+    },
+    {
+      "headline": "China confronts US carmakers over proposed Chinese car ban",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-14-china-confronts-us-carmakers-over-proposed-chinese-car-ban/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T07:53:08+02:00"
     }
   ]
 }
