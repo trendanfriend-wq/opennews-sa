@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T22:58:34.345826+02:00",
-  "sa_count": 474,
+  "generated_at": "2026-12-13T23:26:47.049285+02:00",
+  "sa_count": 475,
   "hero_headline": "Inquest opened after bodies of two children found in deep freezer at grandmother\u2019s home",
   "sa_top": [
     {
@@ -162,16 +162,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-13T11:45:00+02:00"
-    },
-    {
-      "headline": "ANCYL wants Roelf Meyer recalled over controversial US mineral and gas proposals",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-13-ancyl-wants-roelf-meyer-recalled-over-controversial-us-mineral-and-gas-proposals/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-13T11:15:43+02:00"
     },
     {
       "headline": "CORRECTED-UPDATE 6-Death toll from Serbian blasts rises to 13, government seeks cause",
@@ -404,14 +394,14 @@
       "published_at": "2026-12-13T11:35:00+02:00"
     },
     {
-      "headline": "Proteas\u2019 greater depth gives them an advantage against England",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-13-proteas-greater-depth-gives-them-advantage-against-england/",
-      "category": "sport",
+      "headline": "ANCYL wants Roelf Meyer recalled over controversial US mineral and gas proposals",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-13-ancyl-wants-roelf-meyer-recalled-over-controversial-us-mineral-and-gas-proposals/",
+      "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-13T11:11:00+02:00"
+      "published_at": "2026-12-13T11:15:43+02:00"
     },
     {
       "headline": "In Sunday. | Roelf Meyer\u2019s mandate row, Ramaphosa ready for Madlanga, no IV feeding bags",
@@ -506,6 +496,16 @@
     {
       "headline": "\u2018I was testing ideas\u2019: Roelf Meyer insists he never offered US $31bn deal",
       "link": "https://www.timeslive.co.za/politics/2026-12-12-meyer-i-never-offered-us-a-31bn-deal/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-13T00:00:00+02:00"
+    },
+    {
+      "headline": "EDITORIAL | The Constitution can\u2019t be blamed for misgovernance",
+      "link": "https://www.timeslive.co.za/opinion/2026-12-12-editorial-the-constitution-cant-be-blamed-for-misgovernance/",
       "category": "politics",
       "community": false,
       "sources": [
