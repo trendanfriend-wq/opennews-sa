@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:24:44.755554+02:00",
+  "generated_at": "2026-12-14T22:54:49.458885+02:00",
   "sa_count": 499,
   "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
   "sa_top": [
@@ -37,17 +37,6 @@
       "published_at": "2026-12-14T12:10:35+02:00"
     },
     {
-      "headline": "WATCH LIVE | Manamela outlines higher education plans for 2027",
-      "link": "https://www.timeslive.co.za/news/2026-12-14-watch-live-manamela-outlines-higher-education-plans-for-2027/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-14T10:30:57+02:00"
-    },
-    {
       "headline": "Barclays reviewing return to office policy after staff backlash, memo\u00a0shows",
       "link": "https://www.dailymaverick.co.za/article/2026-12-14-barclays-reviewing-return-to-office-policy-after-staff-backlash-memo-shows/",
       "category": "news",
@@ -79,6 +68,17 @@
         "News24"
       ],
       "published_at": "2026-12-14T11:48:58+02:00"
+    },
+    {
+      "headline": "WATCH LIVE | Manamela outlines higher education plans for 2027",
+      "link": "https://www.timeslive.co.za/news/2026-12-14-watch-live-manamela-outlines-higher-education-plans-for-2027/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-14T10:30:57+02:00"
     },
     {
       "headline": "WATCH LIVE | Madlanga commission hearings",
