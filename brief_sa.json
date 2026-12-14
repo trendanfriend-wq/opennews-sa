@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:25:15.364420+02:00",
+  "generated_at": "2026-12-14T23:58:25.616893+02:00",
   "sa_count": 499,
   "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
   "sa_top": [
@@ -48,17 +48,6 @@
       "published_at": "2026-12-14T21:35+02:00"
     },
     {
-      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
-      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T18:02:34.337Z"
-    },
-    {
       "headline": "England recall Carse for Proteas Tests after nightclub incident",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-14-england-recall-carse-for-proteas-tests-after-nightclub-incident/",
       "category": "sport",
@@ -68,17 +57,6 @@
         "News24"
       ],
       "published_at": "2026-12-14T16:27:12+02:00"
-    },
-    {
-      "headline": "GREG BECKER | How I spent 10 hours at wet Newlands buying Test cricket tickets",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-14-greg-becker-how-i-spent-10-hours-at-wet-newlands-buying-test-cricket-tickets/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-14T11:48:58+02:00"
     },
     {
       "headline": "WATCH LIVE | Manamela outlines higher education plans for 2027",
@@ -112,6 +90,17 @@
         "News24"
       ],
       "published_at": "2026-12-14T00:00:00+02:00"
+    },
+    {
+      "headline": "GREG BECKER | How I spent 10 hours at wet Newlands buying Test cricket tickets",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-14-greg-becker-how-i-spent-10-hours-at-wet-newlands-buying-test-cricket-tickets/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-14T11:48:58+02:00"
     },
     {
       "headline": "Pirates coach Ouaddou says KO hero Mbuthuma nearly quit football due to critics",
@@ -455,14 +444,14 @@
       "published_at": "2026-12-14T12:39+02:00"
     },
     {
-      "headline": "Sportswomen turn to OnlyFans to finance their training and competing",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-sportswomen-turn-to-onlyfans-to-finance-their-training-and-competing/",
-      "category": "business",
+      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
+      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "News24"
       ],
-      "published_at": "2026-12-14T11:34+02:00"
+      "published_at": "2026-12-14T18:02:34.337Z"
     },
     {
       "headline": "Pieter Coetz\u00e9 stresses the importance of paying for swimmers to compete internationally",
@@ -513,6 +502,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T13:36:46+02:00"
+    },
+    {
+      "headline": "Australia coach McDonald dismisses talk of Lyon slipping to fourth-choice spinner",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-14-australia-coach-mcdonald-dismisses-talk-of-lyon-slipping-to-fourth-choice-spinner/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T13:10:00+02:00"
     }
   ]
 }
