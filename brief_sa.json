@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:55:44.590898+02:00",
+  "generated_at": "2026-12-14T19:24:49.007880+02:00",
   "sa_count": 495,
   "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
   "sa_top": [
@@ -101,6 +101,16 @@
         "News24"
       ],
       "published_at": "2026-12-14T04:30:00+02:00"
+    },
+    {
+      "headline": "Attorney Precious Muleya jailed for 10 years over R5.2m RAF fraud",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-attorney-precious-muleya-jailed-for-10-years-over-r52m-raf-fraud/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T19:12:31+02:00"
     },
     {
       "headline": "DA pushes back against investigation into MP Kohler-Barnard",
@@ -501,16 +511,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T10:05:00+02:00"
-    },
-    {
-      "headline": "\u2018A lot of frustration\u2019: Man United\u2019s relegation fears grow after loss at last-placed Palace",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-a-lot-of-frustration-man-uniteds-relegation-fears-grow-after-loss-at-last-placed-palace/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T08:56:13+02:00"
     }
   ]
 }
