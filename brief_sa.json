@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:57:06.931354+02:00",
-  "sa_count": 496,
+  "generated_at": "2026-12-14T18:24:50.671933+02:00",
+  "sa_count": 497,
   "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
   "sa_top": [
     {
@@ -110,6 +110,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T17:34:09+02:00"
+    },
+    {
+      "headline": "Roelf Meyer debacle: Can SA really offer the US first dibs on its minerals?",
+      "link": "https://www.news24.com/business/companies/roelf-meyer-debacle-can-sa-really-offer-the-us-first-dibs-on-its-minerals-20261214/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-14T16:01:10.647Z"
     },
     {
       "headline": "Zuma gives forensic attorneys three months to probe MKP\u2019s councillor lists",
@@ -501,16 +511,6 @@
         "News24"
       ],
       "published_at": "2026-12-12T09:16:03.962Z"
-    },
-    {
-      "headline": "Bulelani Ngcuka caught up in R25m social housing fallout",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-bulelani-ngcuka-caught-up-in-r25m-social-housing-fallout/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T04:30:00+02:00"
     }
   ]
 }
