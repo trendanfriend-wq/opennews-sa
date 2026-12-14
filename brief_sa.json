@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:24:49.007880+02:00",
-  "sa_count": 495,
+  "generated_at": "2026-12-14T19:54:43.680283+02:00",
+  "sa_count": 497,
   "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
   "sa_top": [
     {
@@ -293,34 +293,14 @@
       "published_at": "2026-12-14T09:17:58+02:00"
     },
     {
-      "headline": "China confronts US carmakers over proposed Chinese car ban",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-14-china-confronts-us-carmakers-over-proposed-chinese-car-ban/",
-      "category": "world",
+      "headline": "Transnet battles old ghosts as Durban port delays persist",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-14-transnet-battles-old-ghosts-as-durban-port-delays-persist/",
+      "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-14T07:53:08+02:00"
-    },
-    {
-      "headline": "Meta\u2019s Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-14-metas-instagram-facebook-whatsapp-recover-after-outage-hits-thousands-of-users/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T07:42:59+02:00"
-    },
-    {
-      "headline": "Anthropic CEO: \u2018We don\u2019t know\u2019 how AI models work",
-      "link": "https://www.news24.com/business/tech/anthropic-ceo-we-dont-know-how-ai-models-work-20261214/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "Fin24"
-      ],
-      "published_at": "2026-12-14T05:51:16.777Z"
+      "published_at": "2026-12-14T19:53+02:00"
     },
     {
       "headline": "When beer is cheaper than bread, children end up paying the price",
@@ -473,6 +453,16 @@
       "published_at": "2026-12-14T15:25:00+02:00"
     },
     {
+      "headline": "Hlatshwayo\u2019s stable must quickly overcome weekend defeats",
+      "link": "https://www.timeslive.co.za/sport/2026-12-14-hlatshwayos-stable-must-quickly-overcome-weekend-defeats/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T14:24:29+02:00"
+    },
+    {
       "headline": "\u2018We must embrace and celebrate this moment\u2019, says Williams ahead of PSG clash",
       "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-we-must-embrace-and-celebrate-this-moment-says-williams-ahead-of-psg-clash/",
       "category": "sport",
@@ -511,6 +501,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T10:05:00+02:00"
+    },
+    {
+      "headline": "\u2018A lot of frustration\u2019: Man United\u2019s relegation fears grow after loss at last-placed Palace",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-a-lot-of-frustration-man-uniteds-relegation-fears-grow-after-loss-at-last-placed-palace/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T08:56:13+02:00"
     }
   ]
 }
