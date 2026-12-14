@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-14T20:54:46.019921+02:00",
-  "sa_count": 500,
-  "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
+  "generated_at": "2026-12-14T21:24:35.278677+02:00",
+  "sa_count": 497,
+  "hero_headline": "\u201811 hours in the queue\u2019: Newlands Test ticket sale leaves fans gutted",
   "sa_top": [
+    {
+      "headline": "\u201811 hours in the queue\u2019: Newlands Test ticket sale leaves fans gutted",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-13-newlands-fans-left-frustrated-by-in-person-ticket-sale/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T20:59:45+02:00"
+    },
     {
       "headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
       "link": "https://www.ewn.co.za/2026/12/14/madlanga-commission-set-to-hear-testimony-from-npa-head-andy-mothibi",
@@ -57,17 +68,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T09:31:07+02:00"
-    },
-    {
-      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
-      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T18:02:34.337Z"
     },
     {
       "headline": "England recall Carse for Proteas Tests after nightclub incident",
@@ -314,16 +314,6 @@
       "published_at": "2026-12-14T11:00:00+02:00"
     },
     {
-      "headline": "Mine bosses break silence on Roelf Meyer\u2019s US proposal",
-      "link": "https://www.timeslive.co.za/news/2026-12-14-mine-bosses-break-silence-on-roelf-meyers-us-proposal/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T09:17:58+02:00"
-    },
-    {
       "headline": "It\u2019s rubbish \u2014 Joburg residents hit by service delivery failures on multiple fronts",
       "link": "https://www.dailymaverick.co.za/article/2026-12-14-its-rubbish-joburg-residents-hit-by-service-delivery-failures-on-multiple-fronts/",
       "category": "news",
@@ -484,24 +474,14 @@
       "published_at": "2026-12-14T09:38+02:00"
     },
     {
-      "headline": "French presidential candidate Lisnard draws large crowd at Lyon rally",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-french-presidential-candidate-lisnard-draws-large-crowd-at-lyon-rally/",
-      "category": "politics",
+      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
+      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "News24"
       ],
-      "published_at": "2026-12-14T09:06+02:00"
-    },
-    {
-      "headline": "Thank you, from all of us at Daily Maverick",
-      "link": "https://www.dailymaverick.co.za/article/3000875-a-thank-you-from-all-of-us-at-daily-maverick-1",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-14T09:02+02:00"
+      "published_at": "2026-12-14T18:02:34.337Z"
     },
     {
       "headline": "Pieter Coetz\u00e9 stresses the importance of paying for swimmers to compete internationally",
@@ -512,6 +492,26 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T17:05:00+02:00"
+    },
+    {
+      "headline": "Moremi adamant Pirates can win treble again after Carling triumph",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-moremi-adamant-pirates-can-win-treble-again-after-carling-triumph/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T15:25:00+02:00"
+    },
+    {
+      "headline": "Hlatshwayo\u2019s stable must quickly overcome weekend defeats",
+      "link": "https://www.timeslive.co.za/sport/2026-12-14-hlatshwayos-stable-must-quickly-overcome-weekend-defeats/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T14:24:29+02:00"
     }
   ]
 }
