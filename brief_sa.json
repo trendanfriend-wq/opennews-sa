@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T20:24:52.655033+02:00",
-  "sa_count": 498,
+  "generated_at": "2026-12-14T20:54:46.019921+02:00",
+  "sa_count": 500,
   "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
   "sa_top": [
     {
@@ -59,6 +59,17 @@
       "published_at": "2026-12-14T09:31:07+02:00"
     },
     {
+      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
+      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T18:02:34.337Z"
+    },
+    {
       "headline": "England recall Carse for Proteas Tests after nightclub incident",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-14-england-recall-carse-for-proteas-tests-after-nightclub-incident/",
       "category": "sport",
@@ -111,6 +122,26 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T19:12:31+02:00"
+    },
+    {
+      "headline": "Lula slams US for excluding South Africa from G20 summit, says tariffs weaponise trade",
+      "link": "https://www.news24.com/world/lula-slams-us-for-excluding-south-africa-from-g20-summit-says-tariffs-weaponise-trade-20261214/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-14T18:45:32.023Z"
+    },
+    {
+      "headline": "\u2018Let ubuntu wait\u2019: Mashaba\u2019s blitz rolls through Highlands North",
+      "link": "https://www.news24.com/southafrica/news/let-ubuntu-wait-mashabas-blitz-rolls-through-highlands-north-20261214/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-14T18:26:02.498Z"
     },
     {
       "headline": "DA pushes back against investigation into MP Kohler-Barnard",
@@ -293,6 +324,46 @@
       "published_at": "2026-12-14T09:17:58+02:00"
     },
     {
+      "headline": "It\u2019s rubbish \u2014 Joburg residents hit by service delivery failures on multiple fronts",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-14-its-rubbish-joburg-residents-hit-by-service-delivery-failures-on-multiple-fronts/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-14T20:50+02:00"
+    },
+    {
+      "headline": "MPs grill environment department over missing reports on state of provincial parks",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-14-mps-grill-environment-department-over-missing-reports-on-state-of-provincial-parks/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-14T20:36+02:00"
+    },
+    {
+      "headline": "March and March encampment turns Durban refugee office into \u2018no-go\u2019 zone for migrants",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-14-march-and-march-encampment-turns-durban-refugee-office-into-no-go-zone-for-migrants/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-14T20:30+02:00"
+    },
+    {
+      "headline": "Lots of welcome flags, but still no Blue Flags for Durban",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-14-lots-of-welcome-flags-but-still-no-blue-flags-for-durban/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-14T20:25+02:00"
+    },
+    {
       "headline": "South Africa\u2019s beaches put to the test: Where it\u2019s safe to swim",
       "link": "https://www.dailymaverick.co.za/article/2026-12-14-south-africas-beaches-put-to-the-test-where-its-safe-to-swim/",
       "category": "news",
@@ -433,46 +504,6 @@
       "published_at": "2026-12-14T09:02+02:00"
     },
     {
-      "headline": "Japan passes two-year food tax cut in win for PM Takaichi",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-14T08:54+02:00"
-    },
-    {
-      "headline": "One dead, 50 feared trapped after coal mine explosion in eastern India",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-one-dead-50-feared-trapped-after-coal-mine-explosion-in-eastern-india/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-14T08:49+02:00"
-    },
-    {
-      "headline": "Australia marks anniversary of deadly Bondi shooting with tributes, calls for unity",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-australia-marks-anniversary-of-deadly-bondi-shooting-with-tributes-calls-for-unity/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-14T08:41+02:00"
-    },
-    {
-      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
-      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-14T18:02:34.337Z"
-    },
-    {
       "headline": "Pieter Coetz\u00e9 stresses the importance of paying for swimmers to compete internationally",
       "link": "https://www.timeslive.co.za/sport/2026-12-14-pieter-coetze-stresses-the-importance-of-paying-for-swimmers-to-compete-internationally/",
       "category": "sport",
@@ -481,36 +512,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T17:05:00+02:00"
-    },
-    {
-      "headline": "Moremi adamant Pirates can win treble again after Carling triumph",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-moremi-adamant-pirates-can-win-treble-again-after-carling-triumph/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T15:25:00+02:00"
-    },
-    {
-      "headline": "Hlatshwayo\u2019s stable must quickly overcome weekend defeats",
-      "link": "https://www.timeslive.co.za/sport/2026-12-14-hlatshwayos-stable-must-quickly-overcome-weekend-defeats/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T14:24:29+02:00"
-    },
-    {
-      "headline": "\u2018We must embrace and celebrate this moment\u2019, says Williams ahead of PSG clash",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-we-must-embrace-and-celebrate-this-moment-says-williams-ahead-of-psg-clash/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T13:55:35+02:00"
     }
   ]
 }
