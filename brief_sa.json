@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:54:43.680283+02:00",
-  "sa_count": 497,
+  "generated_at": "2026-12-14T20:24:52.655033+02:00",
+  "sa_count": 498,
   "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
   "sa_top": [
     {
@@ -293,6 +293,36 @@
       "published_at": "2026-12-14T09:17:58+02:00"
     },
     {
+      "headline": "South Africa\u2019s beaches put to the test: Where it\u2019s safe to swim",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-14-south-africas-beaches-put-to-the-test-where-its-safe-to-swim/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-14T20:23+02:00"
+    },
+    {
+      "headline": "The psychology that can lead investors to make bad financial decisions",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-14-the-psychology-that-can-lead-investors-to-make-bad-financial-decisions/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-14T19:57+02:00"
+    },
+    {
+      "headline": "Nelson Mandela Bay coalition puts Kariega at the heart of its first 100 days",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-14-nelson-mandela-bay-coalition-puts-kariega-at-the-heart-of-its-first-100-days/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-14T19:55+02:00"
+    },
+    {
       "headline": "Transnet battles old ghosts as Durban port delays persist",
       "link": "https://www.dailymaverick.co.za/article/2026-12-14-transnet-battles-old-ghosts-as-durban-port-delays-persist/",
       "category": "news",
@@ -433,6 +463,16 @@
       "published_at": "2026-12-14T08:41+02:00"
     },
     {
+      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
+      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-14T18:02:34.337Z"
+    },
+    {
       "headline": "Pieter Coetz\u00e9 stresses the importance of paying for swimmers to compete internationally",
       "link": "https://www.timeslive.co.za/sport/2026-12-14-pieter-coetze-stresses-the-importance-of-paying-for-swimmers-to-compete-internationally/",
       "category": "sport",
@@ -471,46 +511,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T13:55:35+02:00"
-    },
-    {
-      "headline": "BMA deploys more staff at OR Tambo after passport control delays",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-bma-deploys-more-staff-at-or-tambo-after-passport-control-delays/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T13:36:46+02:00"
-    },
-    {
-      "headline": "Australia coach McDonald dismisses talk of Lyon slipping to fourth-choice spinner",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-14-australia-coach-mcdonald-dismisses-talk-of-lyon-slipping-to-fourth-choice-spinner/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T13:10:00+02:00"
-    },
-    {
-      "headline": "Ackerman delighted at how Bulls \u2018stayed in the fight\u2019 against Montpellier comeback",
-      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-14-ackerman-delighted-at-how-bulls-stayed-in-the-fight-against-montpellier-comeback/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T10:05:00+02:00"
-    },
-    {
-      "headline": "\u2018A lot of frustration\u2019: Man United\u2019s relegation fears grow after loss at last-placed Palace",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-a-lot-of-frustration-man-uniteds-relegation-fears-grow-after-loss-at-last-placed-palace/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T08:56:13+02:00"
     }
   ]
 }
