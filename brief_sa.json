@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:24:26.782651+02:00",
+  "generated_at": "2026-12-15T03:54:25.656223+02:00",
   "sa_count": 484,
   "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
   "sa_top": [
@@ -24,17 +24,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T15:45+02:00"
-    },
-    {
-      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
-      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T18:02:34.337Z"
     },
     {
       "headline": "WATCH LIVE | Manamela outlines higher education plans for 2027",
@@ -159,6 +148,36 @@
         "News24"
       ],
       "published_at": "2026-12-14T15:33:13.582Z"
+    },
+    {
+      "headline": "Wandile Sihlobo | Solid agricultural exports show resilience despite trade challenges",
+      "link": "https://www.news24.com/business/opinion/wandile-sihlobo-solid-agricultural-exports-show-resilience-despite-trade-challenges-20261215/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "KeyHealth ordered to fund teen\u2019s R7.3m treatment as appeal process continues",
+      "link": "https://www.news24.com/business/money/keyhealth-ordered-to-fund-teens-r73m-treatment-as-appeal-process-continues-20261215/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "\u2018The first reaction is shock\u2019: NTCSA turns to expropriation where powerline talks fail",
+      "link": "https://www.news24.com/business/companies/the-first-reaction-is-shock-ntcsa-turns-to-expropriation-where-powerline-talks-fail-20261215/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
       "headline": "Barclays reviewing return to office policy after staff backlash, memo\u00a0shows",
@@ -301,14 +320,14 @@
       "published_at": "2026-12-14T16:30+02:00"
     },
     {
-      "headline": "DM168 puzzle solutions",
-      "link": "https://www.dailymaverick.co.za/dm168-puzzle-solutions/",
-      "category": "news",
+      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
+      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "News24"
       ],
-      "published_at": "2026-12-14T15:26+02:00"
+      "published_at": "2026-12-14T18:02:34.337Z"
     },
     {
       "headline": "Pieter Coetz\u00e9 stresses the importance of paying for swimmers to compete internationally",
@@ -329,16 +348,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T16:27:12+02:00"
-    },
-    {
-      "headline": "Moremi adamant Pirates can win treble again after Carling triumph",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-moremi-adamant-pirates-can-win-treble-again-after-carling-triumph/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T15:25:00+02:00"
     },
     {
       "headline": "BIG READ | Can academy graduates drive Pirates and Chiefs to glory in Soweto derby Carling Knockout final?",
@@ -500,16 +509,6 @@
         "Fin24"
       ],
       "published_at": "2026-12-14T05:51:16.777Z"
-    },
-    {
-      "headline": "Bulelani Ngcuka caught up in R25m social housing fallout",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-bulelani-ngcuka-caught-up-in-r25m-social-housing-fallout/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T04:30:00+02:00"
     }
   ]
 }
