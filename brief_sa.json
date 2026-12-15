@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:24:28.791780+02:00",
+  "generated_at": "2026-12-15T17:54:33.010631+02:00",
   "sa_count": 510,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
@@ -106,6 +106,16 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
+      "headline": "Danny Jordaan loses high court bid to review trial ruling",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-danny-jordaan-loses-high-court-bid-to-review-trial-ruling/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T17:41:16+02:00"
+    },
+    {
       "headline": "WATCH | Around 8,000 guns reported stolen annually, Cachalia tells Madlanga",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-watch-around-8000-guns-reported-stolen-annually-cachalia-tells-madlanga/",
       "category": "crime",
@@ -134,6 +144,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T16:02:27+02:00"
+    },
+    {
+      "headline": "\u2018Scary numbers\u2019: Mashaba asks Eskom for breathing room on Joburg\u2019s R7bn debt",
+      "link": "https://www.news24.com/business/climate-future/energy/scary-numbers-mashaba-asks-eskom-for-breathing-room-on-joburgs-r7bn-debt-20261215/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T15:24:06.274Z"
     },
     {
       "headline": "CRIME STATS | Fights and road rage among leading causes of North West murders",
@@ -494,26 +514,6 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T11:07+02:00"
-    },
-    {
-      "headline": "India-US agree to trade deal, targeting $500 bln trade by 2030",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-india-us-agree-to-trade-deal-targeting-500-bln-trade-by-2030/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T09:32+02:00"
-    },
-    {
-      "headline": "Australia\u2019s One Nation defends leader Pauline Hanson giving Guinness to reindeer",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-australias-one-nation-defends-leader-pauline-hanson-giving-guinness-to-reindeer/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T09:18+02:00"
     }
   ]
 }
