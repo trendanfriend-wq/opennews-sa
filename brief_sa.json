@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:54:38.920875+02:00",
+  "generated_at": "2026-12-15T20:24:28.044997+02:00",
   "sa_count": 513,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
@@ -436,6 +436,26 @@
       "published_at": "2026-12-15T07:36:16.724Z"
     },
     {
+      "headline": "Mzansi Philharmonic reclaims SA\u2019s classical voice as violin superstar Maxim Vengerov dazzles audiences",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-mzansi-philharmonic-reclaims-sas-classical-voice-as-violin-superstar-maxim-vengerov-dazzles-audiences/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T20:00+02:00"
+    },
+    {
+      "headline": "Police confident of breakthrough in murders of Gqeberha councillor and his wife",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-police-confident-of-breakthrough-in-murders-of-gqeberha-councillor-and-his-wife/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T19:54+02:00"
+    },
+    {
       "headline": "Hermanus volunteers race to save hundreds of chameleons before road construction",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-hermanus-volunteers-race-to-save-hundreds-of-chameleons-before-road-construction/",
       "category": "news",
@@ -494,26 +514,6 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T13:37+02:00"
-    },
-    {
-      "headline": "A Bucket Full Of Hope",
-      "link": "https://www.dailymaverick.co.za/cartoon/2026-12-15-a-bucket-full-of-hope/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T13:33+02:00"
-    },
-    {
-      "headline": "Resonate Podcast Festival makes African debut in Cape Town",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-resonate-podcast-festival-makes-african-debut-in-cape-town/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T12:20+02:00"
     }
   ]
 }
