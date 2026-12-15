@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T07:54:42.446895+02:00",
-  "sa_count": 492,
+  "generated_at": "2026-12-15T08:24:28.994346+02:00",
+  "sa_count": 495,
   "hero_headline": "US trade tensions casts shadow over G20 Summit",
   "sa_top": [
     {
@@ -351,6 +351,16 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
+      "headline": "Dustin Johnson leads former LIV players seeking more than $200m in unpaid wages",
+      "link": "https://www.news24.com/sport/dustin-johnson-leads-former-liv-players-seeking-more-than-200m-in-unpaid-wages-20261215/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
       "headline": "Barclays reviewing return to office policy after staff backlash, memo\u00a0shows",
       "link": "https://www.dailymaverick.co.za/article/2026-12-14-barclays-reviewing-return-to-office-policy-after-staff-backlash-memo-shows/",
       "category": "news",
@@ -421,36 +431,6 @@
       "published_at": "2026-12-14T20:25+02:00"
     },
     {
-      "headline": "South Africa\u2019s beaches put to the test: Where it\u2019s safe to swim",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-south-africas-beaches-put-to-the-test-where-its-safe-to-swim/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-14T20:23+02:00"
-    },
-    {
-      "headline": "The psychology that can lead investors to make bad financial decisions",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-the-psychology-that-can-lead-investors-to-make-bad-financial-decisions/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-14T19:57+02:00"
-    },
-    {
-      "headline": "Nelson Mandela Bay coalition puts Kariega at the heart of its first 100 days",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-nelson-mandela-bay-coalition-puts-kariega-at-the-heart-of-its-first-100-days/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-14T19:55+02:00"
-    },
-    {
       "headline": "Why Bok rugby and Spanish football have more in common than meets the eye",
       "link": "https://www.timeslive.co.za/sport/rugby/2026-12-15-why-bok-rugby-and-spanish-football-have-more-in-common-than-meets-the-eye/",
       "category": "sport",
@@ -510,6 +490,26 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T17:36:05+02:00"
+    },
+    {
+      "headline": "NPA head vows action on Andrew Chauke \u2018Big Five\u2019 claims",
+      "link": "https://www.timeslive.co.za/news/2026-12-14-npa-head-vows-action-on-andrew-chauke-big-five-claims/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T17:34:09+02:00"
+    },
+    {
+      "headline": "Ad hoc committee recommends perjury charge against ex-IDAC head Andrea Johnson",
+      "link": "https://www.news24.com/politics/ad-hoc-committee-recommends-perjury-charge-against-ex-idac-head-andrea-johnson-20261214/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-14T15:33:13.582Z"
     }
   ]
 }
