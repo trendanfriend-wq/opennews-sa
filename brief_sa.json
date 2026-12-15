@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T19:24:45.380544+02:00",
-  "sa_count": 510,
+  "generated_at": "2026-12-15T19:54:38.920875+02:00",
+  "sa_count": 513,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
     {
@@ -134,6 +134,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T18:45:37+02:00"
+    },
+    {
+      "headline": "Maumela trust races to court to stop resale of curator-auctioned Ferrari",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/maumela-trust-races-to-court-to-stop-resale-of-curator-auctioned-ferrari-20261215/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T17:44:09.012Z"
     },
     {
       "headline": "Danny Jordaan loses high court bid to review trial ruling",
@@ -426,6 +436,36 @@
       "published_at": "2026-12-15T07:36:16.724Z"
     },
     {
+      "headline": "Hermanus volunteers race to save hundreds of chameleons before road construction",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-hermanus-volunteers-race-to-save-hundreds-of-chameleons-before-road-construction/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T19:38+02:00"
+    },
+    {
+      "headline": "The business of airport infrastructure \u2014 brands that keep you flying",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-the-business-of-airport-infrastructure-brands-that-keep-you-flying/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T19:30+02:00"
+    },
+    {
+      "headline": "SA\u2019s beef export ambitions hinge on closing biosecurity gap",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-sas-beef-export-ambitions-hinge-on-closing-biosecurity-gap/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T19:30+02:00"
+    },
+    {
       "headline": "SA\u2019s HIV future depends on transparency, not optimism",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-sas-hiv-future-depends-on-transparency-not-optimism/",
       "category": "news",
@@ -474,46 +514,6 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T12:20+02:00"
-    },
-    {
-      "headline": "You said you wanted to help",
-      "link": "https://www.dailymaverick.co.za/article/3000975-you-said-you-wanted-to-help-1",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T11:51+02:00"
-    },
-    {
-      "headline": "Why is Cape Town still so divided? Urbanist Edgar Pieterse explains the housing crisis",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-why-is-cape-town-still-so-divided-urbanist-edgar-pieterse-explains-the-housing-crisis/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T11:30+02:00"
-    },
-    {
-      "headline": "Do we really need to drink two litres of water a day?",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-do-we-really-need-to-drink-two-litres-of-water-a-day/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T11:30+02:00"
-    },
-    {
-      "headline": "Icasa prepares court action to pull plug on Soweto\u2019s biggest community radio station",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-icasa-prepares-court-action-to-pull-plug-on-sowetos-biggest-community-radio-station/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T11:29+02:00"
     }
   ]
 }
