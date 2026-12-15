@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-15T08:24:28.994346+02:00",
-  "sa_count": 495,
-  "hero_headline": "US trade tensions casts shadow over G20 Summit",
+  "generated_at": "2026-12-15T08:54:36.372772+02:00",
+  "sa_count": 494,
+  "hero_headline": "WATCH | Fire breaks out at Shoprite in Phoenix Plaza",
   "sa_top": [
+    {
+      "headline": "WATCH | Fire breaks out at Shoprite in Phoenix Plaza",
+      "link": "https://www.ewn.co.za/2026/12/15/your-tuesday-top-stories-ekurhuleni-multi-vehicle-crash-probe-phoenix-plaza-fire-mothibi-on-idac",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T07:49:56+02:00"
+    },
     {
       "headline": "US trade tensions casts shadow over G20 Summit",
       "link": "https://www.ewn.co.za/2026/12/15/us-trade-tensions-casts-shadow-over-g20-summit",
@@ -79,16 +90,6 @@
         "News24"
       ],
       "published_at": "2026-12-14T11:48:58+02:00"
-    },
-    {
-      "headline": "WATCH | Fire breaks out at Shoprite in Phoenix Plaza",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-watch-fire-breaks-out-at-shoprite-in-phoenix-plaza/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T07:49:56+02:00"
     },
     {
       "headline": "EDITORIAL | Fighting violent crime takes more than roadblocks",
@@ -261,16 +262,6 @@
       "published_at": "2026-12-14T20:59:45+02:00"
     },
     {
-      "headline": "\u2018Let ubuntu wait\u2019: Mashaba\u2019s blitz rolls through Highlands North",
-      "link": "https://www.news24.com/southafrica/news/let-ubuntu-wait-mashabas-blitz-rolls-through-highlands-north-20261214/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-14T18:26:02.498Z"
-    },
-    {
       "headline": "Mashaba\u2019s push to restore order raises difficult questions",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-mashabas-push-to-restore-order-raises-difficult-questions/",
       "category": "news",
@@ -391,46 +382,6 @@
       "published_at": "2026-12-14T21:21+02:00"
     },
     {
-      "headline": "It\u2019s rubbish \u2014 Joburg residents hit by service delivery failures on multiple fronts",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-its-rubbish-joburg-residents-hit-by-service-delivery-failures-on-multiple-fronts/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-14T20:50+02:00"
-    },
-    {
-      "headline": "MPs grill environment department over missing reports on state of provincial parks",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-mps-grill-environment-department-over-missing-reports-on-state-of-provincial-parks/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-14T20:36+02:00"
-    },
-    {
-      "headline": "March and March encampment turns Durban refugee office into \u2018no-go\u2019 zone for migrants",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-march-and-march-encampment-turns-durban-refugee-office-into-no-go-zone-for-migrants/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-14T20:30+02:00"
-    },
-    {
-      "headline": "Lots of welcome flags, but still no Blue Flags for Durban",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-lots-of-welcome-flags-but-still-no-blue-flags-for-durban/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-14T20:25+02:00"
-    },
-    {
       "headline": "Why Bok rugby and Spanish football have more in common than meets the eye",
       "link": "https://www.timeslive.co.za/sport/rugby/2026-12-15-why-bok-rugby-and-spanish-football-have-more-in-common-than-meets-the-eye/",
       "category": "sport",
@@ -482,6 +433,16 @@
       "published_at": "2026-12-14T19:12:31+02:00"
     },
     {
+      "headline": "\u2018Let ubuntu wait\u2019: Mashaba\u2019s blitz rolls through Highlands North",
+      "link": "https://www.news24.com/southafrica/news/let-ubuntu-wait-mashabas-blitz-rolls-through-highlands-north-20261214/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-14T18:26:02.498Z"
+    },
+    {
       "headline": "DA pushes back against investigation into MP Kohler-Barnard",
       "link": "https://www.timeslive.co.za/politics/2026-12-14-da-pushes-back-against-investigation-into-mp-kohler-barnard/",
       "category": "politics",
@@ -510,6 +471,46 @@
         "News24"
       ],
       "published_at": "2026-12-14T15:33:13.582Z"
+    },
+    {
+      "headline": "\u2018In a world of thousands, I\u2019ve chosen one\u2019: EFF\u2019s Vuyani Pambo weds Malebo Moropa",
+      "link": "https://www.timeslive.co.za/politics/2026-12-14-in-a-world-of-thousands-ive-chosen-one-effs-vuyani-pambo-weds-malebo-moropa/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T15:11:07+02:00"
+    },
+    {
+      "headline": "WATCH | \u2018I can\u2019t score the goals\u2019: Da Cruz shifts responsibility to Chiefs\u2019 players",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-watch-i-cant-score-goals-da-cruz-shifts-responsibility-to-chiefs-players/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T15:00:00+02:00"
+    },
+    {
+      "headline": "Why the rare Knysna seahorse needs protecting",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-why-the-rare-knysna-seahorse-needs-protecting/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T14:27:21+02:00"
+    },
+    {
+      "headline": "Here are Sassa January grant payment dates",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-here-are-sassa-january-grant-payment-dates/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T13:25:56+02:00"
     }
   ]
 }
