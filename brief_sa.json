@@ -1,8 +1,41 @@
 {
-  "generated_at": "2026-12-15T09:24:26.413825+02:00",
+  "generated_at": "2026-12-15T09:54:30.359298+02:00",
   "sa_count": 494,
-  "hero_headline": "IN PICS | Fire engulfs Shoprite at Phoenix Plaza in Durban",
+  "hero_headline": "WATCH LIVE | Brown Mogotsi back in court",
   "sa_top": [
+    {
+      "headline": "WATCH LIVE | Brown Mogotsi back in court",
+      "link": "https://www.ewn.co.za/2026/12/08/brown-mogotsi-back-in-court-for-bail-bid-in-new-madlanga-commission-linked-case",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:42:00+02:00"
+    },
+    {
+      "headline": "Driverless taxi begins service in Seoul as South Korea chases US, China",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-driverless-taxi-begins-service-in-seoul-as-south-korea-chases-us-china/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:41+02:00"
+    },
+    {
+      "headline": "WATCH LIVE | Madlanga commission hearings",
+      "link": "https://www.ewn.co.za/2026/12/10/madlanga-commission-53-year-old-man-accused-of-disrupting-hearings-appears-in-court",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:34:42+02:00"
+    },
     {
       "headline": "IN PICS | Fire engulfs Shoprite at Phoenix Plaza in Durban",
       "link": "https://www.ewn.co.za/2026/12/15/firefighters-extinguishing-durbans-phoenix-plaza-blaze",
@@ -70,17 +103,6 @@
       "published_at": "2026-12-14T10:30:57+02:00"
     },
     {
-      "headline": "WATCH LIVE | Madlanga commission hearings",
-      "link": "https://www.ewn.co.za/2026/12/10/madlanga-commission-53-year-old-man-accused-of-disrupting-hearings-appears-in-court",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T09:31:07+02:00"
-    },
-    {
       "headline": "GREG BECKER | How I spent 10 hours at wet Newlands buying Test cricket tickets",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-14-greg-becker-how-i-spent-10-hours-at-wet-newlands-buying-test-cricket-tickets/",
       "category": "sport",
@@ -90,6 +112,66 @@
         "News24"
       ],
       "published_at": "2026-12-14T11:48:58+02:00"
+    },
+    {
+      "headline": "G20 summit opens with clash over South Africa\u2019s exclusion",
+      "link": "https://www.timeslive.co.za/politics/2026-12-15-g20-summit-opens-with-clash-over-south-africas-exclusion/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:43:43+02:00"
+    },
+    {
+      "headline": "Municipal debt to Eskom keeps worsening despite Treasury help",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-municipal-debt-to-eskom-keeps-worsening-despite-treasury-help/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:40:59+02:00"
+    },
+    {
+      "headline": "Hawks sting lawyers trying to bust out Benin fugitive",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-hawks-sting-lawyers-trying-to-bust-out-benin-fugitive/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:33:01+02:00"
+    },
+    {
+      "headline": "ANC 2027 conference may reshape GNU",
+      "link": "https://www.timeslive.co.za/politics/2026-12-15-anc-2027-conference-may-reshape-gnu/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:13:15+02:00"
+    },
+    {
+      "headline": "Massive fire tears through supermarket at Durban mall, smoke engulfs surrounding area",
+      "link": "https://www.news24.com/southafrica/news/massive-fire-tears-through-supermarket-at-durban-mall-smoke-engulfs-surrounding-area-20261215/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T07:47:00.705Z"
+    },
+    {
+      "headline": "Attorney and advocate accused of plot to bribe magistrate for release of Benin fugitive",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/attorney-and-advocate-accused-of-plot-to-bribe-magistrate-for-release-of-benin-fugitive-20261215/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T07:36:16.724Z"
     },
     {
       "headline": "EDITORIAL | Fighting violent crime takes more than roadblocks",
@@ -242,6 +324,46 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
+      "headline": "3 people accused of trying to bribe magistrate to free Benin national, son expected in court",
+      "link": "https://www.ewn.co.za/2026/12/15/3-people-accused-of-trying-to-bribe-magistrate-to-free-benin-national-son-expected-in-court",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "LIVE | Madlanga Commission of Inquiry",
+      "link": "https://www.ewn.co.za/2026/12/15/live-madlanga-commission-of-inquiry-56",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "2 more suspects arrested in connection to R521m Limpopo water revitalisation project graft",
+      "link": "https://www.ewn.co.za/2026/12/15/2-more-suspects-arrested-in-connection-to-r521m-limpopo-water-revitalisation-project-graft",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "India-US agree to trade deal, targeting $500 bln trade by 2030",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-india-us-agree-to-trade-deal-targeting-500-bln-trade-by-2030/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T09:32+02:00"
+    },
+    {
       "headline": "Australia\u2019s One Nation defends leader Pauline Hanson giving Guinness to reindeer",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-australias-one-nation-defends-leader-pauline-hanson-giving-guinness-to-reindeer/",
       "category": "news",
@@ -362,24 +484,14 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
-      "headline": "Barclays reviewing return to office policy after staff backlash, memo\u00a0shows",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-barclays-reviewing-return-to-office-policy-after-staff-backlash-memo-shows/",
-      "category": "news",
+      "headline": "Pepsi CEO\u2019s wife sits in on meetings, making staff uncomfortable",
+      "link": "https://www.news24.com/business/companies/pepsi-ceos-wife-sits-in-on-meetings-making-staff-uncomfortable-20261215/",
+      "category": "business",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "News24"
       ],
-      "published_at": "2026-12-14T21:35+02:00"
-    },
-    {
-      "headline": "Imports destroying local production in SA\u2019s renewable industry",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-14-imports-destroying-local-production-in-sas-renewable-industry/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-14T21:33+02:00"
+      "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
       "headline": "Percy Tau anticipates tough encounter for Sundowns against PSG",
@@ -400,117 +512,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T04:30:00+02:00"
-    },
-    {
-      "headline": "BLAST FROM THE PAST | Joostlaaik! Trio of tries from Bok scrumhalf sink woeful Wales",
-      "link": "https://www.timeslive.co.za/sport/2026-12-15-blast-from-the-past-joostlaaik-trio-of-tries-from-bok-scrumhalf-sink-woeful-wales/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T04:25:00+02:00"
-    },
-    {
-      "headline": "Chiefs headline PSL midweek action as Sundowns prepare for PSG showdown",
-      "link": "https://www.ewn.co.za/2026/12/15/chiefs-headline-psl-midweek-action-as-sundowns-prepare-for-psg-showdown",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "BIG READ | Can academy graduates drive Pirates and Chiefs to glory in Soweto derby Carling Knockout final?",
-      "link": "https://dfa.co.za/sport/2026-12-11-soweto-derby-ten-players-who-could-shape-the-carling-knockout-final/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Diamond Fields Advertiser",
-        "News24"
-      ],
-      "published_at": "2026-12-12T09:16:03.962Z"
-    },
-    {
-      "headline": "Director in court over alleged R3.2m VAT refund fraud",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-director-in-court-over-alleged-r32m-vat-refund-fraud/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T21:24:14+02:00"
-    },
-    {
-      "headline": "\u201811 hours in the queue\u2019: Newlands Test ticket sale leaves fans gutted",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-11-hours-in-the-queue-newlands-test-ticket-sale-leaves-fans-gutted/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T20:59:45+02:00"
-    },
-    {
-      "headline": "Attorney Precious Muleya jailed for 10 years over R5.2m RAF fraud",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-attorney-precious-muleya-jailed-for-10-years-over-r52m-raf-fraud/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T19:12:31+02:00"
-    },
-    {
-      "headline": "\u2018Let ubuntu wait\u2019: Mashaba\u2019s blitz rolls through Highlands North",
-      "link": "https://www.news24.com/southafrica/news/let-ubuntu-wait-mashabas-blitz-rolls-through-highlands-north-20261214/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-14T18:26:02.498Z"
-    },
-    {
-      "headline": "DA pushes back against investigation into MP Kohler-Barnard",
-      "link": "https://www.timeslive.co.za/politics/2026-12-14-da-pushes-back-against-investigation-into-mp-kohler-barnard/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T17:36:05+02:00"
-    },
-    {
-      "headline": "NPA head vows action on Andrew Chauke \u2018Big Five\u2019 claims",
-      "link": "https://www.timeslive.co.za/news/2026-12-14-npa-head-vows-action-on-andrew-chauke-big-five-claims/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T17:34:09+02:00"
-    },
-    {
-      "headline": "Ad hoc committee recommends perjury charge against ex-IDAC head Andrea Johnson",
-      "link": "https://www.news24.com/politics/ad-hoc-committee-recommends-perjury-charge-against-ex-idac-head-andrea-johnson-20261214/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-14T15:33:13.582Z"
-    },
-    {
-      "headline": "\u2018In a world of thousands, I\u2019ve chosen one\u2019: EFF\u2019s Vuyani Pambo weds Malebo Moropa",
-      "link": "https://www.timeslive.co.za/politics/2026-12-14-in-a-world-of-thousands-ive-chosen-one-effs-vuyani-pambo-weds-malebo-moropa/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T15:11:07+02:00"
     }
   ]
 }
