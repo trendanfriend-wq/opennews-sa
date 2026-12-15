@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-15T08:54:36.372772+02:00",
+  "generated_at": "2026-12-15T09:24:26.413825+02:00",
   "sa_count": 494,
-  "hero_headline": "WATCH | Fire breaks out at Shoprite in Phoenix Plaza",
+  "hero_headline": "IN PICS | Fire engulfs Shoprite at Phoenix Plaza in Durban",
   "sa_top": [
     {
-      "headline": "WATCH | Fire breaks out at Shoprite in Phoenix Plaza",
-      "link": "https://www.ewn.co.za/2026/12/15/your-tuesday-top-stories-ekurhuleni-multi-vehicle-crash-probe-phoenix-plaza-fire-mothibi-on-idac",
+      "headline": "IN PICS | Fire engulfs Shoprite at Phoenix Plaza in Durban",
+      "link": "https://www.ewn.co.za/2026/12/15/firefighters-extinguishing-durbans-phoenix-plaza-blaze",
       "category": "news",
       "community": false,
       "sources": [
         "EWN",
         "TimesLIVE"
       ],
-      "published_at": "2026-12-15T07:49:56+02:00"
+      "published_at": "2026-12-15T09:01:40+02:00"
     },
     {
       "headline": "US trade tensions casts shadow over G20 Summit",
@@ -232,8 +232,8 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
-      "headline": "Firefighters battling blaze at Durban's Phoenix Plaza",
-      "link": "https://www.ewn.co.za/2026/12/15/firefighters-extinguishing-durbans-phoenix-plaza-blaze",
+      "headline": "Your Tuesday top stories | Ekurhuleni multi-vehicle crash probe, Phoenix Plaza fire & Mothibi on IDAC",
+      "link": "https://www.ewn.co.za/2026/12/15/your-tuesday-top-stories-ekurhuleni-multi-vehicle-crash-probe-phoenix-plaza-fire-mothibi-on-idac",
       "category": "news",
       "community": false,
       "sources": [
@@ -242,24 +242,14 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
-      "headline": "Director in court over alleged R3.2m VAT refund fraud",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-director-in-court-over-alleged-r32m-vat-refund-fraud/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T21:24:14+02:00"
-    },
-    {
-      "headline": "\u201811 hours in the queue\u2019: Newlands Test ticket sale leaves fans gutted",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-11-hours-in-the-queue-newlands-test-ticket-sale-leaves-fans-gutted/",
+      "headline": "Australia\u2019s One Nation defends leader Pauline Hanson giving Guinness to reindeer",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-australias-one-nation-defends-leader-pauline-hanson-giving-guinness-to-reindeer/",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-14T20:59:45+02:00"
+      "published_at": "2026-12-15T09:18+02:00"
     },
     {
       "headline": "Mashaba\u2019s push to restore order raises difficult questions",
@@ -352,6 +342,26 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
+      "headline": "Deliveries in a Dash with the refreshed Woolies app",
+      "link": "https://www.news24.com/brandstory/partner-content/deliveries-in-a-dash-with-the-refreshed-woolies-app-20261215/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "Explainer | Why buying cannabis is still illegal",
+      "link": "https://www.news24.com/business/economy/explainer-why-buying-cannabis-is-still-illegal-20261215/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
       "headline": "Barclays reviewing return to office policy after staff backlash, memo\u00a0shows",
       "link": "https://www.dailymaverick.co.za/article/2026-12-14-barclays-reviewing-return-to-office-policy-after-staff-backlash-memo-shows/",
       "category": "news",
@@ -372,14 +382,14 @@
       "published_at": "2026-12-14T21:33+02:00"
     },
     {
-      "headline": "Mothibi details how Idac \u2018rogue-ness\u2019 under Johnson sullied SA\u2019s anti-corruption turning point",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-mothibi-details-how-idac-rogue-ness-under-johnson-sullied-sas-anti-corruption-turning-point/",
-      "category": "crime",
+      "headline": "Percy Tau anticipates tough encounter for Sundowns against PSG",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-percy-tau-anticipates-tough-encounter-for-sundowns-against-psg/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-14T21:21+02:00"
+      "published_at": "2026-12-15T08:51:23+02:00"
     },
     {
       "headline": "Why Bok rugby and Spanish football have more in common than meets the eye",
@@ -421,6 +431,26 @@
         "News24"
       ],
       "published_at": "2026-12-12T09:16:03.962Z"
+    },
+    {
+      "headline": "Director in court over alleged R3.2m VAT refund fraud",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-director-in-court-over-alleged-r32m-vat-refund-fraud/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T21:24:14+02:00"
+    },
+    {
+      "headline": "\u201811 hours in the queue\u2019: Newlands Test ticket sale leaves fans gutted",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-11-hours-in-the-queue-newlands-test-ticket-sale-leaves-fans-gutted/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T20:59:45+02:00"
     },
     {
       "headline": "Attorney Precious Muleya jailed for 10 years over R5.2m RAF fraud",
@@ -481,36 +511,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T15:11:07+02:00"
-    },
-    {
-      "headline": "WATCH | \u2018I can\u2019t score the goals\u2019: Da Cruz shifts responsibility to Chiefs\u2019 players",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-watch-i-cant-score-goals-da-cruz-shifts-responsibility-to-chiefs-players/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T15:00:00+02:00"
-    },
-    {
-      "headline": "Why the rare Knysna seahorse needs protecting",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-why-the-rare-knysna-seahorse-needs-protecting/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T14:27:21+02:00"
-    },
-    {
-      "headline": "Here are Sassa January grant payment dates",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-here-are-sassa-january-grant-payment-dates/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T13:25:56+02:00"
     }
   ]
 }
