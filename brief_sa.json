@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:24:31.698208+02:00",
+  "generated_at": "2026-12-15T06:54:28.336186+02:00",
   "sa_count": 490,
   "hero_headline": "Williams savours Sundowns\u2019 decade-long road to PSG ahead of Intercontinental Cup final",
   "sa_top": [
@@ -176,6 +176,16 @@
       "community": false,
       "sources": [
         "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "ConCourt set to rule on landmark sexual consent case",
+      "link": "https://www.ewn.co.za/2026/12/15/concourt-set-to-rule-on-landmark-sexual-consent-case",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
     },
@@ -499,16 +509,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T15:00:00+02:00"
-    },
-    {
-      "headline": "Why the rare Knysna seahorse needs protecting",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-why-the-rare-knysna-seahorse-needs-protecting/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T14:27:21+02:00"
     }
   ]
 }
