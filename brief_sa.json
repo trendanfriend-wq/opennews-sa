@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T21:24:30.651236+02:00",
-  "sa_count": 509,
+  "generated_at": "2026-12-15T21:54:57.697432+02:00",
+  "sa_count": 506,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
     {
@@ -15,6 +15,18 @@
         "News24"
       ],
       "published_at": "2026-12-15T17:10+02:00"
+    },
+    {
+      "headline": "World leaders push back against Trump over SA\u2019s G20 summit exclusion",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-world-leaders-push-back-against-trump-over-sas-g20-summit-exclusion/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T20:56+02:00"
     },
     {
       "headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
@@ -49,6 +61,17 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T16:47:56.118Z"
+    },
+    {
+      "headline": "Human skeletons found in Joburg power cable tunnels",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-human-skeletons-found-in-joburg-power-cable-tunnels/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-15T16:02:27+02:00"
     },
     {
       "headline": "Businessman arrested in R521m Limpopo water corruption probe",
@@ -185,16 +208,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T16:04:05+02:00"
-    },
-    {
-      "headline": "Human skeletons found in Joburg power cable tunnels",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-human-skeletons-found-in-joburg-power-cable-tunnels/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T16:02:27+02:00"
     },
     {
       "headline": "Correction and apology to Professional Protection Alternatives (Pty) Ltd",
@@ -367,46 +380,6 @@
       "published_at": "2026-12-15T10:03:19Z"
     },
     {
-      "headline": "G20 summit opens with clash over South Africa\u2019s exclusion",
-      "link": "https://www.timeslive.co.za/politics/2026-12-15-g20-summit-opens-with-clash-over-south-africas-exclusion/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T09:43:43+02:00"
-    },
-    {
-      "headline": "WATCH LIVE | Brown Mogotsi back in court",
-      "link": "https://www.timeslive.co.za/news/2026-12-15-watch-live-brown-mogotsi-back-in-court/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T09:42:00+02:00"
-    },
-    {
-      "headline": "Municipal debt to Eskom keeps worsening despite Treasury help",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-municipal-debt-to-eskom-keeps-worsening-despite-treasury-help/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T09:40:59+02:00"
-    },
-    {
-      "headline": "Hawks sting lawyers trying to bust out Benin fugitive",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-hawks-sting-lawyers-trying-to-bust-out-benin-fugitive/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T09:33:01+02:00"
-    },
-    {
       "headline": "Inflation nears three-year high - even as meat prices fall",
       "link": "https://www.news24.com/business/economy/inflation-nears-three-year-high-even-as-meat-prices-fall-20261215/",
       "category": "business",
@@ -415,26 +388,6 @@
         "News24"
       ],
       "published_at": "2026-12-15T08:37:30.341Z"
-    },
-    {
-      "headline": "Massive fire tears through supermarket at Durban mall, smoke engulfs surrounding area",
-      "link": "https://www.news24.com/southafrica/news/massive-fire-tears-through-supermarket-at-durban-mall-smoke-engulfs-surrounding-area-20261215/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T07:47:00.705Z"
-    },
-    {
-      "headline": "Attorney and advocate accused of plot to bribe magistrate for release of Benin fugitive",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/attorney-and-advocate-accused-of-plot-to-bribe-magistrate-for-release-of-benin-fugitive-20261215/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T07:36:16.724Z"
     },
     {
       "headline": "Beitbridge gridlock: Truckers stranded, hawkers cash in on festive rush",
@@ -515,6 +468,56 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T13:42+02:00"
+    },
+    {
+      "headline": "Who\u2019s picking a fight with South Africa\u2019s Muslims?",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-whos-picking-a-fight-with-south-africas-muslims/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T13:37+02:00"
+    },
+    {
+      "headline": "A Bucket Full Of Hope",
+      "link": "https://www.dailymaverick.co.za/cartoon/2026-12-15-a-bucket-full-of-hope/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T13:33+02:00"
+    },
+    {
+      "headline": "Resonate Podcast Festival makes African debut in Cape Town",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-resonate-podcast-festival-makes-african-debut-in-cape-town/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T12:20+02:00"
+    },
+    {
+      "headline": "You said you wanted to help",
+      "link": "https://www.dailymaverick.co.za/article/3000975-you-said-you-wanted-to-help-1",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T11:51+02:00"
+    },
+    {
+      "headline": "Why is Cape Town still so divided? Urbanist Edgar Pieterse explains the housing crisis",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-why-is-cape-town-still-so-divided-urbanist-edgar-pieterse-explains-the-housing-crisis/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T11:30+02:00"
     }
   ]
 }
