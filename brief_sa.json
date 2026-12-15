@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:24:26.530626+02:00",
+  "generated_at": "2026-12-15T02:54:26.524104+02:00",
   "sa_count": 485,
   "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
   "sa_top": [
@@ -24,17 +24,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T15:45+02:00"
-    },
-    {
-      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
-      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T18:02:34.337Z"
     },
     {
       "headline": "WATCH LIVE | Manamela outlines higher education plans for 2027",
@@ -179,16 +168,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T15:00:00+02:00"
-    },
-    {
-      "headline": "Why the rare Knysna seahorse needs protecting",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-why-the-rare-knysna-seahorse-needs-protecting/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T14:27:21+02:00"
     },
     {
       "headline": "Barclays reviewing return to office policy after staff backlash, memo\u00a0shows",
@@ -341,6 +320,16 @@
       "published_at": "2026-12-14T15:26+02:00"
     },
     {
+      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
+      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-14T18:02:34.337Z"
+    },
+    {
       "headline": "Pieter Coetz\u00e9 stresses the importance of paying for swimmers to compete internationally",
       "link": "https://www.timeslive.co.za/sport/2026-12-14-pieter-coetze-stresses-the-importance-of-paying-for-swimmers-to-compete-internationally/",
       "category": "sport",
@@ -371,16 +360,6 @@
       "published_at": "2026-12-14T15:25:00+02:00"
     },
     {
-      "headline": "Hlatshwayo\u2019s stable must quickly overcome weekend defeats",
-      "link": "https://www.timeslive.co.za/sport/2026-12-14-hlatshwayos-stable-must-quickly-overcome-weekend-defeats/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T14:24:29+02:00"
-    },
-    {
       "headline": "BIG READ | Can academy graduates drive Pirates and Chiefs to glory in Soweto derby Carling Knockout final?",
       "link": "https://dfa.co.za/sport/2026-12-11-soweto-derby-ten-players-who-could-shape-the-carling-knockout-final/",
       "category": "sport",
@@ -390,6 +369,16 @@
         "News24"
       ],
       "published_at": "2026-12-12T09:16:03.962Z"
+    },
+    {
+      "headline": "Why the rare Knysna seahorse needs protecting",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-why-the-rare-knysna-seahorse-needs-protecting/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T14:27:21+02:00"
     },
     {
       "headline": "Here are Sassa January grant payment dates",
@@ -510,6 +499,16 @@
         "Fin24"
       ],
       "published_at": "2026-12-14T05:51:16.777Z"
+    },
+    {
+      "headline": "Bulelani Ngcuka caught up in R25m social housing fallout",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-bulelani-ngcuka-caught-up-in-r25m-social-housing-fallout/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T04:30:00+02:00"
     }
   ]
 }
