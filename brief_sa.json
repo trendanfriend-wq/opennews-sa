@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:24:30.379479+02:00",
+  "generated_at": "2026-12-16T01:54:29.627490+02:00",
   "sa_count": 499,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
@@ -246,16 +246,6 @@
       "published_at": "2026-12-15T13:58:40+02:00"
     },
     {
-      "headline": "Criminal networks becoming more powerful and entrenched, Cachalia tells Madlanga",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-criminal-networks-becoming-more-powerful-and-entrenched-cachalia-tells-madlanga/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T13:50:03+02:00"
-    },
-    {
       "headline": "Bolt cutters, a TLB and dust as Mashaba tears down illegal building during city blitz",
       "link": "https://www.news24.com/southafrica/news/bolt-cutters-a-tlb-and-dust-as-mashaba-tears-down-illegal-building-during-city-blitz-20261215/",
       "category": "news",
@@ -264,16 +254,6 @@
         "News24"
       ],
       "published_at": "2026-12-15T13:40:23.885Z"
-    },
-    {
-      "headline": "Murderers of 9 out of 10 victims in 2025 got away with it, Cachalia tells Madlanga Commission",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/murderers-of-9-out-of-10-victims-in-2025-got-away-with-it-cachalia-tells-madlanga-commission-20261215/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T11:44:34.621Z"
     },
     {
       "headline": "Tribunal declares NSFAS\u2019s R166.9m head office lease unlawful",
@@ -356,46 +336,6 @@
       "published_at": "2026-12-15T19:30+02:00"
     },
     {
-      "headline": "SA\u2019s HIV future depends on transparency, not optimism",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-sas-hiv-future-depends-on-transparency-not-optimism/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T13:46+02:00"
-    },
-    {
-      "headline": "Should SARS solve Mashaba\u2019s municipal collection problem?",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-15-should-sars-solve-mashabas-municipal-collection-problem/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T13:42+02:00"
-    },
-    {
-      "headline": "Who\u2019s picking a fight with South Africa\u2019s Muslims?",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-whos-picking-a-fight-with-south-africas-muslims/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T13:37+02:00"
-    },
-    {
-      "headline": "A Bucket Full Of Hope",
-      "link": "https://www.dailymaverick.co.za/cartoon/2026-12-15-a-bucket-full-of-hope/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T13:33+02:00"
-    },
-    {
       "headline": "SA happy to be favourites, despite poor home record against England",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-15-sa-happy-to-be-favourites-despite-poor-home-record-against-england/",
       "category": "sport",
@@ -456,6 +396,16 @@
       "published_at": "2026-12-15T13:57:28+02:00"
     },
     {
+      "headline": "Criminal networks becoming more powerful and entrenched, Cachalia tells Madlanga",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-criminal-networks-becoming-more-powerful-and-entrenched-cachalia-tells-madlanga/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T13:50:03+02:00"
+    },
+    {
       "headline": "No power for NPA boss to discipline Idac head: legal dilemma before inquiry",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-no-power-for-npa-boss-to-discipline-idac-head-legal-dilemma-before-inquiry/",
       "category": "news",
@@ -474,6 +424,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T11:48:10+02:00"
+    },
+    {
+      "headline": "Murderers of 9 out of 10 victims in 2025 got away with it, Cachalia tells Madlanga Commission",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/murderers-of-9-out-of-10-victims-in-2025-got-away-with-it-cachalia-tells-madlanga-commission-20261215/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T11:44:34.621Z"
     },
     {
       "headline": "Limpopo man found dead after wife and grandaughter killed",
@@ -514,6 +474,46 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T10:10:32+02:00"
+    },
+    {
+      "headline": "DA sues police over rape kit supply crisis, and years-long DNA testing delays",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/da-sues-police-over-rape-kit-supply-crisis-and-years-long-dna-testing-delays-20261215/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T10:03:19Z"
+    },
+    {
+      "headline": "Businessman arrested in R521m Limpopo water corruption probe",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-businessman-arrested-in-r521m-limpopo-water-corruption-probe/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:58:11+02:00"
+    },
+    {
+      "headline": "WATCH LIVE | Brown Mogotsi back in court",
+      "link": "https://www.timeslive.co.za/news/2026-12-15-watch-live-brown-mogotsi-back-in-court/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:42:00+02:00"
+    },
+    {
+      "headline": "Municipal debt to Eskom keeps worsening despite Treasury help",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-municipal-debt-to-eskom-keeps-worsening-despite-treasury-help/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:40:59+02:00"
     }
   ]
 }
