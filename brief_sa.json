@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-15T11:54:28.253865+02:00",
-  "sa_count": 501,
-  "hero_headline": "Driverless taxi begins service in Seoul as South Korea chases US, China",
+  "generated_at": "2026-12-15T12:24:28.030747+02:00",
+  "sa_count": 500,
+  "hero_headline": "Businessman arrested in R521m Limpopo water corruption probe",
   "sa_top": [
+    {
+      "headline": "Businessman arrested in R521m Limpopo water corruption probe",
+      "link": "https://www.ewn.co.za/2026/12/15/2-more-suspects-arrested-in-connection-to-r521m-limpopo-water-revitalisation-project-graft",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:58:11+02:00"
+    },
     {
       "headline": "Driverless taxi begins service in Seoul as South Korea chases US, China",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-driverless-taxi-begins-service-in-seoul-as-south-korea-chases-us-china/",
@@ -59,17 +70,6 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
-      "headline": "Williams savours Sundowns\u2019 decade-long road to PSG ahead of Intercontinental Cup final",
-      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
       "headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
       "link": "https://www.ewn.co.za/2026/12/14/madlanga-commission-set-to-hear-testimony-from-npa-head-andy-mothibi",
       "category": "news",
@@ -90,6 +90,17 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T15:45+02:00"
+    },
+    {
+      "headline": "Williams savours Sundowns\u2019 decade-long road to PSG ahead of Intercontinental Cup final",
+      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
       "headline": "Limpopo man found dead after wife and grandaughter killed",
@@ -140,6 +151,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T10:10:32+02:00"
+    },
+    {
+      "headline": "DA sues police over rape kit supply crisis, and years-long DNA testing delays",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/da-sues-police-over-rape-kit-supply-crisis-and-years-long-dna-testing-delays-20261215/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T10:03:19Z"
     },
     {
       "headline": "G20 summit opens with clash over South Africa\u2019s exclusion",
@@ -262,184 +283,54 @@
       "published_at": "2026-12-15T04:30:00+02:00"
     },
     {
-      "headline": "\u2018The first reaction is shock\u2019: NTCSA turns to expropriation where powerline talks fail",
-      "link": "https://www.news24.com/business/companies/the-first-reaction-is-shock-ntcsa-turns-to-expropriation-where-powerline-talks-fail-20261215/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "No bass for the birds: Judge ends \u201924 hours a day of doof-doof\u2019 in KZN\u2019s Byrne Valley",
-      "link": "https://www.news24.com/southafrica/news/no-bass-for-the-birds-judge-ends-24-hours-a-day-of-doof-doof-in-kzns-byrne-valley-20261215/",
+      "headline": "Resonate Podcast Festival makes African debut in Cape Town",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-resonate-podcast-festival-makes-african-debut-in-cape-town/",
       "category": "news",
       "community": false,
       "sources": [
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-15T00:00:00+02:00"
+      "published_at": "2026-12-15T12:20+02:00"
     },
     {
-      "headline": "Batohi\u2019s \u2018Big 5\u2019 referral against Joburg NPA boss missing in \u2018a card box\u2019 \u2013 Mothibi",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/batohis-big-5-referral-against-joburg-npa-boss-missing-in-a-card-box-mothibi-20261215/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Slain Thando Mngomeni\u2019s daughter pays an emotional tribute to dad",
-      "link": "https://www.ewn.co.za/2026/12/15/slain-thando-mngomeni-s-daughter-pays-an-emotional-tribute-to-dad",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "SA\u2019s public universities given greenlight to accommodate more than 230k first-year students",
-      "link": "https://www.ewn.co.za/2026/12/15/sa-s-public-universities-given-greenlight-to-accommodate-more-than-230k-first-year-students",
+      "headline": "You said you wanted to help",
+      "link": "https://www.dailymaverick.co.za/article/3000975-you-said-you-wanted-to-help-1",
       "category": "news",
       "community": false,
       "sources": [
-        "EWN"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-15T00:00:00+02:00"
+      "published_at": "2026-12-15T11:51+02:00"
     },
     {
-      "headline": "What I loved about my job will disappear: medical secretary on AI",
-      "link": "https://www.ewn.co.za/2026/12/15/what-i-loved-about-my-job-will-disappear-medical-secretary-on-ai",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Adriaan Basson | South Africa in 2026: And the Oscars go to\u2026",
-      "link": "https://www.news24.com/opinions/columnists/adriaan-basson-south-africa-in-2026-and-the-oscars-go-to-20261215/",
+      "headline": "Why is Cape Town still so divided? Urbanist Edgar Pieterse explains the housing crisis",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-why-is-cape-town-still-so-divided-urbanist-edgar-pieterse-explains-the-housing-crisis/",
       "category": "news",
       "community": false,
       "sources": [
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-15T00:00:00+02:00"
+      "published_at": "2026-12-15T11:30+02:00"
     },
     {
-      "headline": "ConCourt set to rule on landmark sexual consent case",
-      "link": "https://www.ewn.co.za/2026/12/15/concourt-set-to-rule-on-landmark-sexual-consent-case",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Mogotsi back in court for bail bid in Madlanga Commission-related case",
-      "link": "https://www.ewn.co.za/2026/12/15/mogotsi-back-in-court-for-bail-bid-in-madlanga-commission-related-case",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Ghana parliament toughens penalties in anti-LGBTQ bill",
-      "link": "https://www.ewn.co.za/2026/12/15/ghana-parliament-toughens-penalties-in-anti-lgbtq-bill",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Your Tuesday top stories | Ekurhuleni multi-vehicle crash probe, Phoenix Plaza fire & Mothibi on IDAC",
-      "link": "https://www.ewn.co.za/2026/12/15/your-tuesday-top-stories-ekurhuleni-multi-vehicle-crash-probe-phoenix-plaza-fire-mothibi-on-idac",
+      "headline": "Do we really need to drink two litres of water a day?",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-do-we-really-need-to-drink-two-litres-of-water-a-day/",
       "category": "news",
       "community": false,
       "sources": [
-        "EWN"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-15T00:00:00+02:00"
+      "published_at": "2026-12-15T11:30+02:00"
     },
     {
-      "headline": "3 people accused of trying to bribe magistrate to free Benin national, son expected in court",
-      "link": "https://www.ewn.co.za/2026/12/15/3-people-accused-of-trying-to-bribe-magistrate-to-free-benin-national-son-expected-in-court",
+      "headline": "Icasa prepares court action to pull plug on Soweto\u2019s biggest community radio station",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-icasa-prepares-court-action-to-pull-plug-on-sowetos-biggest-community-radio-station/",
       "category": "crime",
       "community": false,
       "sources": [
-        "EWN"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "LIVE | Madlanga Commission of Inquiry",
-      "link": "https://www.ewn.co.za/2026/12/15/live-madlanga-commission-of-inquiry-56",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "2 more suspects arrested in connection to R521m Limpopo water revitalisation project graft",
-      "link": "https://www.ewn.co.za/2026/12/15/2-more-suspects-arrested-in-connection-to-r521m-limpopo-water-revitalisation-project-graft",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "At least 19 killed in east DR Congo building collapse",
-      "link": "https://www.ewn.co.za/2026/12/15/at-least-19-killed-in-east-dr-congo-building-collapse",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Cachalia warns of criminal syndicate infiltration within political parties",
-      "link": "https://www.ewn.co.za/2026/12/15/cachalia-warns-of-criminal-syndicate-infiltration-within-political-parties",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Thando Mngomeni\u2019s family approaches court to resolve burial dispute",
-      "link": "https://www.ewn.co.za/2026/12/15/thando-mngomeni-s-family-approaches-court-to-resolve-burial-dispute",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "SA\u2019s annual inflation rate edges higher to 5.4% in November",
-      "link": "https://www.ewn.co.za/2026/12/15/sa-s-annual-inflation-rate-edges-higher-to-54-in-november",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
+      "published_at": "2026-12-15T11:29+02:00"
     },
     {
       "headline": "SA moves to sidestep another AU debate on xenophobia",
@@ -510,6 +401,116 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T04:41+02:00"
+    },
+    {
+      "headline": "Pieter Coetz\u00e9 targets long-course world records to add to his short-course marks",
+      "link": "https://www.timeslive.co.za/sport/2026-12-15-pieter-coetze-targets-long-course-world-records-to-add-to-his-short-course-marks/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T11:14:50+02:00"
+    },
+    {
+      "headline": "Percy Tau anticipates tough encounter for Sundowns against PSG",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-percy-tau-anticipates-tough-encounter-for-sundowns-against-psg/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T08:51:23+02:00"
+    },
+    {
+      "headline": "Why Bok rugby and Spanish football have more in common than meets the eye",
+      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-15-why-bok-rugby-and-spanish-football-have-more-in-common-than-meets-the-eye/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T04:30:00+02:00"
+    },
+    {
+      "headline": "BLAST FROM THE PAST | Joostlaaik! Trio of tries from Bok scrumhalf sink woeful Wales",
+      "link": "https://www.timeslive.co.za/sport/2026-12-15-blast-from-the-past-joostlaaik-trio-of-tries-from-bok-scrumhalf-sink-woeful-wales/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T04:25:00+02:00"
+    },
+    {
+      "headline": "Wandile Sihlobo | Solid agricultural exports show resilience despite trade challenges",
+      "link": "https://www.news24.com/business/opinion/wandile-sihlobo-solid-agricultural-exports-show-resilience-despite-trade-challenges-20261215/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "\u2018The first reaction is shock\u2019: NTCSA turns to expropriation where powerline talks fail",
+      "link": "https://www.news24.com/business/companies/the-first-reaction-is-shock-ntcsa-turns-to-expropriation-where-powerline-talks-fail-20261215/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "No bass for the birds: Judge ends \u201924 hours a day of doof-doof\u2019 in KZN\u2019s Byrne Valley",
+      "link": "https://www.news24.com/southafrica/news/no-bass-for-the-birds-judge-ends-24-hours-a-day-of-doof-doof-in-kzns-byrne-valley-20261215/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "Batohi\u2019s \u2018Big 5\u2019 referral against Joburg NPA boss missing in \u2018a card box\u2019 \u2013 Mothibi",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/batohis-big-5-referral-against-joburg-npa-boss-missing-in-a-card-box-mothibi-20261215/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "Slain Thando Mngomeni\u2019s daughter pays an emotional tribute to dad",
+      "link": "https://www.ewn.co.za/2026/12/15/slain-thando-mngomeni-s-daughter-pays-an-emotional-tribute-to-dad",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "SA\u2019s public universities given greenlight to accommodate more than 230k first-year students",
+      "link": "https://www.ewn.co.za/2026/12/15/sa-s-public-universities-given-greenlight-to-accommodate-more-than-230k-first-year-students",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "What I loved about my job will disappear: medical secretary on AI",
+      "link": "https://www.ewn.co.za/2026/12/15/what-i-loved-about-my-job-will-disappear-medical-secretary-on-ai",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
     }
   ]
 }
