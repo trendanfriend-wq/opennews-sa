@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T13:24:28.312452+02:00",
-  "sa_count": 503,
+  "generated_at": "2026-12-15T13:54:45.239203+02:00",
+  "sa_count": 506,
   "hero_headline": "Businessman arrested in R521m Limpopo water corruption probe",
   "sa_top": [
     {
@@ -92,6 +92,16 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
+      "headline": "Criminal networks becoming more powerful and entrenched, Cachalia tells Madlanga",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-criminal-networks-becoming-more-powerful-and-entrenched-cachalia-tells-madlanga/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T13:50:03+02:00"
+    },
+    {
       "headline": "ConCourt finds gaps in sexual offences law unconstitutional",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-concourt-finds-gaps-in-sexual-offences-law-unconstitutional/",
       "category": "crime",
@@ -120,6 +130,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T11:48:10+02:00"
+    },
+    {
+      "headline": "Murderers of 9 out of 10 victims in 2025 got away with it, Cachalia tells Madlanga Commission",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/murderers-of-9-out-of-10-victims-in-2025-got-away-with-it-cachalia-tells-madlanga-commission-20261215/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T11:44:34.621Z"
     },
     {
       "headline": "Limpopo man found dead after wife and grandaughter killed",
@@ -302,6 +322,46 @@
       "published_at": "2026-12-15T04:30:00+02:00"
     },
     {
+      "headline": "SA\u2019s HIV future depends on transparency, not optimism",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-sas-hiv-future-depends-on-transparency-not-optimism/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T13:46+02:00"
+    },
+    {
+      "headline": "Should SARS solve Mashaba\u2019s municipal collection problem?",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-15-should-sars-solve-mashabas-municipal-collection-problem/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T13:42+02:00"
+    },
+    {
+      "headline": "Who\u2019s picking a fight with South Africa\u2019s Muslims?",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-whos-picking-a-fight-with-south-africas-muslims/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T13:37+02:00"
+    },
+    {
+      "headline": "A Bucket Full Of Hope",
+      "link": "https://www.dailymaverick.co.za/cartoon/2026-12-15-a-bucket-full-of-hope/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T13:33+02:00"
+    },
+    {
       "headline": "Resonate Podcast Festival makes African debut in Cape Town",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-resonate-podcast-festival-makes-african-debut-in-cape-town/",
       "category": "news",
@@ -450,66 +510,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T08:51:23+02:00"
-    },
-    {
-      "headline": "Why Bok rugby and Spanish football have more in common than meets the eye",
-      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-15-why-bok-rugby-and-spanish-football-have-more-in-common-than-meets-the-eye/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T04:30:00+02:00"
-    },
-    {
-      "headline": "BLAST FROM THE PAST | Joostlaaik! Trio of tries from Bok scrumhalf sink woeful Wales",
-      "link": "https://www.timeslive.co.za/sport/2026-12-15-blast-from-the-past-joostlaaik-trio-of-tries-from-bok-scrumhalf-sink-woeful-wales/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T04:25:00+02:00"
-    },
-    {
-      "headline": "Wandile Sihlobo | Solid agricultural exports show resilience despite trade challenges",
-      "link": "https://www.news24.com/business/opinion/wandile-sihlobo-solid-agricultural-exports-show-resilience-despite-trade-challenges-20261215/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "\u2018The first reaction is shock\u2019: NTCSA turns to expropriation where powerline talks fail",
-      "link": "https://www.news24.com/business/companies/the-first-reaction-is-shock-ntcsa-turns-to-expropriation-where-powerline-talks-fail-20261215/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "No bass for the birds: Judge ends \u201924 hours a day of doof-doof\u2019 in KZN\u2019s Byrne Valley",
-      "link": "https://www.news24.com/southafrica/news/no-bass-for-the-birds-judge-ends-24-hours-a-day-of-doof-doof-in-kzns-byrne-valley-20261215/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Batohi\u2019s \u2018Big 5\u2019 referral against Joburg NPA boss missing in \u2018a card box\u2019 \u2013 Mothibi",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/batohis-big-5-referral-against-joburg-npa-boss-missing-in-a-card-box-mothibi-20261215/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
     }
   ]
 }
