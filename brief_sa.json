@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T18:24:35.508611+02:00",
-  "sa_count": 509,
+  "generated_at": "2026-12-15T18:54:39.853208+02:00",
+  "sa_count": 508,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
     {
@@ -27,6 +27,17 @@
         "News24"
       ],
       "published_at": "2026-12-15T13:58:05+02:00"
+    },
+    {
+      "headline": "ANC MPs back ad hoc committee findings against their comrade Mchunu",
+      "link": "https://www.news24.com/politics/anc-mps-back-ad-hoc-committee-findings-against-their-comrade-mchunu-20261215/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T16:47:56.118Z"
     },
     {
       "headline": "Businessman arrested in R521m Limpopo water corruption probe",
@@ -104,6 +115,16 @@
         "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "Man left paralysed after car plunges into Nasrec Road sinkhole",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-man-left-paralysed-after-car-plunges-into-nasrec-road-sinkhole/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T18:45:37+02:00"
     },
     {
       "headline": "Danny Jordaan loses high court bid to review trial ruling",
@@ -284,16 +305,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T11:34:57+02:00"
-    },
-    {
-      "headline": "Senzo Mchunu\u2019s ties to fixer Brown Mogotsi frowned on by MPs in ad hoc committee",
-      "link": "https://www.timeslive.co.za/politics/2026-12-15-senzo-mchunus-ties-to-fixer-brown-mogotsi-frowned-on-by-mps-in-ad-hoc-committee/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T11:25:51+02:00"
     },
     {
       "headline": "Italian data centre prepares for hackers as Europe builds digital euro",
@@ -504,16 +515,6 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T11:20+02:00"
-    },
-    {
-      "headline": "Parliament heard explosive allegations \u2014 but could it properly investigate them?",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-parliament-heard-explosive-allegations-but-could-it-properly-investigate-them/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T11:15+02:00"
     }
   ]
 }
