@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T22:54:32.198861+02:00",
-  "sa_count": 507,
+  "generated_at": "2026-12-15T23:24:42.472757+02:00",
+  "sa_count": 508,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
     {
@@ -360,16 +360,6 @@
       "published_at": "2026-12-15T11:34:57+02:00"
     },
     {
-      "headline": "Italian data centre prepares for hackers as Europe builds digital euro",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-15-italian-data-centre-prepares-for-hackers-as-europe-builds-digital-euro/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T11:05:28+02:00"
-    },
-    {
       "headline": "DA sues police over rape kit supply crisis, and years-long DNA testing delays",
       "link": "https://www.news24.com/southafrica/crime-and-courts/da-sues-police-over-rape-kit-supply-crisis-and-years-long-dna-testing-delays-20261215/",
       "category": "politics",
@@ -512,6 +502,16 @@
     {
       "headline": "Why is Cape Town still so divided? Urbanist Edgar Pieterse explains the housing crisis",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-why-is-cape-town-still-so-divided-urbanist-edgar-pieterse-explains-the-housing-crisis/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T11:30+02:00"
+    },
+    {
+      "headline": "Do we really need to drink two litres of water a day?",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-do-we-really-need-to-drink-two-litres-of-water-a-day/",
       "category": "news",
       "community": false,
       "sources": [
