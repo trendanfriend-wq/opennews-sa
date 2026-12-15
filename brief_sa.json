@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-15T05:24:32.517780+02:00",
-  "sa_count": 489,
-  "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
+  "generated_at": "2026-12-15T05:54:32.458711+02:00",
+  "sa_count": 488,
+  "hero_headline": "Williams savours Sundowns\u2019 decade-long road to PSG ahead of Intercontinental Cup final",
   "sa_top": [
+    {
+      "headline": "Williams savours Sundowns\u2019 decade-long road to PSG ahead of Intercontinental Cup final",
+      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
     {
       "headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
       "link": "https://www.ewn.co.za/2026/12/14/madlanga-commission-set-to-hear-testimony-from-npa-head-andy-mothibi",
@@ -129,6 +140,36 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
+      "headline": "Slain Thando Mngomeni\u2019s daughter pays an emotional tribute to dad",
+      "link": "https://www.ewn.co.za/2026/12/15/slain-thando-mngomeni-s-daughter-pays-an-emotional-tribute-to-dad",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "SA\u2019s public universities given greenlight to accommodate more than 230k first-year students",
+      "link": "https://www.ewn.co.za/2026/12/15/sa-s-public-universities-given-greenlight-to-accommodate-more-than-230k-first-year-students",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "What I loved about my job will disappear: medical secretary on AI",
+      "link": "https://www.ewn.co.za/2026/12/15/what-i-loved-about-my-job-will-disappear-medical-secretary-on-ai",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
       "headline": "Director in court over alleged R3.2m VAT refund fraud",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-director-in-court-over-alleged-r32m-vat-refund-fraud/",
       "category": "crime",
@@ -179,34 +220,14 @@
       "published_at": "2026-12-14T18:26:02.498Z"
     },
     {
-      "headline": "DA pushes back against investigation into MP Kohler-Barnard",
-      "link": "https://www.timeslive.co.za/politics/2026-12-14-da-pushes-back-against-investigation-into-mp-kohler-barnard/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T17:36:05+02:00"
-    },
-    {
-      "headline": "NPA head vows action on Andrew Chauke \u2018Big Five\u2019 claims",
-      "link": "https://www.timeslive.co.za/news/2026-12-14-npa-head-vows-action-on-andrew-chauke-big-five-claims/",
+      "headline": "Mashaba\u2019s push to restore order raises difficult questions",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-mashabas-push-to-restore-order-raises-difficult-questions/",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-14T17:34:09+02:00"
-    },
-    {
-      "headline": "Ad hoc committee recommends perjury charge against ex-IDAC head Andrea Johnson",
-      "link": "https://www.news24.com/politics/ad-hoc-committee-recommends-perjury-charge-against-ex-idac-head-andrea-johnson-20261214/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-14T15:33:13.582Z"
+      "published_at": "2026-12-15T05:30+02:00"
     },
     {
       "headline": "Senegal\u2019s president enacts 2027 budget by decree",
@@ -410,6 +431,36 @@
       "published_at": "2026-12-12T09:16:03.962Z"
     },
     {
+      "headline": "DA pushes back against investigation into MP Kohler-Barnard",
+      "link": "https://www.timeslive.co.za/politics/2026-12-14-da-pushes-back-against-investigation-into-mp-kohler-barnard/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T17:36:05+02:00"
+    },
+    {
+      "headline": "NPA head vows action on Andrew Chauke \u2018Big Five\u2019 claims",
+      "link": "https://www.timeslive.co.za/news/2026-12-14-npa-head-vows-action-on-andrew-chauke-big-five-claims/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T17:34:09+02:00"
+    },
+    {
+      "headline": "Ad hoc committee recommends perjury charge against ex-IDAC head Andrea Johnson",
+      "link": "https://www.news24.com/politics/ad-hoc-committee-recommends-perjury-charge-against-ex-idac-head-andrea-johnson-20261214/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-14T15:33:13.582Z"
+    },
+    {
       "headline": "\u2018In a world of thousands, I\u2019ve chosen one\u2019: EFF\u2019s Vuyani Pambo weds Malebo Moropa",
       "link": "https://www.timeslive.co.za/politics/2026-12-14-in-a-world-of-thousands-ive-chosen-one-effs-vuyani-pambo-weds-malebo-moropa/",
       "category": "politics",
@@ -458,56 +509,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T12:56:30+02:00"
-    },
-    {
-      "headline": "Accused fake cop in court over alleged mine takeover",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-accused-fake-cop-in-court-over-alleged-mine-takeover/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T12:20:34+02:00"
-    },
-    {
-      "headline": "Halala! Liesl and Musa Mthombeni are expecting their first child",
-      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-14-halala-liesl-and-musa-mthombeni-are-expecting-their-first-child/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T12:10:35+02:00"
-    },
-    {
-      "headline": "Airburn Sounds lands first sync deal with \u2018Spinners\u2019 drama",
-      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-14-airburn-sounds-lands-first-sync-deal-with-spinners-drama/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T11:16:46+02:00"
-    },
-    {
-      "headline": "Hefty $1.2bn tax could force Volkswagen to quit India",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-14-hefty-12bn-tax-could-force-volkswagen-to-quit-india/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T11:11:25+02:00"
-    },
-    {
-      "headline": "One drunk-driving arrest every hour in Joburg",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-one-drunk-driving-arrest-every-hour-in-joburg/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T11:01:48+02:00"
     }
   ]
 }
