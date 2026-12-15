@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T12:24:28.030747+02:00",
-  "sa_count": 500,
+  "generated_at": "2026-12-15T12:55:12.627876+02:00",
+  "sa_count": 503,
   "hero_headline": "Businessman arrested in R521m Limpopo water corruption probe",
   "sa_top": [
     {
@@ -81,17 +81,6 @@
       "published_at": "2026-12-14T15:49:51+02:00"
     },
     {
-      "headline": "\u2018Our big problem is money\u2019 \u2014 Manamela warns of 2027 student funding crisis",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-our-big-problem-is-money-manamela-warns-of-2027-student-funding-crisis/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T15:45+02:00"
-    },
-    {
       "headline": "Williams savours Sundowns\u2019 decade-long road to PSG ahead of Intercontinental Cup final",
       "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
       "category": "sport",
@@ -101,6 +90,36 @@
         "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "ConCourt finds gaps in sexual offences law unconstitutional",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-concourt-finds-gaps-in-sexual-offences-law-unconstitutional/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T12:48:57+02:00"
+    },
+    {
+      "headline": "No power for NPA boss to discipline Idac head: legal dilemma before inquiry",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-no-power-for-npa-boss-to-discipline-idac-head-legal-dilemma-before-inquiry/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T12:45:45+02:00"
+    },
+    {
+      "headline": "R70m Powerball winner finally comes forward",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-r70m-powerball-winner-finally-comes-forward/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T11:48:10+02:00"
     },
     {
       "headline": "Limpopo man found dead after wife and grandaughter killed",
@@ -403,6 +422,16 @@
       "published_at": "2026-12-15T04:41+02:00"
     },
     {
+      "headline": "Dortley vows to bounce back from KO howler as Chiefs target \u2018full points\u2019 against Galaxy",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-dortley-promises-full-points-for-chiefs-against-galaxy-after-cup-loss/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T12:30:00+02:00"
+    },
+    {
       "headline": "Pieter Coetz\u00e9 targets long-course world records to add to his short-course marks",
       "link": "https://www.timeslive.co.za/sport/2026-12-15-pieter-coetze-targets-long-course-world-records-to-add-to-his-short-course-marks/",
       "category": "sport",
@@ -479,36 +508,6 @@
       "community": false,
       "sources": [
         "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Slain Thando Mngomeni\u2019s daughter pays an emotional tribute to dad",
-      "link": "https://www.ewn.co.za/2026/12/15/slain-thando-mngomeni-s-daughter-pays-an-emotional-tribute-to-dad",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "SA\u2019s public universities given greenlight to accommodate more than 230k first-year students",
-      "link": "https://www.ewn.co.za/2026/12/15/sa-s-public-universities-given-greenlight-to-accommodate-more-than-230k-first-year-students",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "What I loved about my job will disappear: medical secretary on AI",
-      "link": "https://www.ewn.co.za/2026/12/15/what-i-loved-about-my-job-will-disappear-medical-secretary-on-ai",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "EWN"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
     }
