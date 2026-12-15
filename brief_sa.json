@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T07:24:26.516471+02:00",
-  "sa_count": 493,
+  "generated_at": "2026-12-15T07:54:42.446895+02:00",
+  "sa_count": 492,
   "hero_headline": "US trade tensions casts shadow over G20 Summit",
   "sa_top": [
     {
@@ -79,6 +79,16 @@
         "News24"
       ],
       "published_at": "2026-12-14T11:48:58+02:00"
+    },
+    {
+      "headline": "WATCH | Fire breaks out at Shoprite in Phoenix Plaza",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-watch-fire-breaks-out-at-shoprite-in-phoenix-plaza/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T07:49:56+02:00"
     },
     {
       "headline": "EDITORIAL | Fighting violent crime takes more than roadblocks",
@@ -214,6 +224,16 @@
       "headline": "Ghana parliament toughens penalties in anti-LGBTQ bill",
       "link": "https://www.ewn.co.za/2026/12/15/ghana-parliament-toughens-penalties-in-anti-lgbtq-bill",
       "category": "politics",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "Firefighters battling blaze at Durban's Phoenix Plaza",
+      "link": "https://www.ewn.co.za/2026/12/15/firefighters-extinguishing-durbans-phoenix-plaza-blaze",
+      "category": "news",
       "community": false,
       "sources": [
         "EWN"
@@ -431,16 +451,6 @@
       "published_at": "2026-12-14T19:55+02:00"
     },
     {
-      "headline": "Transnet battles old ghosts as Durban port delays persist",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-transnet-battles-old-ghosts-as-durban-port-delays-persist/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-14T19:53+02:00"
-    },
-    {
       "headline": "Why Bok rugby and Spanish football have more in common than meets the eye",
       "link": "https://www.timeslive.co.za/sport/rugby/2026-12-15-why-bok-rugby-and-spanish-football-have-more-in-common-than-meets-the-eye/",
       "category": "sport",
@@ -500,16 +510,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T17:36:05+02:00"
-    },
-    {
-      "headline": "NPA head vows action on Andrew Chauke \u2018Big Five\u2019 claims",
-      "link": "https://www.timeslive.co.za/news/2026-12-14-npa-head-vows-action-on-andrew-chauke-big-five-claims/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T17:34:09+02:00"
     }
   ]
 }
