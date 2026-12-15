@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T11:24:40.095780+02:00",
-  "sa_count": 499,
+  "generated_at": "2026-12-15T11:54:28.253865+02:00",
+  "sa_count": 501,
   "hero_headline": "Driverless taxi begins service in Seoul as South Korea chases US, China",
   "sa_top": [
     {
@@ -24,6 +24,17 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T09:34:42+02:00"
+    },
+    {
+      "headline": "ConCourt rules SA\u2019s rape law unconstitutional over consent loophole",
+      "link": "https://www.ewn.co.za/2026/12/15/concourt-declares-subjective-consent-loophole-in-sas-rape-laws-unconstitutional",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-15T09:29:39.658Z"
     },
     {
       "headline": "IN PICS | Fire engulfs Shoprite at Phoenix Plaza in Durban",
@@ -81,15 +92,34 @@
       "published_at": "2026-12-14T15:45+02:00"
     },
     {
-      "headline": "GREG BECKER | How I spent 10 hours at wet Newlands buying Test cricket tickets",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-14-greg-becker-how-i-spent-10-hours-at-wet-newlands-buying-test-cricket-tickets/",
-      "category": "sport",
+      "headline": "Limpopo man found dead after wife and grandaughter killed",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-limpopo-man-found-dead-after-wife-and-grandaughter-killed/",
+      "category": "crime",
       "community": false,
       "sources": [
-        "TimesLIVE",
-        "News24"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-14T11:48:58+02:00"
+      "published_at": "2026-12-15T11:38:52+02:00"
+    },
+    {
+      "headline": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-15-british-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T11:34:57+02:00"
+    },
+    {
+      "headline": "Senzo Mchunu\u2019s ties to fixer Brown Mogotsi frowned on by MPs in ad hoc committee",
+      "link": "https://www.timeslive.co.za/politics/2026-12-15-senzo-mchunus-ties-to-fixer-brown-mogotsi-frowned-on-by-mps-in-ad-hoc-committee/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T11:25:51+02:00"
     },
     {
       "headline": "Italian data centre prepares for hackers as Europe builds digital euro",
@@ -392,8 +422,8 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
-      "headline": "ConCourt declares subjective consent loophole in SA's rape laws unconstitutional",
-      "link": "https://www.ewn.co.za/2026/12/15/concourt-declares-subjective-consent-loophole-in-sas-rape-laws-unconstitutional",
+      "headline": "Thando Mngomeni\u2019s family approaches court to resolve burial dispute",
+      "link": "https://www.ewn.co.za/2026/12/15/thando-mngomeni-s-family-approaches-court-to-resolve-burial-dispute",
       "category": "crime",
       "community": false,
       "sources": [
@@ -402,9 +432,9 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
-      "headline": "Thando Mngomeni\u2019s family approaches court to resolve burial dispute",
-      "link": "https://www.ewn.co.za/2026/12/15/thando-mngomeni-s-family-approaches-court-to-resolve-burial-dispute",
-      "category": "crime",
+      "headline": "SA\u2019s annual inflation rate edges higher to 5.4% in November",
+      "link": "https://www.ewn.co.za/2026/12/15/sa-s-annual-inflation-rate-edges-higher-to-54-in-november",
+      "category": "business",
       "community": false,
       "sources": [
         "EWN"
@@ -480,36 +510,6 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T04:41+02:00"
-    },
-    {
-      "headline": "Wandile Sihlobo | Solid agricultural exports show resilience despite trade challenges",
-      "link": "https://www.news24.com/business/opinion/wandile-sihlobo-solid-agricultural-exports-show-resilience-despite-trade-challenges-20261215/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "KeyHealth ordered to fund teen\u2019s R7.3m treatment as appeal process continues",
-      "link": "https://www.news24.com/business/money/keyhealth-ordered-to-fund-teens-r73m-treatment-as-appeal-process-continues-20261215/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "NSFAS chases 533 000 employed ex-students for R49.5bn in unpaid loans",
-      "link": "https://www.news24.com/southafrica/education/nsfas-chases-533-000-employed-ex-students-for-r495bn-in-unpaid-loans-20261215/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
     }
   ]
 }
