@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:24:26.524758+02:00",
+  "generated_at": "2026-12-15T15:54:29.006699+02:00",
   "sa_count": 514,
   "hero_headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
   "sa_top": [
@@ -92,17 +92,6 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
-      "headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
-      "link": "https://www.ewn.co.za/2026/12/14/madlanga-commission-set-to-hear-testimony-from-npa-head-andy-mothibi",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T15:49:51+02:00"
-    },
-    {
       "headline": "Williams savours Sundowns\u2019 decade-long road to PSG ahead of Intercontinental Cup final",
       "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
       "category": "sport",
@@ -172,6 +161,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T13:50:03+02:00"
+    },
+    {
+      "headline": "Bolt cutters, a TLB and dust as Mashaba tears down illegal building during city blitz",
+      "link": "https://www.news24.com/southafrica/news/bolt-cutters-a-tlb-and-dust-as-mashaba-tears-down-illegal-building-during-city-blitz-20261215/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T13:40:23.885Z"
     },
     {
       "headline": "ConCourt finds gaps in sexual offences law unconstitutional",
