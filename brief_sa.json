@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-15T13:54:45.239203+02:00",
-  "sa_count": 506,
-  "hero_headline": "Businessman arrested in R521m Limpopo water corruption probe",
+  "generated_at": "2026-12-15T14:24:26.107026+02:00",
+  "sa_count": 511,
+  "hero_headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
   "sa_top": [
+    {
+      "headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
+      "link": "https://www.timeslive.co.za/politics/2026-12-15-anc-mourns-liberation-stalwart-and-celebrated-poet-wally-serote/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-15T13:58:05+02:00"
+    },
     {
       "headline": "Businessman arrested in R521m Limpopo water corruption probe",
       "link": "https://www.ewn.co.za/2026/12/15/2-more-suspects-arrested-in-connection-to-r521m-limpopo-water-revitalisation-project-graft",
@@ -90,6 +101,36 @@
         "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "BYD challenges design rights to JLR\u2019s Defender in UK court",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-15-byd-challenges-design-rights-to-jlrs-defender-in-uk-court/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T14:15:00+02:00"
+    },
+    {
+      "headline": "Pirates-Chiefs final injects R110m into Durban economy, metro says",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-pirates-chiefs-final-injects-r110m-into-durban-economy-metro-says/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T14:15:00+02:00"
+    },
+    {
+      "headline": "44 undocumented Ethiopians released after applying for asylum",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-44-undocumented-ethiopians-released-after-applying-for-asylum/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T13:58:40+02:00"
     },
     {
       "headline": "Criminal networks becoming more powerful and entrenched, Cachalia tells Madlanga",
@@ -470,46 +511,6 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T05:30+02:00"
-    },
-    {
-      "headline": "Senegal\u2019s president enacts 2027 budget by decree",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-senegals-president-enacts-2027-budget-by-decree/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T04:41+02:00"
-    },
-    {
-      "headline": "Dortley vows to bounce back from KO howler as Chiefs target \u2018full points\u2019 against Galaxy",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-dortley-promises-full-points-for-chiefs-against-galaxy-after-cup-loss/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T12:30:00+02:00"
-    },
-    {
-      "headline": "Pieter Coetz\u00e9 targets long-course world records to add to his short-course marks",
-      "link": "https://www.timeslive.co.za/sport/2026-12-15-pieter-coetze-targets-long-course-world-records-to-add-to-his-short-course-marks/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T11:14:50+02:00"
-    },
-    {
-      "headline": "Percy Tau anticipates tough encounter for Sundowns against PSG",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-percy-tau-anticipates-tough-encounter-for-sundowns-against-psg/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T08:51:23+02:00"
     }
   ]
 }
