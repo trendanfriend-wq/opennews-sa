@@ -1,14 +1,15 @@
 {
-  "generated_at": "2026-12-15T15:54:29.006699+02:00",
-  "sa_count": 514,
+  "generated_at": "2026-12-15T16:24:27.790396+02:00",
+  "sa_count": 513,
   "hero_headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
   "sa_top": [
     {
       "headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
-      "link": "https://www.timeslive.co.za/politics/2026-12-15-anc-mourns-liberation-stalwart-and-celebrated-poet-wally-serote/",
+      "link": "https://www.ewn.co.za/2026/12/15/anc-mourns-death-of-anti-apartheid-stalwart-and-poet-dr-mongane-wally-serote",
       "category": "politics",
       "community": false,
       "sources": [
+        "EWN",
         "TimesLIVE",
         "News24"
       ],
@@ -101,6 +102,26 @@
         "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "McKenzie only learnt of Tatjana Smith dispute through media, says department",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-mckenzie-only-learnt-of-tatjana-smith-dispute-through-media-says-department/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T16:04:05+02:00"
+    },
+    {
+      "headline": "Human skeletons found in Joburg power cable tunnels",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-human-skeletons-found-in-joburg-power-cable-tunnels/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T16:02:27+02:00"
     },
     {
       "headline": "CRIME STATS | Fights and road rage among leading causes of North West murders",
@@ -491,26 +512,6 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T11:20+02:00"
-    },
-    {
-      "headline": "Parliament heard explosive allegations \u2014 but could it properly investigate them?",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-parliament-heard-explosive-allegations-but-could-it-properly-investigate-them/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T11:15+02:00"
-    },
-    {
-      "headline": "A change to how you can support us",
-      "link": "https://www.dailymaverick.co.za/article/3000965-a-change-to-how-you-can-support-us",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T11:07+02:00"
     }
   ]
 }
