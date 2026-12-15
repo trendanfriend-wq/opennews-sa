@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:54:29.043455+02:00",
+  "generated_at": "2026-12-15T02:24:26.530626+02:00",
   "sa_count": 485,
   "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
   "sa_top": [
@@ -24,6 +24,17 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T15:45+02:00"
+    },
+    {
+      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
+      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T18:02:34.337Z"
     },
     {
       "headline": "WATCH LIVE | Manamela outlines higher education plans for 2027",
@@ -330,16 +341,6 @@
       "published_at": "2026-12-14T15:26+02:00"
     },
     {
-      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
-      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-14T18:02:34.337Z"
-    },
-    {
       "headline": "Pieter Coetz\u00e9 stresses the importance of paying for swimmers to compete internationally",
       "link": "https://www.timeslive.co.za/sport/2026-12-14-pieter-coetze-stresses-the-importance-of-paying-for-swimmers-to-compete-internationally/",
       "category": "sport",
@@ -378,16 +379,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T14:24:29+02:00"
-    },
-    {
-      "headline": "\u2018We must embrace and celebrate this moment\u2019, says Williams ahead of PSG clash",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-we-must-embrace-and-celebrate-this-moment-says-williams-ahead-of-psg-clash/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T13:55:35+02:00"
     },
     {
       "headline": "BIG READ | Can academy graduates drive Pirates and Chiefs to glory in Soweto derby Carling Knockout final?",
@@ -509,6 +500,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T07:42:59+02:00"
+    },
+    {
+      "headline": "Anthropic CEO: \u2018We don\u2019t know\u2019 how AI models work",
+      "link": "https://www.news24.com/business/tech/anthropic-ceo-we-dont-know-how-ai-models-work-20261214/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Fin24"
+      ],
+      "published_at": "2026-12-14T05:51:16.777Z"
     }
   ]
 }
