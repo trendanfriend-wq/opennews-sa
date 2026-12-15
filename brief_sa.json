@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T10:24:31.021090+02:00",
-  "sa_count": 495,
+  "generated_at": "2026-12-15T10:54:26.566825+02:00",
+  "sa_count": 496,
   "hero_headline": "WATCH LIVE | Brown Mogotsi back in court",
   "sa_top": [
     {
@@ -92,17 +92,6 @@
       "published_at": "2026-12-14T15:45+02:00"
     },
     {
-      "headline": "WATCH LIVE | Manamela outlines higher education plans for 2027",
-      "link": "https://www.timeslive.co.za/news/2026-12-14-watch-live-manamela-outlines-higher-education-plans-for-2027/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-14T10:30:57+02:00"
-    },
-    {
       "headline": "GREG BECKER | How I spent 10 hours at wet Newlands buying Test cricket tickets",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-14-greg-becker-how-i-spent-10-hours-at-wet-newlands-buying-test-cricket-tickets/",
       "category": "sport",
@@ -162,6 +151,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T09:13:15+02:00"
+    },
+    {
+      "headline": "Inflation nears three-year high - even as meat prices fall",
+      "link": "https://www.news24.com/business/economy/inflation-nears-three-year-high-even-as-meat-prices-fall-20261215/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T08:37:30.341Z"
     },
     {
       "headline": "Massive fire tears through supermarket at Durban mall, smoke engulfs surrounding area",
