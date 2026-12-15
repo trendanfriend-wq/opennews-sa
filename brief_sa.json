@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:24:27.790396+02:00",
+  "generated_at": "2026-12-15T16:54:27.248926+02:00",
   "sa_count": 513,
   "hero_headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
   "sa_top": [
@@ -102,6 +102,16 @@
         "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "WATCH | Around 8,000 guns reported stolen annually, Cachalia tells Madlanga",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-watch-around-8000-guns-reported-stolen-annually-cachalia-tells-madlanga/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T16:48:28+02:00"
     },
     {
       "headline": "McKenzie only learnt of Tatjana Smith dispute through media, says department",
@@ -374,46 +384,6 @@
       "published_at": "2026-12-15T07:36:16.724Z"
     },
     {
-      "headline": "EDITORIAL | Fighting violent crime takes more than roadblocks",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-15-editorial-fighting-violent-crime-takes-more-than-roadblocks/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T04:30:00+02:00"
-    },
-    {
-      "headline": "Nearly 20 killed in six weeks as Khayelitsha residents demand answers",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-nearly-20-killed-in-six-weeks-as-khayelitsha-residents-demand-answers/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T04:30:00+02:00"
-    },
-    {
-      "headline": "Fence fight pits Durban judge against businessman neighbour",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-fence-fight-pits-durban-judge-against-businessman-neighbour/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T04:30:00+02:00"
-    },
-    {
-      "headline": "ANALYSIS | Autonomous drone race accelerates as year draws to a close",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-15-analysis-autonomous-drone-race-accelerates-as-year-draws-to-a-close/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T04:30:00+02:00"
-    },
-    {
       "headline": "SA\u2019s HIV future depends on transparency, not optimism",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-sas-hiv-future-depends-on-transparency-not-optimism/",
       "category": "news",
@@ -512,6 +482,36 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T11:20+02:00"
+    },
+    {
+      "headline": "Parliament heard explosive allegations \u2014 but could it properly investigate them?",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-parliament-heard-explosive-allegations-but-could-it-properly-investigate-them/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T11:15+02:00"
+    },
+    {
+      "headline": "A change to how you can support us",
+      "link": "https://www.dailymaverick.co.za/article/3000965-a-change-to-how-you-can-support-us",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T11:07+02:00"
+    },
+    {
+      "headline": "India-US agree to trade deal, targeting $500 bln trade by 2030",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-india-us-agree-to-trade-deal-targeting-500-bln-trade-by-2030/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T09:32+02:00"
     }
   ]
 }
