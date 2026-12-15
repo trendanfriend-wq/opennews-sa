@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T20:24:28.044997+02:00",
-  "sa_count": 513,
+  "generated_at": "2026-12-15T20:54:42.383039+02:00",
+  "sa_count": 510,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
     {
@@ -27,6 +27,17 @@
         "News24"
       ],
       "published_at": "2026-12-15T13:58:05+02:00"
+    },
+    {
+      "headline": "Cachalia warns criminal infiltration of SA policing may soon be \u2018beyond remedy\u2019",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-cachalia-warns-criminal-infiltration-of-sa-policing-may-soon-be-beyond-remedy/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "EWN"
+      ],
+      "published_at": "2026-12-15T20:09+02:00"
     },
     {
       "headline": "ANC MPs back ad hoc committee findings against their comrade Mchunu",
@@ -436,6 +447,16 @@
       "published_at": "2026-12-15T07:36:16.724Z"
     },
     {
+      "headline": "Beitbridge gridlock: Truckers stranded, hawkers cash in on festive rush",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-beitbridge-gridlock-truckers-stranded-hawkers-cash-in-on-festive-rush/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T20:49+02:00"
+    },
+    {
       "headline": "Mzansi Philharmonic reclaims SA\u2019s classical voice as violin superstar Maxim Vengerov dazzles audiences",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-mzansi-philharmonic-reclaims-sas-classical-voice-as-violin-superstar-maxim-vengerov-dazzles-audiences/",
       "category": "news",
@@ -494,26 +515,6 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T13:46+02:00"
-    },
-    {
-      "headline": "Should SARS solve Mashaba\u2019s municipal collection problem?",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-15-should-sars-solve-mashabas-municipal-collection-problem/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T13:42+02:00"
-    },
-    {
-      "headline": "Who\u2019s picking a fight with South Africa\u2019s Muslims?",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-whos-picking-a-fight-with-south-africas-muslims/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T13:37+02:00"
     }
   ]
 }
