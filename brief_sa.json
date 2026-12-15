@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T09:54:30.359298+02:00",
-  "sa_count": 494,
+  "generated_at": "2026-12-15T10:24:31.021090+02:00",
+  "sa_count": 495,
   "hero_headline": "WATCH LIVE | Brown Mogotsi back in court",
   "sa_top": [
     {
@@ -112,6 +112,16 @@
         "News24"
       ],
       "published_at": "2026-12-14T11:48:58+02:00"
+    },
+    {
+      "headline": "Man City\u2019s appeal against 114 financial rule breaches gets under way",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-man-citys-appeal-against-114-financial-rule-breaches-gets-under-way/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T10:10:32+02:00"
     },
     {
       "headline": "G20 summit opens with clash over South Africa\u2019s exclusion",
@@ -354,6 +364,16 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
+      "headline": "At least 19 killed in east DR Congo building collapse",
+      "link": "https://www.ewn.co.za/2026/12/15/at-least-19-killed-in-east-dr-congo-building-collapse",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
       "headline": "India-US agree to trade deal, targeting $500 bln trade by 2030",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-india-us-agree-to-trade-deal-targeting-500-bln-trade-by-2030/",
       "category": "news",
@@ -492,26 +512,6 @@
         "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Percy Tau anticipates tough encounter for Sundowns against PSG",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-percy-tau-anticipates-tough-encounter-for-sundowns-against-psg/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T08:51:23+02:00"
-    },
-    {
-      "headline": "Why Bok rugby and Spanish football have more in common than meets the eye",
-      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-15-why-bok-rugby-and-spanish-football-have-more-in-common-than-meets-the-eye/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T04:30:00+02:00"
     }
   ]
 }
