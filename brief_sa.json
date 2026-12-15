@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T04:24:31.514733+02:00",
-  "sa_count": 486,
+  "generated_at": "2026-12-15T04:54:25.075491+02:00",
+  "sa_count": 489,
   "hero_headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
   "sa_top": [
     {
@@ -70,15 +70,44 @@
       "published_at": "2026-12-14T11:48:58+02:00"
     },
     {
-      "headline": "Pirates coach Ouaddou says KO hero Mbuthuma nearly quit football due to critics",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-pirates-coach-ouaddou-says-ko-hero-mbuthuma-nearly-quit-football-due-to-critics/",
-      "category": "sport",
+      "headline": "EDITORIAL | Fighting violent crime takes more than roadblocks",
+      "link": "https://www.timeslive.co.za/opinion/2026-12-15-editorial-fighting-violent-crime-takes-more-than-roadblocks/",
+      "category": "crime",
       "community": false,
       "sources": [
-        "TimesLIVE",
-        "News24"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-14T04:30:00+02:00"
+      "published_at": "2026-12-15T04:30:00+02:00"
+    },
+    {
+      "headline": "Nearly 20 killed in six weeks as Khayelitsha residents demand answers",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-nearly-20-killed-in-six-weeks-as-khayelitsha-residents-demand-answers/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T04:30:00+02:00"
+    },
+    {
+      "headline": "Fence fight pits Durban judge against businessman neighbour",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-fence-fight-pits-durban-judge-against-businessman-neighbour/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T04:30:00+02:00"
+    },
+    {
+      "headline": "ANALYSIS | Autonomous drone race accelerates as year draws to a close",
+      "link": "https://www.timeslive.co.za/opinion/2026-12-15-analysis-autonomous-drone-race-accelerates-as-year-draws-to-a-close/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T04:30:00+02:00"
     },
     {
       "headline": "Director in court over alleged R3.2m VAT refund fraud",
@@ -351,34 +380,24 @@
       "published_at": "2026-12-14T19:53+02:00"
     },
     {
-      "headline": "When beer is cheaper than bread, children end up paying the price",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-when-beer-is-cheaper-than-bread-children-end-up-paying-the-price/",
-      "category": "news",
+      "headline": "Why Bok rugby and Spanish football have more in common than meets the eye",
+      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-15-why-bok-rugby-and-spanish-football-have-more-in-common-than-meets-the-eye/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-14T16:43+02:00"
+      "published_at": "2026-12-15T04:30:00+02:00"
     },
     {
-      "headline": "Cape Town beaches and racism \u2014 resurfaced 1985 video shows problem \u2018hasn\u2019t gone away\u2019",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-cape-town-beaches-and-racism-resurfaced-1985-video-shows-problem-hasnt-gone-away/",
-      "category": "news",
+      "headline": "BLAST FROM THE PAST | Joostlaaik! Trio of tries from Bok scrumhalf sink woeful Wales",
+      "link": "https://www.timeslive.co.za/sport/2026-12-15-blast-from-the-past-joostlaaik-trio-of-tries-from-bok-scrumhalf-sink-woeful-wales/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-14T16:34+02:00"
-    },
-    {
-      "headline": "Why offloading memories into technology might help with your to-do list",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-14-why-offloading-memories-into-technology-might-help-with-your-to-do-list/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-14T16:30+02:00"
+      "published_at": "2026-12-15T04:25:00+02:00"
     },
     {
       "headline": "Pieter Coetz\u00e9 stresses the importance of paying for swimmers to compete internationally",
@@ -389,16 +408,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T17:05:00+02:00"
-    },
-    {
-      "headline": "England recall Carse for Proteas Tests after nightclub incident",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-14-england-recall-carse-for-proteas-tests-after-nightclub-incident/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T16:27:12+02:00"
     },
     {
       "headline": "BIG READ | Can academy graduates drive Pirates and Chiefs to glory in Soweto derby Carling Knockout final?",
@@ -500,16 +509,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T11:11:25+02:00"
-    },
-    {
-      "headline": "One drunk-driving arrest every hour in Joburg",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-one-drunk-driving-arrest-every-hour-in-joburg/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T11:01:48+02:00"
     }
   ]
 }
