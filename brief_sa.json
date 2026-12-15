@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T21:54:57.697432+02:00",
-  "sa_count": 506,
+  "generated_at": "2026-12-15T22:24:31.289925+02:00",
+  "sa_count": 507,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
     {
@@ -138,6 +138,16 @@
         "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "As Da Cruz makes eight changes, Chiefs unable to bounce back against Galaxy",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-as-da-cruz-makes-eight-changes-chiefs-unable-to-bounce-back-against-galaxy/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T21:54:18+02:00"
     },
     {
       "headline": "ConCourt closes loophole that shielded accused from rape charges",
@@ -358,16 +368,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T11:05:28+02:00"
-    },
-    {
-      "headline": "Man City\u2019s appeal against 114 financial rule breaches gets under way",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-man-citys-appeal-against-114-financial-rule-breaches-gets-under-way/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T10:10:32+02:00"
     },
     {
       "headline": "DA sues police over rape kit supply crisis, and years-long DNA testing delays",
