@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T23:54:28.288406+02:00",
-  "sa_count": 508,
+  "generated_at": "2026-12-16T00:24:39.244719+02:00",
+  "sa_count": 499,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
     {
@@ -41,17 +41,6 @@
       "published_at": "2026-12-15T13:58:05+02:00"
     },
     {
-      "headline": "Cachalia warns criminal infiltration of SA policing may soon be \u2018beyond remedy\u2019",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-cachalia-warns-criminal-infiltration-of-sa-policing-may-soon-be-beyond-remedy/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "EWN"
-      ],
-      "published_at": "2026-12-15T20:09+02:00"
-    },
-    {
       "headline": "ANC MPs back ad hoc committee findings against their comrade Mchunu",
       "link": "https://www.news24.com/politics/anc-mps-back-ad-hoc-committee-findings-against-their-comrade-mchunu-20261215/",
       "category": "politics",
@@ -61,28 +50,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T16:47:56.118Z"
-    },
-    {
-      "headline": "Human skeletons found in Joburg power cable tunnels",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-human-skeletons-found-in-joburg-power-cable-tunnels/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-15T16:02:27+02:00"
-    },
-    {
-      "headline": "Businessman arrested in R521m Limpopo water corruption probe",
-      "link": "https://www.ewn.co.za/2026/12/15/2-more-suspects-arrested-in-connection-to-r521m-limpopo-water-revitalisation-project-graft",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T09:58:11+02:00"
     },
     {
       "headline": "Driverless taxi begins service in Seoul as South Korea chases US, China",
@@ -110,17 +77,6 @@
       "headline": "US trade tensions casts shadow over G20 Summit",
       "link": "https://www.ewn.co.za/2026/12/15/us-trade-tensions-casts-shadow-over-g20-summit",
       "category": "news",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Thando Mngomeni\u2019s family approaches court to resolve burial dispute",
-      "link": "https://www.ewn.co.za/2026/12/15/thando-mngomeni-s-family-approaches-court-to-resolve-burial-dispute",
-      "category": "crime",
       "community": false,
       "sources": [
         "EWN",
@@ -220,6 +176,16 @@
       "published_at": "2026-12-15T16:04:05+02:00"
     },
     {
+      "headline": "Human skeletons found in Joburg power cable tunnels",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-human-skeletons-found-in-joburg-power-cable-tunnels/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T16:02:27+02:00"
+    },
+    {
       "headline": "Correction and apology to Professional Protection Alternatives (Pty) Ltd",
       "link": "https://www.news24.com/southafrica/correction-and-apology-to-professional-protection-alternatives-pty-ltd-20261215/",
       "category": "news",
@@ -228,16 +194,6 @@
         "News24"
       ],
       "published_at": "2026-12-15T15:54:05.622Z"
-    },
-    {
-      "headline": "\u2018Scary numbers\u2019: Mashaba asks Eskom for breathing room on Joburg\u2019s R7bn debt",
-      "link": "https://www.news24.com/business/climate-future/energy/scary-numbers-mashaba-asks-eskom-for-breathing-room-on-joburgs-r7bn-debt-20261215/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T15:24:06.274Z"
     },
     {
       "headline": "CRIME STATS | Fights and road rage among leading causes of North West murders",
@@ -330,16 +286,6 @@
       "published_at": "2026-12-15T11:44:34.621Z"
     },
     {
-      "headline": "DA sues police over rape kit supply crisis, and years-long DNA testing delays",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/da-sues-police-over-rape-kit-supply-crisis-and-years-long-dna-testing-delays-20261215/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T10:03:19Z"
-    },
-    {
       "headline": "Tribunal declares NSFAS\u2019s R166.9m head office lease unlawful",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-tribunal-declares-nsfass-r1669m-head-office-lease-unlawful/",
       "category": "news",
@@ -358,6 +304,16 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T20:49+02:00"
+    },
+    {
+      "headline": "Cachalia warns criminal infiltration of SA policing may soon be \u2018beyond remedy\u2019",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-cachalia-warns-criminal-infiltration-of-sa-policing-may-soon-be-beyond-remedy/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T20:09+02:00"
     },
     {
       "headline": "Mzansi Philharmonic reclaims SA\u2019s classical voice as violin superstar Maxim Vengerov dazzles audiences",
@@ -450,16 +406,6 @@
       "published_at": "2026-12-15T13:33+02:00"
     },
     {
-      "headline": "Resonate Podcast Festival makes African debut in Cape Town",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-resonate-podcast-festival-makes-african-debut-in-cape-town/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T12:20+02:00"
-    },
-    {
       "headline": "SA happy to be favourites, despite poor home record against England",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-15-sa-happy-to-be-favourites-despite-poor-home-record-against-england/",
       "category": "sport",
@@ -490,16 +436,6 @@
       "published_at": "2026-12-15T15:30:49+02:00"
     },
     {
-      "headline": "Chamberlain boost for Lions, but captain Horn races against time for Stormers clash",
-      "link": "https://www.news24.com/sport/rugby/urc/chamberlain-boost-for-lions-but-captain-horn-races-against-time-for-stormers-clash-20261215/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T15:04:44.828Z"
-    },
-    {
       "headline": "\u2018My soulmate forever\u2019: Chiefs player Bradley Cross weds longtime partner Dominique",
       "link": "https://www.timeslive.co.za/tshisa-live/2026-12-15-my-soulmate-forever-chiefs-player-bradley-cross-weds-longtime-partner-dominique/",
       "category": "sport",
@@ -518,6 +454,66 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T13:58:55+02:00"
+    },
+    {
+      "headline": "Rybakina named WTA Player of the Year after two Grand Slam triumphs",
+      "link": "https://www.timeslive.co.za/sport/2026-12-15-rybakina-named-wta-player-of-the-year-after-two-grand-slam-triumphs/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T13:57:28+02:00"
+    },
+    {
+      "headline": "Dortley vows to bounce back from KO howler as Chiefs target \u2018full points\u2019 against Galaxy",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-dortley-promises-full-points-for-chiefs-against-galaxy-after-cup-loss/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T12:30:00+02:00"
+    },
+    {
+      "headline": "R70m Powerball winner finally comes forward",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-r70m-powerball-winner-finally-comes-forward/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T11:48:10+02:00"
+    },
+    {
+      "headline": "Limpopo man found dead after wife and grandaughter killed",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-limpopo-man-found-dead-after-wife-and-grandaughter-killed/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T11:38:52+02:00"
+    },
+    {
+      "headline": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-15-british-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T11:34:57+02:00"
+    },
+    {
+      "headline": "Italian data centre prepares for hackers as Europe builds digital euro",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-15-italian-data-centre-prepares-for-hackers-as-europe-builds-digital-euro/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T11:05:28+02:00"
     }
   ]
 }
