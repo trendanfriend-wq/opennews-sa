@@ -1,19 +1,8 @@
 {
-  "generated_at": "2026-12-15T04:54:25.075491+02:00",
+  "generated_at": "2026-12-15T05:24:32.517780+02:00",
   "sa_count": 489,
-  "hero_headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
+  "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
   "sa_top": [
-    {
-      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
-      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T18:02:34.337Z"
-    },
     {
       "headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
       "link": "https://www.ewn.co.za/2026/12/14/madlanga-commission-set-to-hear-testimony-from-npa-head-andy-mothibi",
@@ -110,6 +99,36 @@
       "published_at": "2026-12-15T04:30:00+02:00"
     },
     {
+      "headline": "\u2018The first reaction is shock\u2019: NTCSA turns to expropriation where powerline talks fail",
+      "link": "https://www.news24.com/business/companies/the-first-reaction-is-shock-ntcsa-turns-to-expropriation-where-powerline-talks-fail-20261215/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "No bass for the birds: Judge ends \u201924 hours a day of doof-doof\u2019 in KZN\u2019s Byrne Valley",
+      "link": "https://www.news24.com/southafrica/news/no-bass-for-the-birds-judge-ends-24-hours-a-day-of-doof-doof-in-kzns-byrne-valley-20261215/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "Batohi\u2019s \u2018Big 5\u2019 referral against Joburg NPA boss missing in \u2018a card box\u2019 \u2013 Mothibi",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/batohis-big-5-referral-against-joburg-npa-boss-missing-in-a-card-box-mothibi-20261215/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
       "headline": "Director in court over alleged R3.2m VAT refund fraud",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-director-in-court-over-alleged-r32m-vat-refund-fraud/",
       "category": "crime",
@@ -190,6 +209,16 @@
       "published_at": "2026-12-14T15:33:13.582Z"
     },
     {
+      "headline": "Senegal\u2019s president enacts 2027 budget by decree",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-senegals-president-enacts-2027-budget-by-decree/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T04:41+02:00"
+    },
+    {
       "headline": "Wandile Sihlobo | Solid agricultural exports show resilience despite trade challenges",
       "link": "https://www.news24.com/business/opinion/wandile-sihlobo-solid-agricultural-exports-show-resilience-despite-trade-challenges-20261215/",
       "category": "news",
@@ -210,16 +239,6 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
-      "headline": "\u2018The first reaction is shock\u2019: NTCSA turns to expropriation where powerline talks fail",
-      "link": "https://www.news24.com/business/companies/the-first-reaction-is-shock-ntcsa-turns-to-expropriation-where-powerline-talks-fail-20261215/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
       "headline": "NSFAS chases 533 000 employed ex-students for R49.5bn in unpaid loans",
       "link": "https://www.news24.com/southafrica/education/nsfas-chases-533-000-employed-ex-students-for-r495bn-in-unpaid-loans-20261215/",
       "category": "news",
@@ -232,26 +251,6 @@
     {
       "headline": "\u2018It\u2019s R1.43 million\u2019: Agrizzi challenges mammoth R1.66bn confiscation order",
       "link": "https://www.news24.com/southafrica/crime-and-courts/its-r143-million-agrizzi-challenges-mammoth-r166bn-confiscation-order-20261215/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "No bass for the birds: Judge ends \u201924 hours a day of doof-doof\u2019 in KZN\u2019s Byrne Valley",
-      "link": "https://www.news24.com/southafrica/news/no-bass-for-the-birds-judge-ends-24-hours-a-day-of-doof-doof-in-kzns-byrne-valley-20261215/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Batohi\u2019s \u2018Big 5\u2019 referral against Joburg NPA boss missing in \u2018a card box\u2019 \u2013 Mothibi",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/batohis-big-5-referral-against-joburg-npa-boss-missing-in-a-card-box-mothibi-20261215/",
       "category": "crime",
       "community": false,
       "sources": [
@@ -400,16 +399,6 @@
       "published_at": "2026-12-15T04:25:00+02:00"
     },
     {
-      "headline": "Pieter Coetz\u00e9 stresses the importance of paying for swimmers to compete internationally",
-      "link": "https://www.timeslive.co.za/sport/2026-12-14-pieter-coetze-stresses-the-importance-of-paying-for-swimmers-to-compete-internationally/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T17:05:00+02:00"
-    },
-    {
       "headline": "BIG READ | Can academy graduates drive Pirates and Chiefs to glory in Soweto derby Carling Knockout final?",
       "link": "https://dfa.co.za/sport/2026-12-11-soweto-derby-ten-players-who-could-shape-the-carling-knockout-final/",
       "category": "sport",
@@ -509,6 +498,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T11:11:25+02:00"
+    },
+    {
+      "headline": "One drunk-driving arrest every hour in Joburg",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-one-drunk-driving-arrest-every-hour-in-joburg/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T11:01:48+02:00"
     }
   ]
 }
