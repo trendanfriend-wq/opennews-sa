@@ -1,19 +1,8 @@
 {
-  "generated_at": "2026-12-15T10:54:26.566825+02:00",
-  "sa_count": 496,
-  "hero_headline": "WATCH LIVE | Brown Mogotsi back in court",
+  "generated_at": "2026-12-15T11:24:40.095780+02:00",
+  "sa_count": 499,
+  "hero_headline": "Driverless taxi begins service in Seoul as South Korea chases US, China",
   "sa_top": [
-    {
-      "headline": "WATCH LIVE | Brown Mogotsi back in court",
-      "link": "https://www.ewn.co.za/2026/12/08/brown-mogotsi-back-in-court-for-bail-bid-in-new-madlanga-commission-linked-case",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T09:42:00+02:00"
-    },
     {
       "headline": "Driverless taxi begins service in Seoul as South Korea chases US, China",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-driverless-taxi-begins-service-in-seoul-as-south-korea-chases-us-china/",
@@ -103,6 +92,16 @@
       "published_at": "2026-12-14T11:48:58+02:00"
     },
     {
+      "headline": "Italian data centre prepares for hackers as Europe builds digital euro",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-15-italian-data-centre-prepares-for-hackers-as-europe-builds-digital-euro/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T11:05:28+02:00"
+    },
+    {
       "headline": "Man City\u2019s appeal against 114 financial rule breaches gets under way",
       "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-man-citys-appeal-against-114-financial-rule-breaches-gets-under-way/",
       "category": "business",
@@ -121,6 +120,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T09:43:43+02:00"
+    },
+    {
+      "headline": "WATCH LIVE | Brown Mogotsi back in court",
+      "link": "https://www.timeslive.co.za/news/2026-12-15-watch-live-brown-mogotsi-back-in-court/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:42:00+02:00"
     },
     {
       "headline": "Municipal debt to Eskom keeps worsening despite Treasury help",
@@ -373,6 +382,66 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
+      "headline": "Cachalia warns of criminal syndicate infiltration within political parties",
+      "link": "https://www.ewn.co.za/2026/12/15/cachalia-warns-of-criminal-syndicate-infiltration-within-political-parties",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "ConCourt declares subjective consent loophole in SA's rape laws unconstitutional",
+      "link": "https://www.ewn.co.za/2026/12/15/concourt-declares-subjective-consent-loophole-in-sas-rape-laws-unconstitutional",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "Thando Mngomeni\u2019s family approaches court to resolve burial dispute",
+      "link": "https://www.ewn.co.za/2026/12/15/thando-mngomeni-s-family-approaches-court-to-resolve-burial-dispute",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "SA moves to sidestep another AU debate on xenophobia",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-sa-moves-to-sidestep-another-au-debate-on-xenophobia/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T11:20+02:00"
+    },
+    {
+      "headline": "Parliament heard explosive allegations \u2014 but could it properly investigate them?",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-parliament-heard-explosive-allegations-but-could-it-properly-investigate-them/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T11:15+02:00"
+    },
+    {
+      "headline": "A change to how you can support us",
+      "link": "https://www.dailymaverick.co.za/article/3000965-a-change-to-how-you-can-support-us",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T11:07+02:00"
+    },
+    {
       "headline": "India-US agree to trade deal, targeting $500 bln trade by 2030",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-india-us-agree-to-trade-deal-targeting-500-bln-trade-by-2030/",
       "category": "news",
@@ -436,76 +505,6 @@
       "headline": "NSFAS chases 533 000 employed ex-students for R49.5bn in unpaid loans",
       "link": "https://www.news24.com/southafrica/education/nsfas-chases-533-000-employed-ex-students-for-r495bn-in-unpaid-loans-20261215/",
       "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "\u2018It\u2019s R1.43 million\u2019: Agrizzi challenges mammoth R1.66bn confiscation order",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/its-r143-million-agrizzi-challenges-mammoth-r166bn-confiscation-order-20261215/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "AGSA flags NYDA\u2019s governance after agency finally submits financial statements",
-      "link": "https://www.news24.com/politics/agsa-flags-nydas-governance-after-agency-finally-submits-financial-statements-20261215/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "\u2018They\u2019ll never grow back\u2019: Cape Town family as Sassa denies amputee\u2019s grant after a decade",
-      "link": "https://www.news24.com/southafrica/news/theyll-never-grow-back-cape-town-family-as-sassa-denies-amputees-grant-after-a-decade-20261215/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Dustin Johnson leads former LIV players seeking more than $200m in unpaid wages",
-      "link": "https://www.news24.com/sport/dustin-johnson-leads-former-liv-players-seeking-more-than-200m-in-unpaid-wages-20261215/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Deliveries in a Dash with the refreshed Woolies app",
-      "link": "https://www.news24.com/brandstory/partner-content/deliveries-in-a-dash-with-the-refreshed-woolies-app-20261215/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Explainer | Why buying cannabis is still illegal",
-      "link": "https://www.news24.com/business/economy/explainer-why-buying-cannabis-is-still-illegal-20261215/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Pepsi CEO\u2019s wife sits in on meetings, making staff uncomfortable",
-      "link": "https://www.news24.com/business/companies/pepsi-ceos-wife-sits-in-on-meetings-making-staff-uncomfortable-20261215/",
-      "category": "business",
       "community": false,
       "sources": [
         "News24"
