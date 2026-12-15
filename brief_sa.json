@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T17:54:33.010631+02:00",
-  "sa_count": 510,
+  "generated_at": "2026-12-15T18:24:35.508611+02:00",
+  "sa_count": 509,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
     {
@@ -144,6 +144,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T16:02:27+02:00"
+    },
+    {
+      "headline": "Correction and apology to Professional Protection Alternatives (Pty) Ltd",
+      "link": "https://www.news24.com/southafrica/correction-and-apology-to-professional-protection-alternatives-pty-ltd-20261215/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T15:54:05.622Z"
     },
     {
       "headline": "\u2018Scary numbers\u2019: Mashaba asks Eskom for breathing room on Joburg\u2019s R7bn debt",
@@ -504,16 +514,6 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T11:15+02:00"
-    },
-    {
-      "headline": "A change to how you can support us",
-      "link": "https://www.dailymaverick.co.za/article/3000965-a-change-to-how-you-can-support-us",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T11:07+02:00"
     }
   ]
 }
