@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-15T06:54:28.336186+02:00",
-  "sa_count": 490,
-  "hero_headline": "Williams savours Sundowns\u2019 decade-long road to PSG ahead of Intercontinental Cup final",
+  "generated_at": "2026-12-15T07:24:26.516471+02:00",
+  "sa_count": 493,
+  "hero_headline": "US trade tensions casts shadow over G20 Summit",
   "sa_top": [
+    {
+      "headline": "US trade tensions casts shadow over G20 Summit",
+      "link": "https://www.ewn.co.za/2026/12/15/us-trade-tensions-casts-shadow-over-g20-summit",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
     {
       "headline": "Williams savours Sundowns\u2019 decade-long road to PSG ahead of Intercontinental Cup final",
       "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
@@ -190,6 +201,26 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
+      "headline": "Mogotsi back in court for bail bid in Madlanga Commission-related case",
+      "link": "https://www.ewn.co.za/2026/12/15/mogotsi-back-in-court-for-bail-bid-in-madlanga-commission-related-case",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "Ghana parliament toughens penalties in anti-LGBTQ bill",
+      "link": "https://www.ewn.co.za/2026/12/15/ghana-parliament-toughens-penalties-in-anti-lgbtq-bill",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
       "headline": "Director in court over alleged R3.2m VAT refund fraud",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-director-in-court-over-alleged-r32m-vat-refund-fraud/",
       "category": "crime",
@@ -208,26 +239,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T20:59:45+02:00"
-    },
-    {
-      "headline": "Attorney Precious Muleya jailed for 10 years over R5.2m RAF fraud",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-attorney-precious-muleya-jailed-for-10-years-over-r52m-raf-fraud/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T19:12:31+02:00"
-    },
-    {
-      "headline": "Lula slams US for excluding South Africa from G20 summit, says tariffs weaponise trade",
-      "link": "https://www.news24.com/world/lula-slams-us-for-excluding-south-africa-from-g20-summit-says-tariffs-weaponise-trade-20261214/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-14T18:45:32.023Z"
     },
     {
       "headline": "\u2018Let ubuntu wait\u2019: Mashaba\u2019s blitz rolls through Highlands North",
@@ -303,6 +314,16 @@
       "headline": "AGSA flags NYDA\u2019s governance after agency finally submits financial statements",
       "link": "https://www.news24.com/politics/agsa-flags-nydas-governance-after-agency-finally-submits-financial-statements-20261215/",
       "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "\u2018They\u2019ll never grow back\u2019: Cape Town family as Sassa denies amputee\u2019s grant after a decade",
+      "link": "https://www.news24.com/southafrica/news/theyll-never-grow-back-cape-town-family-as-sassa-denies-amputees-grant-after-a-decade-20261215/",
+      "category": "news",
       "community": false,
       "sources": [
         "News24"
@@ -461,6 +482,16 @@
       "published_at": "2026-12-12T09:16:03.962Z"
     },
     {
+      "headline": "Attorney Precious Muleya jailed for 10 years over R5.2m RAF fraud",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-attorney-precious-muleya-jailed-for-10-years-over-r52m-raf-fraud/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T19:12:31+02:00"
+    },
+    {
       "headline": "DA pushes back against investigation into MP Kohler-Barnard",
       "link": "https://www.timeslive.co.za/politics/2026-12-14-da-pushes-back-against-investigation-into-mp-kohler-barnard/",
       "category": "politics",
@@ -479,36 +510,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T17:34:09+02:00"
-    },
-    {
-      "headline": "Ad hoc committee recommends perjury charge against ex-IDAC head Andrea Johnson",
-      "link": "https://www.news24.com/politics/ad-hoc-committee-recommends-perjury-charge-against-ex-idac-head-andrea-johnson-20261214/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-14T15:33:13.582Z"
-    },
-    {
-      "headline": "\u2018In a world of thousands, I\u2019ve chosen one\u2019: EFF\u2019s Vuyani Pambo weds Malebo Moropa",
-      "link": "https://www.timeslive.co.za/politics/2026-12-14-in-a-world-of-thousands-ive-chosen-one-effs-vuyani-pambo-weds-malebo-moropa/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T15:11:07+02:00"
-    },
-    {
-      "headline": "WATCH | \u2018I can\u2019t score the goals\u2019: Da Cruz shifts responsibility to Chiefs\u2019 players",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-watch-i-cant-score-goals-da-cruz-shifts-responsibility-to-chiefs-players/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T15:00:00+02:00"
     }
   ]
 }
