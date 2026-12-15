@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:24:42.472757+02:00",
+  "generated_at": "2026-12-15T23:54:28.288406+02:00",
   "sa_count": 508,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
@@ -320,16 +320,6 @@
       "published_at": "2026-12-15T12:45:45+02:00"
     },
     {
-      "headline": "R70m Powerball winner finally comes forward",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-r70m-powerball-winner-finally-comes-forward/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T11:48:10+02:00"
-    },
-    {
       "headline": "Murderers of 9 out of 10 victims in 2025 got away with it, Cachalia tells Madlanga Commission",
       "link": "https://www.news24.com/southafrica/crime-and-courts/murderers-of-9-out-of-10-victims-in-2025-got-away-with-it-cachalia-tells-madlanga-commission-20261215/",
       "category": "crime",
@@ -338,26 +328,6 @@
         "News24"
       ],
       "published_at": "2026-12-15T11:44:34.621Z"
-    },
-    {
-      "headline": "Limpopo man found dead after wife and grandaughter killed",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-limpopo-man-found-dead-after-wife-and-grandaughter-killed/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T11:38:52+02:00"
-    },
-    {
-      "headline": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-15-british-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T11:34:57+02:00"
     },
     {
       "headline": "DA sues police over rape kit supply crisis, and years-long DNA testing delays",
@@ -490,34 +460,64 @@
       "published_at": "2026-12-15T12:20+02:00"
     },
     {
-      "headline": "You said you wanted to help",
-      "link": "https://www.dailymaverick.co.za/article/3000975-you-said-you-wanted-to-help-1",
-      "category": "news",
+      "headline": "SA happy to be favourites, despite poor home record against England",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-15-sa-happy-to-be-favourites-despite-poor-home-record-against-england/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-15T11:51+02:00"
+      "published_at": "2026-12-15T18:35:01+02:00"
     },
     {
-      "headline": "Why is Cape Town still so divided? Urbanist Edgar Pieterse explains the housing crisis",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-why-is-cape-town-still-so-divided-urbanist-edgar-pieterse-explains-the-housing-crisis/",
-      "category": "news",
+      "headline": "The Wanderers is not what it used to be, and is not a Proteas fortress",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-15-the-wanderers-is-not-what-it-used-to-be-and-is-not-a-proteas-fortress/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-15T11:30+02:00"
+      "published_at": "2026-12-15T15:49:01+02:00"
     },
     {
-      "headline": "Do we really need to drink two litres of water a day?",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-do-we-really-need-to-drink-two-litres-of-water-a-day/",
-      "category": "news",
+      "headline": "Dube prays KZN hosts a successful quarterfinals of Steve Tshwete League",
+      "link": "https://www.timeslive.co.za/sport/2026-12-15-dube-prays-kzn-hosts-a-successful-quarterfinals-of-steve-tshwete-league/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-15T11:30+02:00"
+      "published_at": "2026-12-15T15:30:49+02:00"
+    },
+    {
+      "headline": "Chamberlain boost for Lions, but captain Horn races against time for Stormers clash",
+      "link": "https://www.news24.com/sport/rugby/urc/chamberlain-boost-for-lions-but-captain-horn-races-against-time-for-stormers-clash-20261215/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T15:04:44.828Z"
+    },
+    {
+      "headline": "\u2018My soulmate forever\u2019: Chiefs player Bradley Cross weds longtime partner Dominique",
+      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-15-my-soulmate-forever-chiefs-player-bradley-cross-weds-longtime-partner-dominique/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T14:20:38+02:00"
+    },
+    {
+      "headline": "Man United fan support for new stadium nearly halves, survey finds",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-man-united-fan-support-for-new-stadium-nearly-halves-survey-finds/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T13:58:55+02:00"
     }
   ]
 }
