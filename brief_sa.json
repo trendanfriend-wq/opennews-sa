@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T02:54:26.524104+02:00",
-  "sa_count": 485,
+  "generated_at": "2026-12-15T03:24:26.782651+02:00",
+  "sa_count": 484,
   "hero_headline": "No rogue unit in Idac, NPA head tells Madlanga commission",
   "sa_top": [
     {
@@ -24,6 +24,17 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T15:45+02:00"
+    },
+    {
+      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
+      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T18:02:34.337Z"
     },
     {
       "headline": "WATCH LIVE | Manamela outlines higher education plans for 2027",
@@ -148,26 +159,6 @@
         "News24"
       ],
       "published_at": "2026-12-14T15:33:13.582Z"
-    },
-    {
-      "headline": "\u2018In a world of thousands, I\u2019ve chosen one\u2019: EFF\u2019s Vuyani Pambo weds Malebo Moropa",
-      "link": "https://www.timeslive.co.za/politics/2026-12-14-in-a-world-of-thousands-ive-chosen-one-effs-vuyani-pambo-weds-malebo-moropa/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T15:11:07+02:00"
-    },
-    {
-      "headline": "WATCH | \u2018I can\u2019t score the goals\u2019: Da Cruz shifts responsibility to Chiefs\u2019 players",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-watch-i-cant-score-goals-da-cruz-shifts-responsibility-to-chiefs-players/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T15:00:00+02:00"
     },
     {
       "headline": "Barclays reviewing return to office policy after staff backlash, memo\u00a0shows",
@@ -320,16 +311,6 @@
       "published_at": "2026-12-14T15:26+02:00"
     },
     {
-      "headline": "Newlands ticket fiasco: McKenzie puts CSA on notice to explain England Test allocation",
-      "link": "https://www.news24.com/sport/cricket/proteas/newlands-ticket-fiasco-mckenzie-puts-csa-on-notice-to-explain-england-test-allocation-20261214/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-14T18:02:34.337Z"
-    },
-    {
       "headline": "Pieter Coetz\u00e9 stresses the importance of paying for swimmers to compete internationally",
       "link": "https://www.timeslive.co.za/sport/2026-12-14-pieter-coetze-stresses-the-importance-of-paying-for-swimmers-to-compete-internationally/",
       "category": "sport",
@@ -369,6 +350,26 @@
         "News24"
       ],
       "published_at": "2026-12-12T09:16:03.962Z"
+    },
+    {
+      "headline": "\u2018In a world of thousands, I\u2019ve chosen one\u2019: EFF\u2019s Vuyani Pambo weds Malebo Moropa",
+      "link": "https://www.timeslive.co.za/politics/2026-12-14-in-a-world-of-thousands-ive-chosen-one-effs-vuyani-pambo-weds-malebo-moropa/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T15:11:07+02:00"
+    },
+    {
+      "headline": "WATCH | \u2018I can\u2019t score the goals\u2019: Da Cruz shifts responsibility to Chiefs\u2019 players",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-14-watch-i-cant-score-goals-da-cruz-shifts-responsibility-to-chiefs-players/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-14T15:00:00+02:00"
     },
     {
       "headline": "Why the rare Knysna seahorse needs protecting",
