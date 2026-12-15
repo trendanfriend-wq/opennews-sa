@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:24:39.244719+02:00",
+  "generated_at": "2026-12-16T00:54:29.868542+02:00",
   "sa_count": 499,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
@@ -266,16 +266,6 @@
       "published_at": "2026-12-15T13:40:23.885Z"
     },
     {
-      "headline": "No power for NPA boss to discipline Idac head: legal dilemma before inquiry",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-no-power-for-npa-boss-to-discipline-idac-head-legal-dilemma-before-inquiry/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T12:45:45+02:00"
-    },
-    {
       "headline": "Murderers of 9 out of 10 victims in 2025 got away with it, Cachalia tells Madlanga Commission",
       "link": "https://www.news24.com/southafrica/crime-and-courts/murderers-of-9-out-of-10-victims-in-2025-got-away-with-it-cachalia-tells-madlanga-commission-20261215/",
       "category": "crime",
@@ -466,14 +456,14 @@
       "published_at": "2026-12-15T13:57:28+02:00"
     },
     {
-      "headline": "Dortley vows to bounce back from KO howler as Chiefs target \u2018full points\u2019 against Galaxy",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-dortley-promises-full-points-for-chiefs-against-galaxy-after-cup-loss/",
-      "category": "sport",
+      "headline": "No power for NPA boss to discipline Idac head: legal dilemma before inquiry",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-no-power-for-npa-boss-to-discipline-idac-head-legal-dilemma-before-inquiry/",
+      "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-15T12:30:00+02:00"
+      "published_at": "2026-12-15T12:45:45+02:00"
     },
     {
       "headline": "R70m Powerball winner finally comes forward",
@@ -514,6 +504,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T11:05:28+02:00"
+    },
+    {
+      "headline": "Man City\u2019s appeal against 114 financial rule breaches gets under way",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-man-citys-appeal-against-114-financial-rule-breaches-gets-under-way/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T10:10:32+02:00"
     }
   ]
 }
