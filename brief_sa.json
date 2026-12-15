@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-15T16:54:27.248926+02:00",
-  "sa_count": 513,
-  "hero_headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
+  "generated_at": "2026-12-15T17:24:28.791780+02:00",
+  "sa_count": 510,
+  "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
+    {
+      "headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-concourt-rules-parts-of-sexual-offences-act-unconstitutional-in-landmark-rape-laws-case/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-15T17:10+02:00"
+    },
     {
       "headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
       "link": "https://www.ewn.co.za/2026/12/15/anc-mourns-death-of-anti-apartheid-stalwart-and-poet-dr-mongane-wally-serote",
@@ -47,17 +60,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T09:34:42+02:00"
-    },
-    {
-      "headline": "ConCourt rules SA\u2019s rape law unconstitutional over consent loophole",
-      "link": "https://www.ewn.co.za/2026/12/15/concourt-declares-subjective-consent-loophole-in-sas-rape-laws-unconstitutional",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-15T09:29:39.658Z"
     },
     {
       "headline": "IN PICS | Fire engulfs Shoprite at Phoenix Plaza in Durban",
@@ -202,16 +204,6 @@
         "News24"
       ],
       "published_at": "2026-12-15T13:40:23.885Z"
-    },
-    {
-      "headline": "ConCourt finds gaps in sexual offences law unconstitutional",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-concourt-finds-gaps-in-sexual-offences-law-unconstitutional/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T12:48:57+02:00"
     },
     {
       "headline": "No power for NPA boss to discipline Idac head: legal dilemma before inquiry",
@@ -512,6 +504,16 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T09:32+02:00"
+    },
+    {
+      "headline": "Australia\u2019s One Nation defends leader Pauline Hanson giving Guinness to reindeer",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-australias-one-nation-defends-leader-pauline-hanson-giving-guinness-to-reindeer/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-15T09:18+02:00"
     }
   ]
 }
