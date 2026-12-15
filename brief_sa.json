@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T05:54:32.458711+02:00",
-  "sa_count": 488,
+  "generated_at": "2026-12-15T06:24:31.698208+02:00",
+  "sa_count": 490,
   "hero_headline": "Williams savours Sundowns\u2019 decade-long road to PSG ahead of Intercontinental Cup final",
   "sa_top": [
     {
@@ -166,6 +166,16 @@
       "community": false,
       "sources": [
         "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "Adriaan Basson | South Africa in 2026: And the Oscars go to\u2026",
+      "link": "https://www.news24.com/opinions/columnists/adriaan-basson-south-africa-in-2026-and-the-oscars-go-to-20261215/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
     },
@@ -420,6 +430,16 @@
       "published_at": "2026-12-15T04:25:00+02:00"
     },
     {
+      "headline": "Chiefs headline PSL midweek action as Sundowns prepare for PSG showdown",
+      "link": "https://www.ewn.co.za/2026/12/15/chiefs-headline-psl-midweek-action-as-sundowns-prepare-for-psg-showdown",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
       "headline": "BIG READ | Can academy graduates drive Pirates and Chiefs to glory in Soweto derby Carling Knockout final?",
       "link": "https://dfa.co.za/sport/2026-12-11-soweto-derby-ten-players-who-could-shape-the-carling-knockout-final/",
       "category": "sport",
@@ -489,26 +509,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-14T14:27:21+02:00"
-    },
-    {
-      "headline": "Here are Sassa January grant payment dates",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-here-are-sassa-january-grant-payment-dates/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T13:25:56+02:00"
-    },
-    {
-      "headline": "Warehouse owner allegedly offered cop R100k bribe during immigration bust",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-14-warehouse-owner-allegedly-offered-cop-r100k-bribe-during-immigration-bust/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-14T12:56:30+02:00"
     }
   ]
 }
