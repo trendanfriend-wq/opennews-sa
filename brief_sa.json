@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T03:54:30.257448+02:00",
-  "sa_count": 500,
+  "generated_at": "2026-12-16T04:24:28.821282+02:00",
+  "sa_count": 504,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
     {
@@ -96,6 +96,26 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
+      "headline": "Carol Paton | Time for Helen Zille to bow off the political stage",
+      "link": "https://www.news24.com/opinions/columnists/carol-paton-time-for-helen-zille-to-bow-off-the-political-stage-20261216/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
+      "headline": "Lisalee Solomons | Children should be making memories, not becoming memories",
+      "link": "https://www.news24.com/opinions/columnists/lisalee-solomons-children-should-be-making-memories-not-becoming-memories-20261216/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
       "headline": "As Da Cruz makes eight changes, Chiefs unable to bounce back against Galaxy",
       "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-as-da-cruz-makes-eight-changes-chiefs-unable-to-bounce-back-against-galaxy/",
       "category": "politics",
@@ -166,26 +186,6 @@
       "published_at": "2026-12-15T16:48:28+02:00"
     },
     {
-      "headline": "McKenzie only learnt of Tatjana Smith dispute through media, says department",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-mckenzie-only-learnt-of-tatjana-smith-dispute-through-media-says-department/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T16:04:05+02:00"
-    },
-    {
-      "headline": "Human skeletons found in Joburg power cable tunnels",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-human-skeletons-found-in-joburg-power-cable-tunnels/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T16:02:27+02:00"
-    },
-    {
       "headline": "Correction and apology to Professional Protection Alternatives (Pty) Ltd",
       "link": "https://www.news24.com/southafrica/correction-and-apology-to-professional-protection-alternatives-pty-ltd-20261215/",
       "category": "news",
@@ -219,6 +219,46 @@
       "headline": "Interest rates in 2027: What economists expect",
       "link": "https://www.news24.com/business/economy/interest-rates-in-2027-what-economists-expect-20261216/",
       "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
+      "headline": "He scattered his wife\u2019s ashes on a beach. After he died police found both bodies in storage",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/he-scattered-his-wifes-ashes-on-a-beach-after-he-died-police-found-both-bodies-in-storage-20261216/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
+      "headline": "\u2018I felt so humiliated\u2019: TikTok racism case ends in acquittal 3 years after viral videos",
+      "link": "https://www.news24.com/southafrica/news/i-felt-so-humiliated-tiktok-racism-case-ends-in-acquittal-3-years-after-viral-videos-20261216/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
+      "headline": "Free State premier eyes pre-conference reshuffle as ANC succession battle takes shape",
+      "link": "https://www.news24.com/politics/free-state-premier-eyes-pre-conference-reshuffle-as-anc-succession-battle-takes-shape-20261216/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
+      "headline": "\u2018Reset agenda\u2019: Cachalia calls for Hawks \u2013 now led by Mkhwanazi \u2013 to become SA\u2019s FBI",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/reset-agenda-cachalia-calls-for-hawks-now-led-by-mkhwanazi-to-become-sas-fbi-20261216/",
+      "category": "crime",
       "community": false,
       "sources": [
         "News24"
@@ -314,6 +354,26 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T18:35:01+02:00"
+    },
+    {
+      "headline": "McKenzie only learnt of Tatjana Smith dispute through media, says department",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-mckenzie-only-learnt-of-tatjana-smith-dispute-through-media-says-department/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T16:04:05+02:00"
+    },
+    {
+      "headline": "Human skeletons found in Joburg power cable tunnels",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-human-skeletons-found-in-joburg-power-cable-tunnels/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T16:02:27+02:00"
     },
     {
       "headline": "CRIME STATS | Fights and road rage among leading causes of North West murders",
@@ -454,66 +514,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T10:10:32+02:00"
-    },
-    {
-      "headline": "DA sues police over rape kit supply crisis, and years-long DNA testing delays",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/da-sues-police-over-rape-kit-supply-crisis-and-years-long-dna-testing-delays-20261215/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T10:03:19Z"
-    },
-    {
-      "headline": "Businessman arrested in R521m Limpopo water corruption probe",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-businessman-arrested-in-r521m-limpopo-water-corruption-probe/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T09:58:11+02:00"
-    },
-    {
-      "headline": "WATCH LIVE | Brown Mogotsi back in court",
-      "link": "https://www.timeslive.co.za/news/2026-12-15-watch-live-brown-mogotsi-back-in-court/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T09:42:00+02:00"
-    },
-    {
-      "headline": "Municipal debt to Eskom keeps worsening despite Treasury help",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-municipal-debt-to-eskom-keeps-worsening-despite-treasury-help/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T09:40:59+02:00"
-    },
-    {
-      "headline": "Hawks sting lawyers trying to bust out Benin fugitive",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-hawks-sting-lawyers-trying-to-bust-out-benin-fugitive/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T09:33:01+02:00"
-    },
-    {
-      "headline": "ANC 2027 conference may reshape GNU",
-      "link": "https://www.timeslive.co.za/politics/2026-12-15-anc-2027-conference-may-reshape-gnu/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T09:13:15+02:00"
     }
   ]
 }
