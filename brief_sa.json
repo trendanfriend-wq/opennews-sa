@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:24:53.259630+02:00",
+  "generated_at": "2026-12-16T07:54:26.666977+02:00",
   "sa_count": 503,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
@@ -255,46 +255,6 @@
       "published_at": "2026-12-15T20:00+02:00"
     },
     {
-      "headline": "Police confident of breakthrough in murders of Gqeberha councillor and his wife",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-police-confident-of-breakthrough-in-murders-of-gqeberha-councillor-and-his-wife/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T19:54+02:00"
-    },
-    {
-      "headline": "Hermanus volunteers race to save hundreds of chameleons before road construction",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-hermanus-volunteers-race-to-save-hundreds-of-chameleons-before-road-construction/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T19:38+02:00"
-    },
-    {
-      "headline": "The business of airport infrastructure \u2014 brands that keep you flying",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-the-business-of-airport-infrastructure-brands-that-keep-you-flying/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T19:30+02:00"
-    },
-    {
-      "headline": "SA\u2019s beef export ambitions hinge on closing biosecurity gap",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-sas-beef-export-ambitions-hinge-on-closing-biosecurity-gap/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T19:30+02:00"
-    },
-    {
       "headline": "ConCourt closes loophole that shielded accused from rape charges",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-concourt-closes-loophole-that-shielded-accused-from-rape-charges/",
       "category": "crime",
@@ -513,6 +473,46 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T11:05:28+02:00"
+    },
+    {
+      "headline": "Man City\u2019s appeal against 114 financial rule breaches gets under way",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-man-citys-appeal-against-114-financial-rule-breaches-gets-under-way/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T10:10:32+02:00"
+    },
+    {
+      "headline": "DA sues police over rape kit supply crisis, and years-long DNA testing delays",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/da-sues-police-over-rape-kit-supply-crisis-and-years-long-dna-testing-delays-20261215/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T10:03:19Z"
+    },
+    {
+      "headline": "Businessman arrested in R521m Limpopo water corruption probe",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-businessman-arrested-in-r521m-limpopo-water-corruption-probe/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:58:11+02:00"
+    },
+    {
+      "headline": "WATCH LIVE | Brown Mogotsi back in court",
+      "link": "https://www.timeslive.co.za/news/2026-12-15-watch-live-brown-mogotsi-back-in-court/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:42:00+02:00"
     }
   ]
 }
