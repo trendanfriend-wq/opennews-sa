@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T05:54:31.283553+02:00",
-  "sa_count": 501,
+  "generated_at": "2026-12-16T06:24:46.222706+02:00",
+  "sa_count": 502,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
     {
@@ -50,17 +50,6 @@
         "News24"
       ],
       "published_at": "2026-12-16T00:00:00+02:00"
-    },
-    {
-      "headline": "ANC MPs back ad hoc committee findings against their comrade Mchunu",
-      "link": "https://www.news24.com/politics/anc-mps-back-ad-hoc-committee-findings-against-their-comrade-mchunu-20261215/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T16:47:56.118Z"
     },
     {
       "headline": "Driverless taxi begins service in Seoul as South Korea chases US, China",
@@ -116,6 +105,16 @@
       "published_at": "2026-12-16T00:00:00+02:00"
     },
     {
+      "headline": "\u2018Reset agenda\u2019: Cachalia calls for Hawks \u2013 now led by Mkhwanazi \u2013 to become SA\u2019s FBI",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/reset-agenda-cachalia-calls-for-hawks-now-led-by-mkhwanazi-to-become-sas-fbi-20261216/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
       "headline": "As Da Cruz makes eight changes, Chiefs unable to bounce back against Galaxy",
       "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-as-da-cruz-makes-eight-changes-chiefs-unable-to-bounce-back-against-galaxy/",
       "category": "politics",
@@ -156,14 +155,14 @@
       "published_at": "2026-12-15T18:45:37+02:00"
     },
     {
-      "headline": "Maumela trust races to court to stop resale of curator-auctioned Ferrari",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/maumela-trust-races-to-court-to-stop-resale-of-curator-auctioned-ferrari-20261215/",
-      "category": "crime",
+      "headline": "A billionaire slapped, Spain crowned: 2026 in pictures, part two",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-16-world-cup-glory-protests-and-more-2026-in-pictures-part-two/",
+      "category": "news",
       "community": false,
       "sources": [
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-15T17:44:09.012Z"
+      "published_at": "2026-12-16T05:30+02:00"
     },
     {
       "headline": "Chery in trouble over Grootman bakkie ad \u2013 after Ford complaint",
@@ -226,9 +225,9 @@
       "published_at": "2026-12-16T00:00:00+02:00"
     },
     {
-      "headline": "\u2018Reset agenda\u2019: Cachalia calls for Hawks \u2013 now led by Mkhwanazi \u2013 to become SA\u2019s FBI",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/reset-agenda-cachalia-calls-for-hawks-now-led-by-mkhwanazi-to-become-sas-fbi-20261216/",
-      "category": "crime",
+      "headline": "Homeschooling in South Africa: Who marks your child\u2019s work?",
+      "link": "https://www.news24.com/brandstory/partner-content/homeschooling-in-south-africa-who-marks-your-childs-work-20261216/",
+      "category": "news",
       "community": false,
       "sources": [
         "News24"
@@ -496,6 +495,16 @@
       "published_at": "2026-12-15T11:34:57+02:00"
     },
     {
+      "headline": "Senzo Mchunu\u2019s ties to fixer Brown Mogotsi frowned on by MPs in ad hoc committee",
+      "link": "https://www.timeslive.co.za/politics/2026-12-15-senzo-mchunus-ties-to-fixer-brown-mogotsi-frowned-on-by-mps-in-ad-hoc-committee/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T11:25:51+02:00"
+    },
+    {
       "headline": "Italian data centre prepares for hackers as Europe builds digital euro",
       "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-15-italian-data-centre-prepares-for-hackers-as-europe-builds-digital-euro/",
       "category": "tech",
@@ -504,16 +513,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T11:05:28+02:00"
-    },
-    {
-      "headline": "Man City\u2019s appeal against 114 financial rule breaches gets under way",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-man-citys-appeal-against-114-financial-rule-breaches-gets-under-way/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T10:10:32+02:00"
     }
   ]
 }
