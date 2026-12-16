@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T04:24:28.821282+02:00",
-  "sa_count": 504,
+  "generated_at": "2026-12-16T04:54:28.919623+02:00",
+  "sa_count": 502,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
     {
@@ -176,16 +176,6 @@
       "published_at": "2026-12-15T17:41:16+02:00"
     },
     {
-      "headline": "WATCH | Around 8,000 guns reported stolen annually, Cachalia tells Madlanga",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-watch-around-8000-guns-reported-stolen-annually-cachalia-tells-madlanga/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T16:48:28+02:00"
-    },
-    {
       "headline": "Correction and apology to Professional Protection Alternatives (Pty) Ltd",
       "link": "https://www.news24.com/southafrica/correction-and-apology-to-professional-protection-alternatives-pty-ltd-20261215/",
       "category": "news",
@@ -354,6 +344,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T18:35:01+02:00"
+    },
+    {
+      "headline": "WATCH | Around 8,000 guns reported stolen annually, Cachalia tells Madlanga",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-watch-around-8000-guns-reported-stolen-annually-cachalia-tells-madlanga/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T16:48:28+02:00"
     },
     {
       "headline": "McKenzie only learnt of Tatjana Smith dispute through media, says department",
