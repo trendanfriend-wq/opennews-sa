@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:24:46.222706+02:00",
+  "generated_at": "2026-12-16T06:54:24.767426+02:00",
   "sa_count": 502,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
@@ -143,16 +143,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T19:22:00+02:00"
-    },
-    {
-      "headline": "Man left paralysed after car plunges into Nasrec Road sinkhole",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-man-left-paralysed-after-car-plunges-into-nasrec-road-sinkhole/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T18:45:37+02:00"
     },
     {
       "headline": "A billionaire slapped, Spain crowned: 2026 in pictures, part two",
@@ -315,14 +305,14 @@
       "published_at": "2026-12-15T19:30+02:00"
     },
     {
-      "headline": "SA happy to be favourites, despite poor home record against England",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-15-sa-happy-to-be-favourites-despite-poor-home-record-against-england/",
-      "category": "sport",
+      "headline": "Man left paralysed after car plunges into Nasrec Road sinkhole",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-man-left-paralysed-after-car-plunges-into-nasrec-road-sinkhole/",
+      "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-15T18:35:01+02:00"
+      "published_at": "2026-12-15T18:45:37+02:00"
     },
     {
       "headline": "Danny Jordaan loses high court bid to review trial ruling",
@@ -513,6 +503,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T11:05:28+02:00"
+    },
+    {
+      "headline": "Man City\u2019s appeal against 114 financial rule breaches gets under way",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-man-citys-appeal-against-114-financial-rule-breaches-gets-under-way/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T10:10:32+02:00"
     }
   ]
 }
