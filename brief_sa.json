@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T06:54:39.825767+02:00",
-  "sa_count": 502,
+  "generated_at": "2026-12-16T07:24:53.259630+02:00",
+  "sa_count": 503,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
     {
@@ -125,26 +125,6 @@
       "published_at": "2026-12-15T21:54:18+02:00"
     },
     {
-      "headline": "ConCourt closes loophole that shielded accused from rape charges",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-concourt-closes-loophole-that-shielded-accused-from-rape-charges/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T19:23:10+02:00"
-    },
-    {
-      "headline": "Madlanga commission concludes 2026 public hearings, returns January 13",
-      "link": "https://www.timeslive.co.za/news/2026-12-15-madlanga-commission-concludes-2026-public-hearings-returns-january-13/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T19:22:00+02:00"
-    },
-    {
       "headline": "A billionaire slapped, Spain crowned: 2026 in pictures, part two",
       "link": "https://www.dailymaverick.co.za/article/2026-12-16-world-cup-glory-protests-and-more-2026-in-pictures-part-two/",
       "category": "news",
@@ -218,6 +198,16 @@
       "headline": "Homeschooling in South Africa: Who marks your child\u2019s work?",
       "link": "https://www.news24.com/brandstory/partner-content/homeschooling-in-south-africa-who-marks-your-childs-work-20261216/",
       "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
+      "headline": "Money: It\u2019s Not Black or White| Feeling behind at 45?\u00a0Now is the time to take control",
+      "link": "https://www.news24.com/multimedia/podcasts/money-its-not-black-or-white-feeling-behind-at-45-now-is-the-time-to-take-control-20261216/",
+      "category": "business",
       "community": false,
       "sources": [
         "News24"
@@ -303,6 +293,26 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T19:30+02:00"
+    },
+    {
+      "headline": "ConCourt closes loophole that shielded accused from rape charges",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-concourt-closes-loophole-that-shielded-accused-from-rape-charges/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T19:23:10+02:00"
+    },
+    {
+      "headline": "Madlanga commission concludes 2026 public hearings, returns January 13",
+      "link": "https://www.timeslive.co.za/news/2026-12-15-madlanga-commission-concludes-2026-public-hearings-returns-january-13/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T19:22:00+02:00"
     },
     {
       "headline": "Man left paralysed after car plunges into Nasrec Road sinkhole",
@@ -503,16 +513,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T11:05:28+02:00"
-    },
-    {
-      "headline": "Man City\u2019s appeal against 114 financial rule breaches gets under way",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-man-citys-appeal-against-114-financial-rule-breaches-gets-under-way/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T10:10:32+02:00"
     }
   ]
 }
