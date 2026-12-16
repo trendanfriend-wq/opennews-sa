@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T09:54:33.306831+02:00",
-  "sa_count": 506,
+  "generated_at": "2026-12-16T10:24:41.287274+02:00",
+  "sa_count": 505,
   "hero_headline": "World leaders push back against Trump over SA\u2019s G20 summit exclusion",
   "sa_top": [
     {
@@ -70,6 +70,16 @@
         "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "More than 2-million rural Zimbabweans face food insecurity, government says",
+      "link": "https://www.timeslive.co.za/news/2026-12-16-more-than-2-million-rural-zimbabweans-face-food-insecurity-government-says/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T10:06:54+02:00"
     },
     {
       "headline": "TL 6AM | Mother searches for answers after two-year-old daughter disappears in Springs",
@@ -260,16 +270,6 @@
         "News24"
       ],
       "published_at": "2026-12-16T00:00:00+02:00"
-    },
-    {
-      "headline": "Tribunal declares NSFAS\u2019s R166.9m head office lease unlawful",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-tribunal-declares-nsfass-r1669m-head-office-lease-unlawful/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T21:57+02:00"
     },
     {
       "headline": "Sundowns ready for ultimate test against European champions PSG",
