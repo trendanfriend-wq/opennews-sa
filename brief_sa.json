@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T10:24:41.287274+02:00",
-  "sa_count": 505,
+  "generated_at": "2026-12-16T10:55:19.401279+02:00",
+  "sa_count": 508,
   "hero_headline": "World leaders push back against Trump over SA\u2019s G20 summit exclusion",
   "sa_top": [
     {
@@ -70,6 +70,36 @@
         "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "Electric motorbike sales surge in Cairo as fuel prices climb",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-16-electric-motorbike-sales-surge-in-cairo-as-fuel-prices-climb/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T10:50:19+02:00"
+    },
+    {
+      "headline": "Gauteng deploys smart tech to tackle traffic light vandalism",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-gauteng-deploys-smart-tech-to-tackle-traffic-light-vandalism/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T10:39:13+02:00"
+    },
+    {
+      "headline": "EU parliament considers relaxing targets for zero emmissions",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-16-eu-parliament-considers-relaxing-targets-for-zero-emmissions/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T10:20:58+02:00"
     },
     {
       "headline": "More than 2-million rural Zimbabweans face food insecurity, government says",
@@ -272,6 +302,26 @@
       "published_at": "2026-12-16T00:00:00+02:00"
     },
     {
+      "headline": "Sundowns \u2018good enough to be in this final\u2019: Luis Enrique relishing PSG\u2019s novelty challenge",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-sundowns-good-enough-to-be-in-this-final-luis-enrique-relishing-psgs-novelty-challenge/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T10:41:17+02:00"
+    },
+    {
+      "headline": "Jordaan accused of \u2018abusing\u2019 court process to delay trial",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-jordaan-accused-of-abusing-court-process-to-delay-trial/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T10:11:20+02:00"
+    },
+    {
       "headline": "Sundowns ready for ultimate test against European champions PSG",
       "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-sundowns-ready-for-ultimate-test-against-european-champions-psg/",
       "category": "sport",
@@ -280,6 +330,26 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-16T09:41:25+02:00"
+    },
+    {
+      "headline": "Stephen Nell | Nienaber could be the answer to Springboks\u2019 self-inflicted coaching crisis",
+      "link": "https://www.news24.com/sport/rugby/springboks/stephen-nell-nienaber-could-be-the-answer-to-springboks-self-inflicted-coaching-crisis-20261216/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
+      "headline": "MK Party celebrates 3rd anniversary with Siyabonga Rally",
+      "link": "https://www.ewn.co.za/2026/12/16/mk-party-celebrates-3rd-anniversary-with-siyabonga-rally",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
     },
     {
       "headline": "As Da Cruz makes eight changes, Chiefs unable to bounce back against Galaxy",
@@ -440,76 +510,6 @@
         "News24"
       ],
       "published_at": "2026-12-15T13:40:23.885Z"
-    },
-    {
-      "headline": "ConCourt finds gaps in sexual offences law unconstitutional",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-concourt-finds-gaps-in-sexual-offences-law-unconstitutional/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T12:48:57+02:00"
-    },
-    {
-      "headline": "No power for NPA boss to discipline Idac head: legal dilemma before inquiry",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-no-power-for-npa-boss-to-discipline-idac-head-legal-dilemma-before-inquiry/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T12:45:45+02:00"
-    },
-    {
-      "headline": "R70m Powerball winner finally comes forward",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-r70m-powerball-winner-finally-comes-forward/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T11:48:10+02:00"
-    },
-    {
-      "headline": "Murderers of 9 out of 10 victims in 2025 got away with it, Cachalia tells Madlanga Commission",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/murderers-of-9-out-of-10-victims-in-2025-got-away-with-it-cachalia-tells-madlanga-commission-20261215/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T11:44:34.621Z"
-    },
-    {
-      "headline": "Limpopo man found dead after wife and grandaughter killed",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-limpopo-man-found-dead-after-wife-and-grandaughter-killed/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T11:38:52+02:00"
-    },
-    {
-      "headline": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-15-british-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T11:34:57+02:00"
-    },
-    {
-      "headline": "Senzo Mchunu\u2019s ties to fixer Brown Mogotsi frowned on by MPs in ad hoc committee",
-      "link": "https://www.timeslive.co.za/politics/2026-12-15-senzo-mchunus-ties-to-fixer-brown-mogotsi-frowned-on-by-mps-in-ad-hoc-committee/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T11:25:51+02:00"
     }
   ]
 }
