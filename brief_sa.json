@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:24:29.341569+02:00",
+  "generated_at": "2026-12-16T03:54:30.257448+02:00",
   "sa_count": 500,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
@@ -196,14 +196,34 @@
       "published_at": "2026-12-15T15:54:05.622Z"
     },
     {
-      "headline": "Bolt cutters, a TLB and dust as Mashaba tears down illegal building during city blitz",
-      "link": "https://www.news24.com/southafrica/news/bolt-cutters-a-tlb-and-dust-as-mashaba-tears-down-illegal-building-during-city-blitz-20261215/",
+      "headline": "Chery in trouble over Grootman bakkie ad \u2013 after Ford complaint",
+      "link": "https://www.news24.com/business/companies/chery-in-trouble-over-grootman-bakkie-ad-after-ford-complaint-20261216/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
+      "headline": "Aarto in the Western Cape before year-end? Not looking likely",
+      "link": "https://www.news24.com/business/aarto-in-the-western-cape-before-year-end-not-looking-likely-20261216/",
       "category": "news",
       "community": false,
       "sources": [
         "News24"
       ],
-      "published_at": "2026-12-15T13:40:23.885Z"
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
+      "headline": "Interest rates in 2027: What economists expect",
+      "link": "https://www.news24.com/business/economy/interest-rates-in-2027-what-economists-expect-20261216/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
     },
     {
       "headline": "Tribunal declares NSFAS\u2019s R166.9m head office lease unlawful",
@@ -296,26 +316,6 @@
       "published_at": "2026-12-15T18:35:01+02:00"
     },
     {
-      "headline": "The Wanderers is not what it used to be, and is not a Proteas fortress",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-15-the-wanderers-is-not-what-it-used-to-be-and-is-not-a-proteas-fortress/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T15:49:01+02:00"
-    },
-    {
-      "headline": "Dube prays KZN hosts a successful quarterfinals of Steve Tshwete League",
-      "link": "https://www.timeslive.co.za/sport/2026-12-15-dube-prays-kzn-hosts-a-successful-quarterfinals-of-steve-tshwete-league/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T15:30:49+02:00"
-    },
-    {
       "headline": "CRIME STATS | Fights and road rage among leading causes of North West murders",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-crime-stats-fights-and-road-rage-among-leading-causes-of-north-west-murders/",
       "category": "crime",
@@ -374,6 +374,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T13:50:03+02:00"
+    },
+    {
+      "headline": "Bolt cutters, a TLB and dust as Mashaba tears down illegal building during city blitz",
+      "link": "https://www.news24.com/southafrica/news/bolt-cutters-a-tlb-and-dust-as-mashaba-tears-down-illegal-building-during-city-blitz-20261215/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T13:40:23.885Z"
     },
     {
       "headline": "No power for NPA boss to discipline Idac head: legal dilemma before inquiry",
@@ -504,16 +514,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T09:13:15+02:00"
-    },
-    {
-      "headline": "Massive fire tears through supermarket at Durban mall, smoke engulfs surrounding area",
-      "link": "https://www.news24.com/southafrica/news/massive-fire-tears-through-supermarket-at-durban-mall-smoke-engulfs-surrounding-area-20261215/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T07:47:00.705Z"
     }
   ]
 }
