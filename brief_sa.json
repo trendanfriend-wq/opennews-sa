@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T02:24:29.593899+02:00",
-  "sa_count": 499,
+  "generated_at": "2026-12-16T02:54:29.988567+02:00",
+  "sa_count": 500,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
     {
@@ -196,26 +196,6 @@
       "published_at": "2026-12-15T15:54:05.622Z"
     },
     {
-      "headline": "CRIME STATS | Fights and road rage among leading causes of North West murders",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-crime-stats-fights-and-road-rage-among-leading-causes-of-north-west-murders/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T14:38:08+02:00"
-    },
-    {
-      "headline": "Midnight deadline for Gauteng parents to complete school applications",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-midnight-deadline-for-gauteng-parents-to-complete-school-applications/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T14:37:37+02:00"
-    },
-    {
       "headline": "Bolt cutters, a TLB and dust as Mashaba tears down illegal building during city blitz",
       "link": "https://www.news24.com/southafrica/news/bolt-cutters-a-tlb-and-dust-as-mashaba-tears-down-illegal-building-during-city-blitz-20261215/",
       "category": "news",
@@ -334,6 +314,26 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T15:30:49+02:00"
+    },
+    {
+      "headline": "CRIME STATS | Fights and road rage among leading causes of North West murders",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-crime-stats-fights-and-road-rage-among-leading-causes-of-north-west-murders/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T14:38:08+02:00"
+    },
+    {
+      "headline": "Midnight deadline for Gauteng parents to complete school applications",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-midnight-deadline-for-gauteng-parents-to-complete-school-applications/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T14:37:37+02:00"
     },
     {
       "headline": "BYD challenges design rights to JLR\u2019s Defender in UK court",
