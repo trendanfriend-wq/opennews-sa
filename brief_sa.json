@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T18:15:17.075956+02:00",
-  "sa_count": 511,
+  "generated_at": "2026-12-16T22:15:17.038513+02:00",
+  "sa_count": 508,
   "hero_headline": "England face stern test of new Fleming-Root era against in-form Proteas",
   "sa_top": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "headline": "Key facts about Sundowns\u2019 opponents PSG ahead of Intercontinental final",
-      "link": "https://www.ewn.co.za/2026/12/16/cardoso-sundowns-ready-to-embrace-historic-psg-challenge-in-fifa-intercontinental-cup-final",
+      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
       "category": "sport",
       "community": false,
       "sources": [
@@ -62,6 +62,39 @@
       "published_at": "2026-12-16T14:12:49+02:00"
     },
     {
+      "headline": "Star-studded PSG made to sweat by Sundowns to lift Intercontinental Cup",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-star-studded-psg-made-to-sweat-by-sundowns-to-lift-intercontinental-cup/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-16T20:04:49+02:00"
+    },
+    {
+      "headline": "Carling KO hangover as Pirates drop points at Bay",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-carling-ko-hangover-as-pirates-drop-points-at-bay/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-16T18:36:35+02:00"
+    },
+    {
+      "headline": "Brave Sundowns lose FIFA Intercontinental Cup to PSG, but earn the worlds respect",
+      "link": "https://www.ewn.co.za/2026/12/16/cardoso-sundowns-ready-to-embrace-historic-psg-challenge-in-fifa-intercontinental-cup-final",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-16T18:27:02.753Z"
+    },
+    {
       "headline": "Sundowns march on after Palmeiras triumph with European champions PSG in their sights",
       "link": "https://www.dailymaverick.co.za/article/2026-12-16-sundowns-march-on-after-palmeiras-triumph-with-european-champions-psg-in-their-sights/",
       "category": "sport",
@@ -80,6 +113,17 @@
       "sources": [
         "EWN",
         "Daily Maverick"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
+      "headline": "Thursday\u2019s weather: Hot across SA, with thunderstorms in 3 provinces",
+      "link": "https://www.ewn.co.za/weather-hot-in-cape-town-on-thursday-as-gauteng-braces-for-thunderstorms/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
       ],
       "published_at": "2026-12-16T00:00:00+02:00"
     },
@@ -114,6 +158,16 @@
         "EWN"
       ],
       "published_at": "2026-12-18T00:00:00+02:00"
+    },
+    {
+      "headline": "Minister\u2019s son, 11, dies after falling in pool at official residence in Cape Town",
+      "link": "https://www.news24.com/southafrica/news/ministers-son-11-dies-after-falling-in-pool-at-official-residence-in-cape-town-20261216/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T19:11:25.518Z"
     },
     {
       "headline": "Experimental drug reduces daytime sleepiness in mid-stage trial",
@@ -306,34 +360,114 @@
       "published_at": "2026-12-16T10:20:58+02:00"
     },
     {
-      "headline": "More than 2-million rural Zimbabweans face food insecurity, government says",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-more-than-2-million-rural-zimbabweans-face-food-insecurity-government-says/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T10:06:54+02:00"
-    },
-    {
-      "headline": "TL 6AM | Mother searches for answers after two-year-old daughter disappears in Springs",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-tl-6am-mother-searches-for-answers-after-two-year-old-daughter-disappears-in-springs/",
+      "headline": "Sand between your toes",
+      "link": "https://www.dailymaverick.co.za/cartoon/2026-12-16-sand-between-your-toes/",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-16T08:35:14+02:00"
+      "published_at": "2026-12-16T22:11+02:00"
     },
     {
-      "headline": "Limpopo police warn of bogus taxi \u2018roadblocks\u2019 threatening to burn motorists\u2019 vehicles",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/limpopo-police-warn-of-bogus-taxi-roadblocks-threatening-to-burn-motorists-vehicles-20261216/",
-      "category": "crime",
+      "headline": "Women\u2019s rights at a crossroads as global right fuels backlash against equality",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-16-womens-rights-at-a-crossroads-as-global-right-fuels-backlash-against-equality/",
+      "category": "world",
       "community": false,
       "sources": [
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-16T06:45:11.573Z"
+      "published_at": "2026-12-16T21:42+02:00"
+    },
+    {
+      "headline": "The emigrant who still lives here",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-16-the-emigrant-who-still-lives-here/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-16T21:25+02:00"
+    },
+    {
+      "headline": "Is South Africa becoming China\u2019s new autonomous region?",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-16-is-south-africa-becoming-chinas-new-autonomous-region/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-16T20:59+02:00"
+    },
+    {
+      "headline": "Between the Voortrekker graves and Dingane\u2019s royal residence",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-16-between-the-voortrekker-graves-and-dinganes-royal-residence/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-16T20:41+02:00"
+    },
+    {
+      "headline": "Headline news about the 2026 news headlines",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-16-headline-news-about-the-2026-news-headlines/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-16T20:32+02:00"
+    },
+    {
+      "headline": "A R50m electricity tariff delay puts Transalloys jobs on the line",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-16-a-r50m-electricity-tariff-delay-puts-transalloys-jobs-on-the-line/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-16T20:31+02:00"
+    },
+    {
+      "headline": "Renewable energy trusts can empower people \u2014 meet the team proving it",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-16-renewable-energy-trusts-can-empower-people-meet-the-team-proving-it/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-16T20:20+02:00"
+    },
+    {
+      "headline": "See ball, hit ball \u2014 Lhuan-dre Pretorius is making his mark across all formats",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-16-see-ball-hit-ball-lhuan-dre-pretorius-is-making-his-mark-across-all-formats/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-16T20:18+02:00"
+    },
+    {
+      "headline": "Coalition chaos tests whether betrayed voters still hold power to punish parties",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-16-coalition-chaos-tests-whether-betrayed-voters-still-hold-power-to-punish-parties/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-16T20:16+02:00"
+    },
+    {
+      "headline": "How to kill a river with an illegal dam and years of official inaction",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-16-how-to-kill-a-river-with-an-illegal-dam-and-years-of-official-inaction/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-16T20:08+02:00"
     },
     {
       "headline": "Joburg\u2019s Eskom debt jumps from R5bn to R7.3bn as Mashaba scrambles to steady finances",
@@ -384,136 +518,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-16T14:18:49+02:00"
-    },
-    {
-      "headline": "Sundowns \u2018good enough to be in this final\u2019: Luis Enrique relishing PSG\u2019s novelty challenge",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-sundowns-good-enough-to-be-in-this-final-luis-enrique-relishing-psgs-novelty-challenge/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T10:41:17+02:00"
-    },
-    {
-      "headline": "Jordaan accused of \u2018abusing\u2019 court process to delay trial",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-jordaan-accused-of-abusing-court-process-to-delay-trial/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T10:11:20+02:00"
-    },
-    {
-      "headline": "Carol Paton | Time for Helen Zille to bow off the political stage",
-      "link": "https://www.news24.com/opinions/columnists/carol-paton-time-for-helen-zille-to-bow-off-the-political-stage-20261216/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-16T00:00:00+02:00"
-    },
-    {
-      "headline": "Lisalee Solomons | Children should be making memories, not becoming memories",
-      "link": "https://www.news24.com/opinions/columnists/lisalee-solomons-children-should-be-making-memories-not-becoming-memories-20261216/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-16T00:00:00+02:00"
-    },
-    {
-      "headline": "\u2018Reset agenda\u2019: Cachalia calls for Hawks \u2013 now led by Mkhwanazi \u2013 to become SA\u2019s FBI",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/reset-agenda-cachalia-calls-for-hawks-now-led-by-mkhwanazi-to-become-sas-fbi-20261216/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-16T00:00:00+02:00"
-    },
-    {
-      "headline": "John Matisonn | At Trump\u2019s own G20, guests were already planning a post-Trump world",
-      "link": "https://www.news24.com/opinions/columnists/john-matisonn-at-trumps-own-g20-guests-were-already-planning-a-post-trump-world-20261216/",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-16T00:00:00+02:00"
-    },
-    {
-      "headline": "Six killed in head-on collision near Port Shepstone",
-      "link": "https://www.ewn.co.za/2026/12/16/six-tourists-die-in-head-on-collision-near-port-shepstone",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-16T00:00:00+02:00"
-    },
-    {
-      "headline": "As Da Cruz makes eight changes, Chiefs unable to bounce back against Galaxy",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-as-da-cruz-makes-eight-changes-chiefs-unable-to-bounce-back-against-galaxy/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T21:54:18+02:00"
-    },
-    {
-      "headline": "How major-general \u2018worked with Idac to remove senior managers from their positions\u2019",
-      "link": "https://www.timeslive.co.za/news/2026-12-15-how-major-general-worked-with-idac-to-remove-senior-managers-from-their-positions/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T20:00:00+02:00"
-    },
-    {
-      "headline": "ConCourt closes loophole that shielded accused from rape charges",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-concourt-closes-loophole-that-shielded-accused-from-rape-charges/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T19:23:10+02:00"
-    },
-    {
-      "headline": "Madlanga commission concludes 2026 public hearings, returns January 13",
-      "link": "https://www.timeslive.co.za/news/2026-12-15-madlanga-commission-concludes-2026-public-hearings-returns-january-13/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T19:22:00+02:00"
-    },
-    {
-      "headline": "Man left paralysed after car plunges into Nasrec Road sinkhole",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-man-left-paralysed-after-car-plunges-into-nasrec-road-sinkhole/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T18:45:37+02:00"
-    },
-    {
-      "headline": "A billionaire slapped, Spain crowned: 2026 in pictures, part two",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-16-world-cup-glory-protests-and-more-2026-in-pictures-part-two/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-16T05:30+02:00"
     }
   ]
 }
