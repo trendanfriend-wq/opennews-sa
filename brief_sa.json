@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:54:29.627490+02:00",
+  "generated_at": "2026-12-16T02:24:29.593899+02:00",
   "sa_count": 499,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
@@ -216,36 +216,6 @@
       "published_at": "2026-12-15T14:37:37+02:00"
     },
     {
-      "headline": "BYD challenges design rights to JLR\u2019s Defender in UK court",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-15-byd-challenges-design-rights-to-jlrs-defender-in-uk-court/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T14:15:00+02:00"
-    },
-    {
-      "headline": "Pirates-Chiefs final injects R110m into Durban economy, metro says",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-pirates-chiefs-final-injects-r110m-into-durban-economy-metro-says/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T14:15:00+02:00"
-    },
-    {
-      "headline": "44 undocumented Ethiopians released after applying for asylum",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-44-undocumented-ethiopians-released-after-applying-for-asylum/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T13:58:40+02:00"
-    },
-    {
       "headline": "Bolt cutters, a TLB and dust as Mashaba tears down illegal building during city blitz",
       "link": "https://www.news24.com/southafrica/news/bolt-cutters-a-tlb-and-dust-as-mashaba-tears-down-illegal-building-during-city-blitz-20261215/",
       "category": "news",
@@ -366,34 +336,34 @@
       "published_at": "2026-12-15T15:30:49+02:00"
     },
     {
-      "headline": "\u2018My soulmate forever\u2019: Chiefs player Bradley Cross weds longtime partner Dominique",
-      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-15-my-soulmate-forever-chiefs-player-bradley-cross-weds-longtime-partner-dominique/",
-      "category": "sport",
+      "headline": "BYD challenges design rights to JLR\u2019s Defender in UK court",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-15-byd-challenges-design-rights-to-jlrs-defender-in-uk-court/",
+      "category": "crime",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-15T14:20:38+02:00"
+      "published_at": "2026-12-15T14:15:00+02:00"
     },
     {
-      "headline": "Man United fan support for new stadium nearly halves, survey finds",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-man-united-fan-support-for-new-stadium-nearly-halves-survey-finds/",
-      "category": "sport",
+      "headline": "Pirates-Chiefs final injects R110m into Durban economy, metro says",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-pirates-chiefs-final-injects-r110m-into-durban-economy-metro-says/",
+      "category": "business",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-15T13:58:55+02:00"
+      "published_at": "2026-12-15T14:15:00+02:00"
     },
     {
-      "headline": "Rybakina named WTA Player of the Year after two Grand Slam triumphs",
-      "link": "https://www.timeslive.co.za/sport/2026-12-15-rybakina-named-wta-player-of-the-year-after-two-grand-slam-triumphs/",
-      "category": "sport",
+      "headline": "44 undocumented Ethiopians released after applying for asylum",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-44-undocumented-ethiopians-released-after-applying-for-asylum/",
+      "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-15T13:57:28+02:00"
+      "published_at": "2026-12-15T13:58:40+02:00"
     },
     {
       "headline": "Criminal networks becoming more powerful and entrenched, Cachalia tells Madlanga",
@@ -514,6 +484,36 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T09:40:59+02:00"
+    },
+    {
+      "headline": "Hawks sting lawyers trying to bust out Benin fugitive",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-hawks-sting-lawyers-trying-to-bust-out-benin-fugitive/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:33:01+02:00"
+    },
+    {
+      "headline": "ANC 2027 conference may reshape GNU",
+      "link": "https://www.timeslive.co.za/politics/2026-12-15-anc-2027-conference-may-reshape-gnu/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:13:15+02:00"
+    },
+    {
+      "headline": "Massive fire tears through supermarket at Durban mall, smoke engulfs surrounding area",
+      "link": "https://www.news24.com/southafrica/news/massive-fire-tears-through-supermarket-at-durban-mall-smoke-engulfs-surrounding-area-20261215/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-15T07:47:00.705Z"
     }
   ]
 }
