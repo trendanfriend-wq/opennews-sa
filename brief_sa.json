@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T07:54:26.666977+02:00",
-  "sa_count": 503,
+  "generated_at": "2026-12-16T08:24:24.717385+02:00",
+  "sa_count": 504,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
     {
@@ -215,6 +215,16 @@
       "published_at": "2026-12-16T00:00:00+02:00"
     },
     {
+      "headline": "Guns and money: The defections driving the Cape\u2019s gang wars",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/guns-and-money-the-defections-driving-the-capes-gang-wars-20261216/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
       "headline": "Tribunal declares NSFAS\u2019s R166.9m head office lease unlawful",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-tribunal-declares-nsfass-r1669m-head-office-lease-unlawful/",
       "category": "news",
@@ -233,26 +243,6 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T20:49+02:00"
-    },
-    {
-      "headline": "Cachalia warns criminal infiltration of SA policing may soon be \u2018beyond remedy\u2019",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-cachalia-warns-criminal-infiltration-of-sa-policing-may-soon-be-beyond-remedy/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T20:09+02:00"
-    },
-    {
-      "headline": "Mzansi Philharmonic reclaims SA\u2019s classical voice as violin superstar Maxim Vengerov dazzles audiences",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-mzansi-philharmonic-reclaims-sas-classical-voice-as-violin-superstar-maxim-vengerov-dazzles-audiences/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T20:00+02:00"
     },
     {
       "headline": "ConCourt closes loophole that shielded accused from rape charges",
@@ -513,6 +503,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T09:42:00+02:00"
+    },
+    {
+      "headline": "Municipal debt to Eskom keeps worsening despite Treasury help",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-municipal-debt-to-eskom-keeps-worsening-despite-treasury-help/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T09:40:59+02:00"
     }
   ]
 }
