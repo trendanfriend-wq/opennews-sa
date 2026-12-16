@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:55:19.401279+02:00",
+  "generated_at": "2026-12-16T11:09:33.155343+02:00",
   "sa_count": 508,
   "hero_headline": "World leaders push back against Trump over SA\u2019s G20 summit exclusion",
   "sa_top": [
@@ -70,6 +70,16 @@
         "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "Sterling Anderson named new GM president",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-16-sterling-anderson-named-new-gm-president/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T10:58:16+02:00"
     },
     {
       "headline": "Electric motorbike sales surge in Cairo as fuel prices climb",
@@ -302,6 +312,16 @@
       "published_at": "2026-12-16T00:00:00+02:00"
     },
     {
+      "headline": "This design will head to space with rooibos seeds: Jeppe pupil\u2019s artwork chosen as official mission patch",
+      "link": "https://www.news24.com/southafrica/schools-hub/this-design-will-head-to-space-with-rooibos-seeds-jeppe-pupils-artwork-chosen-as-official-mission-patch-20261216/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
       "headline": "Sundowns \u2018good enough to be in this final\u2019: Luis Enrique relishing PSG\u2019s novelty challenge",
       "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-sundowns-good-enough-to-be-in-this-final-luis-enrique-relishing-psgs-novelty-challenge/",
       "category": "sport",
@@ -334,6 +354,16 @@
     {
       "headline": "Stephen Nell | Nienaber could be the answer to Springboks\u2019 self-inflicted coaching crisis",
       "link": "https://www.news24.com/sport/rugby/springboks/stephen-nell-nienaber-could-be-the-answer-to-springboks-self-inflicted-coaching-crisis-20261216/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
+      "headline": "LIVE | India elect to bat first against Proteas in Paarl ODI",
+      "link": "https://www.news24.com/sport/cricket/proteas/live-first-odi-proteas-v-india-20261216/",
       "category": "sport",
       "community": false,
       "sources": [
@@ -480,36 +510,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T14:15:00+02:00"
-    },
-    {
-      "headline": "44 undocumented Ethiopians released after applying for asylum",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-44-undocumented-ethiopians-released-after-applying-for-asylum/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T13:58:40+02:00"
-    },
-    {
-      "headline": "Criminal networks becoming more powerful and entrenched, Cachalia tells Madlanga",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-criminal-networks-becoming-more-powerful-and-entrenched-cachalia-tells-madlanga/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T13:50:03+02:00"
-    },
-    {
-      "headline": "Bolt cutters, a TLB and dust as Mashaba tears down illegal building during city blitz",
-      "link": "https://www.news24.com/southafrica/news/bolt-cutters-a-tlb-and-dust-as-mashaba-tears-down-illegal-building-during-city-blitz-20261215/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T13:40:23.885Z"
     }
   ]
 }
