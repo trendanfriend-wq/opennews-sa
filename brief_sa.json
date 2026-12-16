@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:54:28.919623+02:00",
+  "generated_at": "2026-12-16T05:24:30.274608+02:00",
   "sa_count": 502,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
@@ -41,6 +41,17 @@
       "published_at": "2026-12-15T13:58:05+02:00"
     },
     {
+      "headline": "Sundowns bank on Williams\u2019 heroics in pursuit of PSG upset in Intercontinental Cup final",
+      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
       "headline": "ANC MPs back ad hoc committee findings against their comrade Mchunu",
       "link": "https://www.news24.com/politics/anc-mps-back-ad-hoc-committee-findings-against-their-comrade-mchunu-20261215/",
       "category": "politics",
@@ -77,17 +88,6 @@
       "headline": "US trade tensions casts shadow over G20 Summit",
       "link": "https://www.ewn.co.za/2026/12/15/us-trade-tensions-casts-shadow-over-g20-summit",
       "category": "news",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
-    },
-    {
-      "headline": "Williams savours Sundowns\u2019 decade-long road to PSG ahead of Intercontinental Cup final",
-      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
-      "category": "sport",
       "community": false,
       "sources": [
         "EWN",
