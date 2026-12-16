@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:57:17.077288+02:00",
+  "generated_at": "2026-12-16T09:26:33.520255+02:00",
   "sa_count": 508,
   "hero_headline": "World leaders push back against Trump over SA\u2019s G20 summit exclusion",
   "sa_top": [
@@ -253,6 +253,26 @@
       "published_at": "2026-12-16T00:00:00+02:00"
     },
     {
+      "headline": "Nvidia CEO admits to more affairs with foreign women",
+      "link": "https://www.news24.com/business/tech/nvidia-ceo-admits-to-more-affairs-with-foreign-women-20261216/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
+      "headline": "Eat Out star chefs feature in new Woolies Supper Club takeover",
+      "link": "https://www.news24.com/eat-out/articles/eat-out-star-chefs-feature-in-new-woolies-supper-club-takeover-20261216/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
       "headline": "Tribunal declares NSFAS\u2019s R166.9m head office lease unlawful",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-tribunal-declares-nsfass-r1669m-head-office-lease-unlawful/",
       "category": "news",
@@ -491,26 +511,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T11:05:28+02:00"
-    },
-    {
-      "headline": "Man City\u2019s appeal against 114 financial rule breaches gets under way",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-man-citys-appeal-against-114-financial-rule-breaches-gets-under-way/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T10:10:32+02:00"
-    },
-    {
-      "headline": "DA sues police over rape kit supply crisis, and years-long DNA testing delays",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/da-sues-police-over-rape-kit-supply-crisis-and-years-long-dna-testing-delays-20261215/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-15T10:03:19Z"
     }
   ]
 }
