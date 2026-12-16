@@ -1,21 +1,8 @@
 {
-  "generated_at": "2026-12-16T08:24:24.717385+02:00",
-  "sa_count": 504,
-  "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
+  "generated_at": "2026-12-16T08:57:17.077288+02:00",
+  "sa_count": 508,
+  "hero_headline": "World leaders push back against Trump over SA\u2019s G20 summit exclusion",
   "sa_top": [
-    {
-      "headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-concourt-rules-parts-of-sexual-offences-act-unconstitutional-in-landmark-rape-laws-case/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "EWN",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-15T17:10+02:00"
-    },
     {
       "headline": "World leaders push back against Trump over SA\u2019s G20 summit exclusion",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-world-leaders-push-back-against-trump-over-sas-g20-summit-exclusion/",
@@ -52,15 +39,26 @@
       "published_at": "2026-12-16T00:00:00+02:00"
     },
     {
-      "headline": "Driverless taxi begins service in Seoul as South Korea chases US, China",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-driverless-taxi-begins-service-in-seoul-as-south-korea-chases-us-china/",
-      "category": "world",
+      "headline": "Rape survivors will have to wait up to two years for changes sexual offences laws",
+      "link": "https://www.ewn.co.za/2026/12/16/rape-survivors-will-have-to-wait-up-to-two-years-for-changes-sexual-offences-laws",
+      "category": "news",
       "community": false,
       "sources": [
-        "Daily Maverick",
-        "TimesLIVE"
+        "EWN",
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-15T09:41+02:00"
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
+      "headline": "ConCourt rules SA\u2019s rape law unconstitutional over consent loophole",
+      "link": "https://www.ewn.co.za/2026/12/15/concourt-declares-subjective-consent-loophole-in-sas-rape-laws-unconstitutional",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-15T09:29:39.658Z"
     },
     {
       "headline": "IN PICS | Fire engulfs Shoprite at Phoenix Plaza in Durban",
@@ -83,6 +81,26 @@
         "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "TL 6AM | Mother searches for answers after two-year-old daughter disappears in Springs",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-tl-6am-mother-searches-for-answers-after-two-year-old-daughter-disappears-in-springs/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T08:35:14+02:00"
+    },
+    {
+      "headline": "Limpopo police warn of bogus taxi \u2018roadblocks\u2019 threatening to burn motorists\u2019 vehicles",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/limpopo-police-warn-of-bogus-taxi-roadblocks-threatening-to-burn-motorists-vehicles-20261216/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T06:45:11.573Z"
     },
     {
       "headline": "Carol Paton | Time for Helen Zille to bow off the political stage",
@@ -225,6 +243,16 @@
       "published_at": "2026-12-16T00:00:00+02:00"
     },
     {
+      "headline": "IOC president Kirsty Coventry has asked EU to lift Russian ban",
+      "link": "https://www.news24.com/sport/ioc-president-kirsty-coventry-has-asked-eu-to-lift-russian-ban-20261216/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
       "headline": "Tribunal declares NSFAS\u2019s R166.9m head office lease unlawful",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-tribunal-declares-nsfass-r1669m-head-office-lease-unlawful/",
       "category": "news",
@@ -233,16 +261,6 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T21:57+02:00"
-    },
-    {
-      "headline": "Beitbridge gridlock: Truckers stranded, hawkers cash in on festive rush",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-beitbridge-gridlock-truckers-stranded-hawkers-cash-in-on-festive-rush/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-15T20:49+02:00"
     },
     {
       "headline": "ConCourt closes loophole that shielded accused from rape charges",
@@ -395,6 +413,16 @@
       "published_at": "2026-12-15T13:40:23.885Z"
     },
     {
+      "headline": "ConCourt finds gaps in sexual offences law unconstitutional",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-concourt-finds-gaps-in-sexual-offences-law-unconstitutional/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T12:48:57+02:00"
+    },
+    {
       "headline": "No power for NPA boss to discipline Idac head: legal dilemma before inquiry",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-no-power-for-npa-boss-to-discipline-idac-head-legal-dilemma-before-inquiry/",
       "category": "news",
@@ -483,36 +511,6 @@
         "News24"
       ],
       "published_at": "2026-12-15T10:03:19Z"
-    },
-    {
-      "headline": "Businessman arrested in R521m Limpopo water corruption probe",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-businessman-arrested-in-r521m-limpopo-water-corruption-probe/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T09:58:11+02:00"
-    },
-    {
-      "headline": "WATCH LIVE | Brown Mogotsi back in court",
-      "link": "https://www.timeslive.co.za/news/2026-12-15-watch-live-brown-mogotsi-back-in-court/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T09:42:00+02:00"
-    },
-    {
-      "headline": "Municipal debt to Eskom keeps worsening despite Treasury help",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-15-municipal-debt-to-eskom-keeps-worsening-despite-treasury-help/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T09:40:59+02:00"
     }
   ]
 }
