@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T09:26:33.520255+02:00",
-  "sa_count": 508,
+  "generated_at": "2026-12-16T09:54:33.306831+02:00",
+  "sa_count": 506,
   "hero_headline": "World leaders push back against Trump over SA\u2019s G20 summit exclusion",
   "sa_top": [
     {
@@ -61,17 +61,6 @@
       "published_at": "2026-12-15T09:29:39.658Z"
     },
     {
-      "headline": "IN PICS | Fire engulfs Shoprite at Phoenix Plaza in Durban",
-      "link": "https://www.ewn.co.za/2026/12/15/firefighters-extinguishing-durbans-phoenix-plaza-blaze",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T09:01:40+02:00"
-    },
-    {
       "headline": "US trade tensions casts shadow over G20 Summit",
       "link": "https://www.ewn.co.za/2026/12/15/us-trade-tensions-casts-shadow-over-g20-summit",
       "category": "news",
@@ -91,6 +80,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-16T08:35:14+02:00"
+    },
+    {
+      "headline": "Onalerona, Lethabo and a Dlamini or three \u2013 SA\u2019s most popular baby names revealed",
+      "link": "https://www.news24.com/southafrica/news/onalerona-lethabo-and-a-dlamini-or-three-sas-most-popular-baby-names-revealed-20261216/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T07:45:23.034Z"
     },
     {
       "headline": "Limpopo police warn of bogus taxi \u2018roadblocks\u2019 threatening to burn motorists\u2019 vehicles",
@@ -131,16 +130,6 @@
         "News24"
       ],
       "published_at": "2026-12-16T00:00:00+02:00"
-    },
-    {
-      "headline": "As Da Cruz makes eight changes, Chiefs unable to bounce back against Galaxy",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-as-da-cruz-makes-eight-changes-chiefs-unable-to-bounce-back-against-galaxy/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T21:54:18+02:00"
     },
     {
       "headline": "A billionaire slapped, Spain crowned: 2026 in pictures, part two",
@@ -281,6 +270,26 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-15T21:57+02:00"
+    },
+    {
+      "headline": "Sundowns ready for ultimate test against European champions PSG",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-sundowns-ready-for-ultimate-test-against-european-champions-psg/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T09:41:25+02:00"
+    },
+    {
+      "headline": "As Da Cruz makes eight changes, Chiefs unable to bounce back against Galaxy",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-15-as-da-cruz-makes-eight-changes-chiefs-unable-to-bounce-back-against-galaxy/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-15T21:54:18+02:00"
     },
     {
       "headline": "ConCourt closes loophole that shielded accused from rape charges",
@@ -501,16 +510,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-15T11:25:51+02:00"
-    },
-    {
-      "headline": "Italian data centre prepares for hackers as Europe builds digital euro",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-15-italian-data-centre-prepares-for-hackers-as-europe-builds-digital-euro/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-15T11:05:28+02:00"
     }
   ]
 }
