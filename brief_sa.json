@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T18:15:17.053041+02:00",
-  "sa_count": 545,
+  "generated_at": "2026-12-17T22:15:35.349690+02:00",
+  "sa_count": 555,
   "hero_headline": "Swimming SA president Alan Fritz banned for 6 years, CEO Shaun Adriaanse for 5 years",
   "sa_top": [
     {
@@ -37,15 +37,15 @@
       "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
-      "headline": "Sloppy Proteas gift England early advantage in first Test",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-17-sloppy-proteas-gift-england-early-advantage-in-first-test/",
-      "category": "sport",
+      "headline": "Boy (9) dies after man sets his home on fire in Ekurhuleni",
+      "link": "https://www.ewn.co.za/2026/12/17/boy-9-dies-after-man-sets-his-home-on-fire-in-ekurhuleni",
+      "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE",
+        "EWN",
         "News24"
       ],
-      "published_at": "2026-12-17T12:13:35+02:00"
+      "published_at": "2026-12-17T00:00:00+02:00"
     },
     {
       "headline": "Eastern Cape man \u2018faked kidnapping\u2019 to extort money from his doctor girlfriend",
@@ -57,17 +57,6 @@
         "News24"
       ],
       "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "Star-studded PSG made to sweat by Sundowns to lift Intercontinental Cup",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-star-studded-psg-made-to-sweat-by-sundowns-to-lift-intercontinental-cup/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-16T20:04:49+02:00"
     },
     {
       "headline": "Sundowns bank on Williams\u2019 heroics in pursuit of PSG upset in Intercontinental Cup final",
@@ -89,6 +78,56 @@
         "EWN"
       ],
       "published_at": "2026-12-18T00:00:00+02:00"
+    },
+    {
+      "headline": "World Netball bans ex-SA president Molokwane 8 years for bullying, cleared of spending",
+      "link": "https://www.news24.com/sport/other-sport/world-netball-bans-ex-sa-president-molokwane-8-years-for-bullying-cleared-of-spending-20261217/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-17T19:59:01.409Z"
+    },
+    {
+      "headline": "National Dialogue faith sector calls for Roelf Meyer\u2019s recall",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-17-national-dialogue-faith-sector-calls-for-roelf-meyers-recall/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T19:18:06+02:00"
+    },
+    {
+      "headline": "NPA secures order against Musina farm linked to alleged R600m drug operation",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-17-npa-secures-order-against-musina-farm-linked-to-alleged-r600m-drug-operation/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T19:15:05+02:00"
+    },
+    {
+      "headline": "Former Netball SA president Cecilia Molokwane banned from the sport for five years",
+      "link": "https://www.timeslive.co.za/sport/2026-12-17-former-netball-sa-president-cecilia-molokwane-banned-from-the-sport-for-five-years/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T18:53:24+02:00"
+    },
+    {
+      "headline": "Opposition MPs demand action against Meyer after \u2018unauthorised\u2019 US trade proposal",
+      "link": "https://www.news24.com/politics/opposition-mps-demand-action-against-meyer-after-unauthorised-us-trade-proposal-20261217/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-17T18:29:28.017Z"
     },
     {
       "headline": "More than 4,000 motorists arrested in Cape Town over outstanding warrants",
@@ -291,16 +330,6 @@
       "published_at": "2026-12-17T10:33:28+02:00"
     },
     {
-      "headline": "WATCH LIVE | NSFAS briefing on 2026 challenges",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-17-watch-live-nsfas-briefing-on-2026-challenges/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-17T10:05:19+02:00"
-    },
-    {
       "headline": "100 000 fewer students to receive NSFAS funding next year",
       "link": "https://www.news24.com/southafrica/education/100-000-fewer-students-to-receive-nsfas-funding-next-year-20261217/",
       "category": "news",
@@ -309,86 +338,6 @@
         "News24"
       ],
       "published_at": "2026-12-17T10:04:35.805Z"
-    },
-    {
-      "headline": "PSG Financial Services websites restored after cybersecurity incident",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-17-psg-financial-services-websites-restored-after-cybersecurity-incident/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-17T09:31:00+02:00"
-    },
-    {
-      "headline": "Electric cars take record share of  sales in Europe",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-17-electric-cars-take-record-share-of-sales-in-europe/",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-17T09:20:20+02:00"
-    },
-    {
-      "headline": "Unvetted teachers will be barred from schools in April 2027",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-17-unvetted-teachers-will-be-barred-from-schools-in-april-2027/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-17T09:14:42+02:00"
-    },
-    {
-      "headline": "XM South Africa reflects on another year of building stronger trader communities",
-      "link": "https://www.timeslive.co.za/news/2026-12-17-xm-south-africa-reflects-on-another-year-of-building-stronger-trader-communities/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-17T09:01:36+02:00"
-    },
-    {
-      "headline": "Prosecutors not done with Club Med rape case after it was struck off court roll",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/prosecutors-not-done-with-club-med-rape-case-after-it-was-struck-off-court-roll-20261217/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-17T07:53:05.426Z"
-    },
-    {
-      "headline": "DARRYL ADRIAANZEN | SA\u2019s payment future depends on keeping trust intact",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-17-darryl-adriaanzen-sas-payment-future-depends-on-keeping-trust-intact/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-17T07:44:00+02:00"
-    },
-    {
-      "headline": "Road Accident Fund fires CFO Bernice Potgieter",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-17-road-accident-fund-fired-cfo-bernice-potgieter/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-17T07:22:56+02:00"
-    },
-    {
-      "headline": "Minister\u2019s 11-year-old son drowns in swimming pool at home",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-17-ministers-11-year-old-son-drowns-in-swimming-pool-at-home/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-17T07:10:13+02:00"
     },
     {
       "headline": "ConCourt rules SA\u2019s rape law unconstitutional over consent loophole",
@@ -411,6 +360,116 @@
         "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "Coalitions built to keep rivals out risk collapse, Mistra warns",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-coalitions-built-to-keep-rivals-out-risk-collapse-mistra-warns/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T22:09+02:00"
+    },
+    {
+      "headline": "Chronicle of a Massacre Foretold",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-chronicle-of-a-massacre-foretold/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T21:57+02:00"
+    },
+    {
+      "headline": "Mongane Wally Serote \u2014 the writer who carried his grandmother\u2019s lessons",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-mongane-wally-serote-the-writer-who-carried-his-grandmothers-lessons/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T21:38+02:00"
+    },
+    {
+      "headline": "The real cost of Lomborg\u2019s cheap energy for Africa",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-17-the-real-cost-of-lomborgs-cheap-energy-for-africa/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T21:20+02:00"
+    },
+    {
+      "headline": "\u2018Selfish\u2019 SA man pleads guilty in US identity theft and $1.5m fraud scheme case",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-selfish-sa-man-pleads-guilty-in-us-identity-theft-and-15m-fraud-scheme-case/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T21:19+02:00"
+    },
+    {
+      "headline": "Locked doors, missing pages \u2014 a mother\u2019s reckoning with Durban\u2019s public libraries crisis",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-locked-doors-missing-pages-a-mothers-reckoning-with-durbans-public-libraries-crisis/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T21:14+02:00"
+    },
+    {
+      "headline": "Daily Maverick sparks City Power relief from wildly inflated bills for girls\u2019 care home",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-daily-maverick-sparks-city-power-relief-from-wildly-inflated-bills-for-girls-care-home/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T21:07+02:00"
+    },
+    {
+      "headline": "Trains in the toy room \u2014 Prasa is buying locomotives it cannot run",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-17-trains-in-the-toy-room-prasa-is-buying-locomotives-it-cannot-run/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T20:48+02:00"
+    },
+    {
+      "headline": "SA\u2019s wool industry is a big deal \u2014 explore our economy\u2019s fascinating soft side",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-sas-wool-industry-is-a-big-deal-explore-our-economys-fascinating-soft-side/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T20:37+02:00"
+    },
+    {
+      "headline": "The best view in Sandton is not from the 20th floor",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-the-best-view-in-sandton-is-not-from-the-20th-floor/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T20:07+02:00"
+    },
+    {
+      "headline": "Mdantsane schools left to fail as filmmaker exposes years of neglect",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-mdantsane-schools-left-to-fail-as-filmmaker-exposes-years-of-neglect/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T19:30+02:00"
     },
     {
       "headline": "I am not a news junkie",
@@ -451,66 +510,6 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-17T13:02+02:00"
-    },
-    {
-      "headline": "The financial risks of changing your tax residency",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-17-the-financial-risks-of-changing-your-tax-residency/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T11:33+02:00"
-    },
-    {
-      "headline": "Caryn Dolley: The \u2018Big Five\u2019 cartel was never just five guys",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-17-caryn-dolley-the-big-five-cartel-was-never-just-five-guys/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T11:30+02:00"
-    },
-    {
-      "headline": "Obesity to surge 250% by 2050 in sub-Saharan Africa \u2014 what can be done?",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-17-obesity-to-surge-250-by-2050-in-sub-saharan-africa-what-can-be-done/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T11:14+02:00"
-    },
-    {
-      "headline": "\u2018Let the people live\u2019 \u2014 midwife, like her mom, answers every call for help",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-17-let-the-people-live-midwife-like-her-mom-answers-every-call-for-help/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T10:40+02:00"
-    },
-    {
-      "headline": "A R250 bonus? We\u2019ll take it.",
-      "link": "https://www.dailymaverick.co.za/article/3001054-a-r250-bonus-well-take-it-1",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T10:27+02:00"
-    },
-    {
-      "headline": "UK\u2019s Burnham to unveil sweeping 10-year plan to reshape Britain",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-17-uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T09:30+02:00"
     }
   ]
 }
