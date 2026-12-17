@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-16T22:15:17.038513+02:00",
-  "sa_count": 508,
-  "hero_headline": "England face stern test of new Fleming-Root era against in-form Proteas",
+  "generated_at": "2026-12-17T02:15:16.959821+02:00",
+  "sa_count": 496,
+  "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
+    {
+      "headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-concourt-rules-parts-of-sexual-offences-act-unconstitutional-in-landmark-rape-laws-case/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-15T17:10+02:00"
+    },
     {
       "headline": "England face stern test of new Fleming-Root era against in-form Proteas",
       "link": "https://www.dailymaverick.co.za/article/2026-12-15-englands-post-bazball-era-begins-with-test-tussle-against-world-champion-proteas/",
@@ -40,17 +53,6 @@
       "published_at": "2026-12-15T20:56+02:00"
     },
     {
-      "headline": "Six dead after N2 crash involving international tourists",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-six-dead-after-n2-crash-involving-international-tourists/",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-16T14:50:01+02:00"
-    },
-    {
       "headline": "Onalerona and Lethabo top South Africa\u2019s most popular baby names in 2025",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-onalerona-and-lethabo-top-south-africas-most-popular-baby-names-in-2025/",
       "category": "news",
@@ -62,39 +64,6 @@
       "published_at": "2026-12-16T14:12:49+02:00"
     },
     {
-      "headline": "Star-studded PSG made to sweat by Sundowns to lift Intercontinental Cup",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-star-studded-psg-made-to-sweat-by-sundowns-to-lift-intercontinental-cup/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-16T20:04:49+02:00"
-    },
-    {
-      "headline": "Carling KO hangover as Pirates drop points at Bay",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-carling-ko-hangover-as-pirates-drop-points-at-bay/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-16T18:36:35+02:00"
-    },
-    {
-      "headline": "Brave Sundowns lose FIFA Intercontinental Cup to PSG, but earn the worlds respect",
-      "link": "https://www.ewn.co.za/2026/12/16/cardoso-sundowns-ready-to-embrace-historic-psg-challenge-in-fifa-intercontinental-cup-final",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-16T18:27:02.753Z"
-    },
-    {
       "headline": "Sundowns march on after Palmeiras triumph with European champions PSG in their sights",
       "link": "https://www.dailymaverick.co.za/article/2026-12-16-sundowns-march-on-after-palmeiras-triumph-with-european-champions-psg-in-their-sights/",
       "category": "sport",
@@ -104,50 +73,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-16T12:52+02:00"
-    },
-    {
-      "headline": "Rape survivors will have to wait up to two years for changes sexual offences laws",
-      "link": "https://www.ewn.co.za/2026/12/16/rape-survivors-will-have-to-wait-up-to-two-years-for-changes-sexual-offences-laws",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN",
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-16T00:00:00+02:00"
-    },
-    {
-      "headline": "Thursday\u2019s weather: Hot across SA, with thunderstorms in 3 provinces",
-      "link": "https://www.ewn.co.za/weather-hot-in-cape-town-on-thursday-as-gauteng-braces-for-thunderstorms/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-16T00:00:00+02:00"
-    },
-    {
-      "headline": "ConCourt rules SA\u2019s rape law unconstitutional over consent loophole",
-      "link": "https://www.ewn.co.za/2026/12/15/concourt-declares-subjective-consent-loophole-in-sas-rape-laws-unconstitutional",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-15T09:29:39.658Z"
-    },
-    {
-      "headline": "US trade tensions casts shadow over G20 Summit",
-      "link": "https://www.ewn.co.za/2026/12/15/us-trade-tensions-casts-shadow-over-g20-summit",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
       "headline": "Mashatile called on South Africans to turn reconciliation into a lived reality",
@@ -190,16 +115,6 @@
       "published_at": "2026-12-16T16:50:13+02:00"
     },
     {
-      "headline": "SA man after Pakistan hostage killings: \u2018My brother\u2019s final whispered words and immense fear \u2013 and then, just silence\u2019",
-      "link": "https://www.news24.com/life/sa-man-after-pakistan-hostage-killings-my-brothers-final-whispered-words-and-immense-fear-and-then-just-silence-20261216/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-16T16:07:27.042Z"
-    },
-    {
       "headline": "UK activist Tommy Robinson spared jail for harassing two journalists",
       "link": "https://www.timeslive.co.za/news/2026-12-16-uk-activist-tommy-robinson-spared-jail-for-harassing-two-journalists/",
       "category": "news",
@@ -220,144 +135,45 @@
       "published_at": "2026-12-16T15:01:22.366Z"
     },
     {
-      "headline": "UK regulator sets TV-style content rules for Netflix, Disney+ and other streamers",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-uk-regulator-sets-tv-style-content-rules-for-netflix-disney-and-other-streamers/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T14:07:01+02:00"
-    },
-    {
-      "headline": "Da Cruz urges patience and support from Kaizer Chiefs fans amid poor form",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-da-cruz-urges-patience-and-support-from-kaizer-chiefs-fans-amid-poor-form/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T14:05:00+02:00"
-    },
-    {
-      "headline": "Volkswagen weighs China software for European models",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-16-volkswagen-weighs-china-software-for-european-models/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T13:54:48+02:00"
-    },
-    {
-      "headline": "Fifa rejects calls for independent investigation into aborted investment plan",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-fifa-rejects-calls-for-independent-investigation-into-aborted-investment-plan/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T13:33:25+02:00"
-    },
-    {
-      "headline": "Mashatile calls for accountability and economic justice to strengthen reconciliation",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-mashatile-calls-for-accountability-and-economic-justice-to-strengthen-reconciliation/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T13:31:13+02:00"
-    },
-    {
-      "headline": "China to strengthen warnings for extreme weather in 2027",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-china-to-strengthen-warnings-for-extreme-weather-in-2027/",
+      "headline": "Six dead after N2 crash involving international tourists",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-six-dead-after-n2-crash-involving-international-tourists/",
       "category": "world",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-16T11:45:48+02:00"
+      "published_at": "2026-12-16T14:50:01+02:00"
     },
     {
-      "headline": "Body of Rondebosch teen recovered after Struisbaai spearfishing disappearance",
-      "link": "https://www.news24.com/southafrica/news/body-of-rondebosch-teen-recovered-after-struisbaai-spearfishing-disappearance-20261216/",
+      "headline": "US trade tensions casts shadow over G20 Summit",
+      "link": "https://www.ewn.co.za/2026/12/15/us-trade-tensions-casts-shadow-over-g20-summit",
       "category": "news",
       "community": false,
       "sources": [
+        "EWN",
         "News24"
       ],
-      "published_at": "2026-12-16T11:41:25.648Z"
+      "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
-      "headline": "Police release video of teacher shot by off-duty customs officer in San Francisco",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-police-release-video-of-teacher-shot-by-off-duty-customs-officer-in-san-francisco/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T11:35:12+02:00"
-    },
-    {
-      "headline": "Production pauses at Stellantis spark investor and dealer concern",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-16-production-pauses-at-stellantis-spark-investor-and-dealer-concern/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T11:33:38+02:00"
-    },
-    {
-      "headline": "Japan to produce rare-earth mud commercially in 2031, PM says",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-japan-to-produce-rare-earth-mud-commercially-in-2031-pm-says/",
+      "headline": "Bittersweet battle \u2014 inside Tongaat Hulett\u2019s fragile rescue and the state\u2019s endless bailouts",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-16-bittersweet-battle-inside-tongaat-huletts-fragile-rescue-and-the-states-endless-bailouts/",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-16T11:20:25+02:00"
+      "published_at": "2026-12-16T23:48+02:00"
     },
     {
-      "headline": "Sterling Anderson named new GM president",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-16-sterling-anderson-named-new-gm-president/",
-      "category": "politics",
+      "headline": "Navi Pillay calls for justice, human rights and international law in Nobel prize lecture",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-16-navi-pillay-calls-for-justice-human-rights-and-international-law-in-nobel-prize-lecture/",
+      "category": "world",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-16T10:58:16+02:00"
-    },
-    {
-      "headline": "Electric motorbike sales surge in Cairo as fuel prices climb",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-16-electric-motorbike-sales-surge-in-cairo-as-fuel-prices-climb/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T10:50:19+02:00"
-    },
-    {
-      "headline": "Gauteng deploys smart tech to tackle traffic light vandalism",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-gauteng-deploys-smart-tech-to-tackle-traffic-light-vandalism/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T10:39:13+02:00"
-    },
-    {
-      "headline": "EU parliament considers relaxing targets for zero emmissions",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-16-eu-parliament-considers-relaxing-targets-for-zero-emmissions/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T10:20:58+02:00"
+      "published_at": "2026-12-16T22:39+02:00"
     },
     {
       "headline": "Sand between your toes",
@@ -490,6 +306,36 @@
       "published_at": "2026-12-16T14:55+02:00"
     },
     {
+      "headline": "Star-studded PSG made to sweat by Sundowns to lift Intercontinental Cup",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-star-studded-psg-made-to-sweat-by-sundowns-to-lift-intercontinental-cup/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T20:04:49+02:00"
+    },
+    {
+      "headline": "Carling KO hangover as Pirates drop points at Bay",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-carling-ko-hangover-as-pirates-drop-points-at-bay/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T18:36:35+02:00"
+    },
+    {
+      "headline": "Brave Sundowns lose FIFA Intercontinental Cup to PSG, but earn the worlds respect",
+      "link": "https://www.news24.com/sport/soccer/psl/brave-brazilians-lose-fifa-intercontinental-cup-to-psg-but-earn-the-worlds-respect-20261216/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-16T18:27:02.753Z"
+    },
+    {
       "headline": "Proteas set sights on conquering their final frontier",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-16-proteas-set-sights-on-conquering-their-final-frontier/",
       "category": "sport",
@@ -518,6 +364,156 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-16T14:18:49+02:00"
+    },
+    {
+      "headline": "UK regulator sets TV-style content rules for Netflix, Disney+ and other streamers",
+      "link": "https://www.timeslive.co.za/news/2026-12-16-uk-regulator-sets-tv-style-content-rules-for-netflix-disney-and-other-streamers/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T14:07:01+02:00"
+    },
+    {
+      "headline": "Da Cruz urges patience and support from Kaizer Chiefs fans amid poor form",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-da-cruz-urges-patience-and-support-from-kaizer-chiefs-fans-amid-poor-form/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T14:05:00+02:00"
+    },
+    {
+      "headline": "Volkswagen weighs China software for European models",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-16-volkswagen-weighs-china-software-for-european-models/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T13:54:48+02:00"
+    },
+    {
+      "headline": "Fifa rejects calls for independent investigation into aborted investment plan",
+      "link": "https://www.timeslive.co.za/news/2026-12-16-fifa-rejects-calls-for-independent-investigation-into-aborted-investment-plan/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T13:33:25+02:00"
+    },
+    {
+      "headline": "Mashatile calls for accountability and economic justice to strengthen reconciliation",
+      "link": "https://www.timeslive.co.za/news/2026-12-16-mashatile-calls-for-accountability-and-economic-justice-to-strengthen-reconciliation/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T13:31:13+02:00"
+    },
+    {
+      "headline": "China to strengthen warnings for extreme weather in 2027",
+      "link": "https://www.timeslive.co.za/news/2026-12-16-china-to-strengthen-warnings-for-extreme-weather-in-2027/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T11:45:48+02:00"
+    },
+    {
+      "headline": "Police release video of teacher shot by off-duty customs officer in San Francisco",
+      "link": "https://www.timeslive.co.za/news/2026-12-16-police-release-video-of-teacher-shot-by-off-duty-customs-officer-in-san-francisco/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T11:35:12+02:00"
+    },
+    {
+      "headline": "Production pauses at Stellantis spark investor and dealer concern",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-16-production-pauses-at-stellantis-spark-investor-and-dealer-concern/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T11:33:38+02:00"
+    },
+    {
+      "headline": "Japan to produce rare-earth mud commercially in 2031, PM says",
+      "link": "https://www.timeslive.co.za/news/2026-12-16-japan-to-produce-rare-earth-mud-commercially-in-2031-pm-says/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T11:20:25+02:00"
+    },
+    {
+      "headline": "Sterling Anderson named new GM president",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-16-sterling-anderson-named-new-gm-president/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T10:58:16+02:00"
+    },
+    {
+      "headline": "Electric motorbike sales surge in Cairo as fuel prices climb",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-16-electric-motorbike-sales-surge-in-cairo-as-fuel-prices-climb/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T10:50:19+02:00"
+    },
+    {
+      "headline": "Gauteng deploys smart tech to tackle traffic light vandalism",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-gauteng-deploys-smart-tech-to-tackle-traffic-light-vandalism/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T10:39:13+02:00"
+    },
+    {
+      "headline": "EU parliament considers relaxing targets for zero emmissions",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-16-eu-parliament-considers-relaxing-targets-for-zero-emmissions/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T10:20:58+02:00"
+    },
+    {
+      "headline": "More than 2-million rural Zimbabweans face food insecurity, government says",
+      "link": "https://www.timeslive.co.za/news/2026-12-16-more-than-2-million-rural-zimbabweans-face-food-insecurity-government-says/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T10:06:54+02:00"
+    },
+    {
+      "headline": "TL 6AM | Mother searches for answers after two-year-old daughter disappears in Springs",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-tl-6am-mother-searches-for-answers-after-two-year-old-daughter-disappears-in-springs/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T08:35:14+02:00"
     }
   ]
 }
