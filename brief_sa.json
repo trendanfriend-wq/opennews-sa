@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T02:15:16.959821+02:00",
-  "sa_count": 496,
+  "generated_at": "2026-12-17T06:15:15.737810+02:00",
+  "sa_count": 510,
   "hero_headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
   "sa_top": [
     {
@@ -15,18 +15,6 @@
         "News24"
       ],
       "published_at": "2026-12-15T17:10+02:00"
-    },
-    {
-      "headline": "England face stern test of new Fleming-Root era against in-form Proteas",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-englands-post-bazball-era-begins-with-test-tussle-against-world-champion-proteas/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-16T14:45:00+02:00"
     },
     {
       "headline": "Key facts about Sundowns\u2019 opponents PSG ahead of Intercontinental final",
@@ -53,6 +41,39 @@
       "published_at": "2026-12-15T20:56+02:00"
     },
     {
+      "headline": "Markram\u2019s rare foe: SA\u2019s Test record against England little to do with this Proteas crop",
+      "link": "https://www.news24.com/sport/cricket/proteas/markrams-rare-foe-sas-test-record-against-england-little-to-do-with-this-proteas-crop-20261217/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T00:00:00+02:00"
+    },
+    {
+      "headline": "Bavuma returns as Proteas prepare for England Test series",
+      "link": "https://www.ewn.co.za/2026/12/17/bavuma-returns-as-proteas-prepare-for-england-test-series",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-17T00:00:00+02:00"
+    },
+    {
+      "headline": "Star-studded PSG made to sweat by Sundowns to lift Intercontinental Cup",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-star-studded-psg-made-to-sweat-by-sundowns-to-lift-intercontinental-cup/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-16T20:04:49+02:00"
+    },
+    {
       "headline": "Onalerona and Lethabo top South Africa\u2019s most popular baby names in 2025",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-onalerona-and-lethabo-top-south-africas-most-popular-baby-names-in-2025/",
       "category": "news",
@@ -62,6 +83,17 @@
         "News24"
       ],
       "published_at": "2026-12-16T14:12:49+02:00"
+    },
+    {
+      "headline": "England face stern test of new Fleming-Root era against in-form Proteas",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-englands-post-bazball-era-begins-with-test-tussle-against-world-champion-proteas/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-16T14:45:00+02:00"
     },
     {
       "headline": "Sundowns march on after Palmeiras triumph with European champions PSG in their sights",
@@ -85,64 +117,104 @@
       "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
-      "headline": "Minister\u2019s son, 11, dies after falling in pool at official residence in Cape Town",
-      "link": "https://www.news24.com/southafrica/news/ministers-son-11-dies-after-falling-in-pool-at-official-residence-in-cape-town-20261216/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-16T19:11:25.518Z"
-    },
-    {
-      "headline": "Experimental drug reduces daytime sleepiness in mid-stage trial",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-experimental-drug-reduces-daytime-sleepiness-in-mid-stage-trial/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T18:03:53+02:00"
-    },
-    {
-      "headline": "Crime intelligence officers \u2018milking\u2019 funds through property fraud, says Cachalia",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-crime-intelligence-officers-milking-funds-through-property-fraud-says-cachalia/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T16:50:13+02:00"
-    },
-    {
-      "headline": "UK activist Tommy Robinson spared jail for harassing two journalists",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-uk-activist-tommy-robinson-spared-jail-for-harassing-two-journalists/",
+      "headline": "Honey or syrup? Experts explain how to avoid fake honey",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-17-honey-or-syrup-experts-explain-how-to-avoid-fake-honey/",
       "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-16T15:06:36+02:00"
+      "published_at": "2026-12-17T06:00:00+02:00"
     },
     {
-      "headline": "RAF board drops axe on CFO who defended discredited accounting policy",
-      "link": "https://www.news24.com/business/economy/raf-board-drops-axe-on-cfo-who-defended-discredited-accounting-policy-20261216/",
+      "headline": "EDITORIAL | JRA must give urgent answers about road hazards to prevent tragedies",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-17-editorial-jra-must-give-urgent-answers-about-road-hazards-to-prevent-tragedies/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T04:30:00+02:00"
+    },
+    {
+      "headline": "SIMON MAHLANGU | The 47.3% verdict: why new councils cannot ignore the youth employment crisis",
+      "link": "https://www.timeslive.co.za/ideas/2026-12-17-simon-mahlangu-the-473-verdict-why-new-councils-cannot-ignore-the-youth-employment-crisis/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T04:30:00+02:00"
+    },
+    {
+      "headline": "Pending fraud case at centre of perjury allegations against DPP in court challenge",
+      "link": "https://www.timeslive.co.za/news/2026-12-17-pending-fraud-case-at-centre-of-perjury-allegations-against-dpp-in-court-challenge/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T04:30:00+02:00"
+    },
+    {
+      "headline": "Domestic worker December bonuses: what employers need to know",
+      "link": "https://www.timeslive.co.za/news/2026-12-17-domestic-worker-december-bonuses-what-employers-need-to-know/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T04:30:00+02:00"
+    },
+    {
+      "headline": "MOYAHABO THOKA | From Nairobi to Pretoria: lessons on intersex recognition",
+      "link": "https://www.timeslive.co.za/ideas/2026-12-17-moyahabo-thoka-from-nairobi-to-pretoria-lessons-on-intersex-recognition/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T04:30:00+02:00"
+    },
+    {
+      "headline": "Cash-strapped NSFAS scrambles to pay SA\u2019s public universities R9.1 bn",
+      "link": "https://www.news24.com/southafrica/education/cash-strapped-nsfas-scrambles-to-pay-sas-public-universities-r91-bn-20261217/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-17T02:00:00Z"
+    },
+    {
+      "headline": "Anti-migrant unrest, political killings push up SA ranking on global conflict index",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/anti-migrant-unrest-political-killings-push-up-sa-ranking-on-global-conflict-index-20261217/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-17T02:00:00Z"
+    },
+    {
+      "headline": "Wandile Sihlobo | SA\u2019s food inflation stays (relatively) low",
+      "link": "https://www.news24.com/business/opinion/wandile-sihlobo-sas-food-inflation-stays-relatively-low-20261217/",
       "category": "business",
       "community": false,
       "sources": [
         "News24"
       ],
-      "published_at": "2026-12-16T15:01:22.366Z"
+      "published_at": "2026-12-17T01:30:00Z"
     },
     {
-      "headline": "Six dead after N2 crash involving international tourists",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-six-dead-after-n2-crash-involving-international-tourists/",
-      "category": "world",
+      "headline": "Pierre de Vos | The forklift in the gym: why AI shouldn\u2019t do your learning for you",
+      "link": "https://www.news24.com/opinions/columnists/pierre-de-vos-the-forklift-in-the-gym-why-ai-shouldnt-do-your-learning-for-you-20261217/",
+      "category": "tech",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "News24"
       ],
-      "published_at": "2026-12-16T14:50:01+02:00"
+      "published_at": "2026-12-17T00:00:00+02:00"
     },
     {
       "headline": "US trade tensions casts shadow over G20 Summit",
@@ -154,6 +226,106 @@
         "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "\u2018A Nasty Book on a Nasty Subject\u2019 \u2014 William Plomer\u2019s Turbott Wolfe turns 100",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-a-nasty-book-on-a-nasty-subject-william-plomers-turbott-wolfe-turns-100/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T05:30+02:00"
+    },
+    {
+      "headline": "London police to scan faces in tourist hotspot in search of wanted criminals",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-london-police-to-scan-faces-in-tourist-hotspot-in-search-of-wanted-criminals/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T04:45+02:00"
+    },
+    {
+      "headline": "Russian TV journalist detained in US returns home",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-russian-tv-journalist-detained-in-us-returns-home/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T04:43+02:00"
+    },
+    {
+      "headline": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-china-jails-south-korean-chip-engineer-for-8-years-on-espionage-charges-daughter-says/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T04:41+02:00"
+    },
+    {
+      "headline": "From PIC board to decade-long leadership ban: PSA\u2019s Shiburi blames \u2018cabal\u2019 for his axing",
+      "link": "https://www.news24.com/politics/from-pic-board-to-decade-long-leadership-ban-psas-shiburi-blames-cabal-for-his-axing-20261217/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-17T00:00:00+02:00"
+    },
+    {
+      "headline": "Zero bids: Western Cape\u2019s promised illegal-goods vehicle scanners hit procurement roadblock",
+      "link": "https://www.news24.com/southafrica/news/zero-bids-western-capes-promised-illegal-goods-vehicle-scanners-hit-procurement-roadblock-20261217/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-17T00:00:00+02:00"
+    },
+    {
+      "headline": "Wife loses bid to jail husband in three-round divorce money fight",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/wife-loses-bid-to-jail-husband-in-three-round-divorce-money-fight-20261217/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-17T00:00:00+02:00"
+    },
+    {
+      "headline": "Bad books, bad prices: Your house price may depend on municipality\u2019s audit \u2013 new research",
+      "link": "https://www.news24.com/southafrica/news/bad-books-bad-prices-your-house-price-may-depend-on-municipalitys-audit-new-research-20261217/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-17T00:00:00+02:00"
+    },
+    {
+      "headline": "SA\u2019s Synthetic Financial Centre to go live in 2027, but the devil is still in the details",
+      "link": "https://www.news24.com/business/economy/sas-synthetic-financial-centre-to-go-live-in-2027-but-the-devil-is-still-in-the-details-20261217/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-17T00:00:00+02:00"
+    },
+    {
+      "headline": "96-year-old couple reveals how they stayed married for 75 years: \u2018Lots of fighting and lots of kissing!\u2019",
+      "link": "https://www.news24.com/life/all-that/96-year-old-couple-reveals-how-they-stayed-married-for-75-years-lots-of-fighting-and-lots-of-kissing-20261217/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-17T00:00:00+02:00"
     },
     {
       "headline": "Bittersweet battle \u2014 inside Tongaat Hulett\u2019s fragile rescue and the state\u2019s endless bailouts",
@@ -286,34 +458,24 @@
       "published_at": "2026-12-16T20:08+02:00"
     },
     {
-      "headline": "Joburg\u2019s Eskom debt jumps from R5bn to R7.3bn as Mashaba scrambles to steady finances",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-16-joburgs-eskom-debt-jumps-from-r5bn-to-r73bn-as-mashaba-scrambles-to-steady-finances/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-16T14:58+02:00"
-    },
-    {
-      "headline": "341 journalists jailed globally as some pass quarter-century in detention",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-16-341-journalists-jailed-globally-as-some-pass-quarter-century-in-detention/",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-16T14:55+02:00"
-    },
-    {
-      "headline": "Star-studded PSG made to sweat by Sundowns to lift Intercontinental Cup",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-star-studded-psg-made-to-sweat-by-sundowns-to-lift-intercontinental-cup/",
+      "headline": "Bavuma backs Jansen as IPL storm rages",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-17-bavuma-backs-jansen-as-ipl-storm-rages/",
       "category": "sport",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-16T20:04:49+02:00"
+      "published_at": "2026-12-17T04:30:00+02:00"
+    },
+    {
+      "headline": "BLAST FROM THE PAST | Philander\u2019s second fiver crushes Sri Lanka by an innings",
+      "link": "https://www.timeslive.co.za/sport/2026-12-17-blast-from-the-past-philanders-second-fiver-crushes-sri-lanka-by-an-innings/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T04:25:00+02:00"
     },
     {
       "headline": "Carling KO hangover as Pirates drop points at Bay",
@@ -326,194 +488,34 @@
       "published_at": "2026-12-16T18:36:35+02:00"
     },
     {
-      "headline": "Brave Sundowns lose FIFA Intercontinental Cup to PSG, but earn the worlds respect",
-      "link": "https://www.news24.com/sport/soccer/psl/brave-brazilians-lose-fifa-intercontinental-cup-to-psg-but-earn-the-worlds-respect-20261216/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-16T18:27:02.753Z"
-    },
-    {
-      "headline": "Proteas set sights on conquering their final frontier",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-16-proteas-set-sights-on-conquering-their-final-frontier/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T16:31:40+02:00"
-    },
-    {
-      "headline": "Messi comparisons underline Cherki\u2019s potential as City enter hectic festive period",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-messi-comparisons-underline-cherkis-potential-as-city-enter-hectic-festive-period/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T15:57:01+02:00"
-    },
-    {
-      "headline": "Cardoso spurs Sundowns to leave a legacy for generations in glory-shot final against PSG",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-sundowns-can-leave-a-legacy-for-generations-says-coach-cardoso/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T14:18:49+02:00"
-    },
-    {
-      "headline": "UK regulator sets TV-style content rules for Netflix, Disney+ and other streamers",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-uk-regulator-sets-tv-style-content-rules-for-netflix-disney-and-other-streamers/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T14:07:01+02:00"
-    },
-    {
-      "headline": "Da Cruz urges patience and support from Kaizer Chiefs fans amid poor form",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-da-cruz-urges-patience-and-support-from-kaizer-chiefs-fans-amid-poor-form/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T14:05:00+02:00"
-    },
-    {
-      "headline": "Volkswagen weighs China software for European models",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-16-volkswagen-weighs-china-software-for-european-models/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T13:54:48+02:00"
-    },
-    {
-      "headline": "Fifa rejects calls for independent investigation into aborted investment plan",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-fifa-rejects-calls-for-independent-investigation-into-aborted-investment-plan/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T13:33:25+02:00"
-    },
-    {
-      "headline": "Mashatile calls for accountability and economic justice to strengthen reconciliation",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-mashatile-calls-for-accountability-and-economic-justice-to-strengthen-reconciliation/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T13:31:13+02:00"
-    },
-    {
-      "headline": "China to strengthen warnings for extreme weather in 2027",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-china-to-strengthen-warnings-for-extreme-weather-in-2027/",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T11:45:48+02:00"
-    },
-    {
-      "headline": "Police release video of teacher shot by off-duty customs officer in San Francisco",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-police-release-video-of-teacher-shot-by-off-duty-customs-officer-in-san-francisco/",
+      "headline": "Experimental drug reduces daytime sleepiness in mid-stage trial",
+      "link": "https://www.timeslive.co.za/news/2026-12-16-experimental-drug-reduces-daytime-sleepiness-in-mid-stage-trial/",
       "category": "crime",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-16T11:35:12+02:00"
+      "published_at": "2026-12-16T18:03:53+02:00"
     },
     {
-      "headline": "Production pauses at Stellantis spark investor and dealer concern",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-16-production-pauses-at-stellantis-spark-investor-and-dealer-concern/",
+      "headline": "Crime intelligence officers \u2018milking\u2019 funds through property fraud, says Cachalia",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-crime-intelligence-officers-milking-funds-through-property-fraud-says-cachalia/",
       "category": "business",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-16T11:33:38+02:00"
+      "published_at": "2026-12-16T16:50:13+02:00"
     },
     {
-      "headline": "Japan to produce rare-earth mud commercially in 2031, PM says",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-japan-to-produce-rare-earth-mud-commercially-in-2031-pm-says/",
+      "headline": "UK activist Tommy Robinson spared jail for harassing two journalists",
+      "link": "https://www.timeslive.co.za/news/2026-12-16-uk-activist-tommy-robinson-spared-jail-for-harassing-two-journalists/",
       "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-16T11:20:25+02:00"
-    },
-    {
-      "headline": "Sterling Anderson named new GM president",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-16-sterling-anderson-named-new-gm-president/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T10:58:16+02:00"
-    },
-    {
-      "headline": "Electric motorbike sales surge in Cairo as fuel prices climb",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-16-electric-motorbike-sales-surge-in-cairo-as-fuel-prices-climb/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T10:50:19+02:00"
-    },
-    {
-      "headline": "Gauteng deploys smart tech to tackle traffic light vandalism",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-gauteng-deploys-smart-tech-to-tackle-traffic-light-vandalism/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T10:39:13+02:00"
-    },
-    {
-      "headline": "EU parliament considers relaxing targets for zero emmissions",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-16-eu-parliament-considers-relaxing-targets-for-zero-emmissions/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T10:20:58+02:00"
-    },
-    {
-      "headline": "More than 2-million rural Zimbabweans face food insecurity, government says",
-      "link": "https://www.timeslive.co.za/news/2026-12-16-more-than-2-million-rural-zimbabweans-face-food-insecurity-government-says/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T10:06:54+02:00"
-    },
-    {
-      "headline": "TL 6AM | Mother searches for answers after two-year-old daughter disappears in Springs",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-tl-6am-mother-searches-for-answers-after-two-year-old-daughter-disappears-in-springs/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-16T08:35:14+02:00"
+      "published_at": "2026-12-16T15:06:36+02:00"
     }
   ]
 }
