@@ -1,19 +1,18 @@
 {
-  "generated_at": "2026-12-17T10:15:17.836539+02:00",
-  "sa_count": 526,
-  "hero_headline": "Key facts about Sundowns\u2019 opponents PSG ahead of Intercontinental final",
+  "generated_at": "2026-12-17T14:15:17.795706+02:00",
+  "sa_count": 542,
+  "hero_headline": "Sloppy Proteas gift England early advantage in first Test",
   "sa_top": [
     {
-      "headline": "Key facts about Sundowns\u2019 opponents PSG ahead of Intercontinental final",
-      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
+      "headline": "Sloppy Proteas gift England early advantage in first Test",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-17-sloppy-proteas-gift-england-early-advantage-in-first-test/",
       "category": "sport",
       "community": false,
       "sources": [
-        "EWN",
         "TimesLIVE",
         "News24"
       ],
-      "published_at": "2026-12-16T12:30:00+02:00"
+      "published_at": "2026-12-17T12:13:35+02:00"
     },
     {
       "headline": "LIVE | England elect to bat at the Wanderers in first Test against Proteas",
@@ -27,37 +26,26 @@
       "published_at": "2026-12-17T07:09:50.396Z"
     },
     {
-      "headline": "Onalerona and Lethabo top South Africa\u2019s most popular baby names in 2025",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-16-onalerona-and-lethabo-top-south-africas-most-popular-baby-names-in-2025/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-16T14:12:49+02:00"
-    },
-    {
-      "headline": "Star-studded PSG made to sweat by Sundowns to lift Intercontinental Cup",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-16-star-studded-psg-made-to-sweat-by-sundowns-to-lift-intercontinental-cup/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-16T20:04:49+02:00"
-    },
-    {
-      "headline": "ConCourt rules SA\u2019s rape law unconstitutional over consent loophole",
-      "link": "https://www.ewn.co.za/2026/12/15/concourt-declares-subjective-consent-loophole-in-sas-rape-laws-unconstitutional",
+      "headline": "Man accused of disrupting Madlanga Commission granted R1 000 bail, barred from returning",
+      "link": "https://www.ewn.co.za/2026/12/10/madlanga-commission-53-year-old-man-accused-of-disrupting-hearings-appears-in-court",
       "category": "crime",
       "community": false,
       "sources": [
         "EWN",
         "News24"
       ],
-      "published_at": "2026-12-15T09:29:39.658Z"
+      "published_at": "2026-12-17T00:00:00+02:00"
+    },
+    {
+      "headline": "Sundowns bank on Williams\u2019 heroics in pursuit of PSG upset in Intercontinental Cup final",
+      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
     },
     {
       "headline": "Mashatile called on South Africans to turn reconciliation into a lived reality",
@@ -70,6 +58,106 @@
       "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
+      "headline": "State-owned labs eye public-private partnerships for  R3bn upgrades",
+      "link": "https://www.timeslive.co.za/news/2026-12-17-state-owned-labs-eye-public-private-partnerships-for-r3bn-upgrades/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T14:08:40+02:00"
+    },
+    {
+      "headline": "Young boy burnt to death after man allegedly sets shack alight",
+      "link": "https://www.timeslive.co.za/news/2026-12-17-young-boy-burnt-to-death-after-man-allegedly-sets-shack-alight/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T14:05:31+02:00"
+    },
+    {
+      "headline": "\u2018Broke\u2019 NSFAS warns it may fund fewer students in 2027",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-17-broke-nsfas-warns-it-may-fund-fewer-students-in-2027/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T12:25:53+02:00"
+    },
+    {
+      "headline": "Shebeshxt\u2019s fifth bail bid continues as lawyer questions police evidence",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-17-shebeshxts-fifth-bail-bid-continues-as-lawyer-questions-police-evidence/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T12:22:34+02:00"
+    },
+    {
+      "headline": "\u2018Shaka Zulu ubuyile\u2019: Madlanga commission disruptor gets bail",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-17-shaka-zulu-ubuyile-madlanga-commission-disruptor-gets-bail/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T12:05:02+02:00"
+    },
+    {
+      "headline": "\u2018I am not in a good space\u2019: Minister Nyhontso \u2018devastated\u2019 by death of son Azania",
+      "link": "https://www.news24.com/southafrica/news/i-am-not-in-a-good-space-minister-nyhontso-devastated-by-death-of-son-azania-20261217/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-17T11:28:06.253Z"
+    },
+    {
+      "headline": "France to consider revised bill to bar social media access for under-15s",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-17-france-to-consider-revised-bill-to-bar-social-media-access-for-under-15s/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T11:20:15+02:00"
+    },
+    {
+      "headline": "LISTEN | Medics attacked after being lured to Lenasia with false emergency call",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-17-listen-medics-attacked-after-being-lured-to-lenasia-with-false-emergency-call/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T11:11:15+02:00"
+    },
+    {
+      "headline": "Capitalworks welcomes E Squared as an investor in its fourth private equity fund",
+      "link": "https://www.timeslive.co.za/news/2026-12-17-capitalworks-welcomes-e-squared-as-an-investor-in-its-fourth-private-equity-fund/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T10:59:48+02:00"
+    },
+    {
+      "headline": "\u2018Complex skies\u2019 putting aviation safety in the spotlight",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-17-complex-skies-putting-aviation-safety-in-the-spotlight/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-17T10:33:28+02:00"
+    },
+    {
       "headline": "WATCH LIVE | NSFAS briefing on 2026 challenges",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-17-watch-live-nsfas-briefing-on-2026-challenges/",
       "category": "news",
@@ -78,6 +166,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-17T10:05:19+02:00"
+    },
+    {
+      "headline": "100 000 fewer students to receive NSFAS funding next year",
+      "link": "https://www.news24.com/southafrica/education/100-000-fewer-students-to-receive-nsfas-funding-next-year-20261217/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-17T10:04:35.805Z"
     },
     {
       "headline": "PSG Financial Services websites restored after cybersecurity incident",
@@ -250,84 +348,15 @@
       "published_at": "2026-12-17T01:30:00Z"
     },
     {
-      "headline": "Pierre de Vos | The forklift in the gym: why AI shouldn\u2019t do your learning for you",
-      "link": "https://www.news24.com/opinions/columnists/pierre-de-vos-the-forklift-in-the-gym-why-ai-shouldnt-do-your-learning-for-you-20261217/",
-      "category": "tech",
+      "headline": "ConCourt rules SA\u2019s rape law unconstitutional over consent loophole",
+      "link": "https://www.ewn.co.za/2026/12/15/concourt-declares-subjective-consent-loophole-in-sas-rape-laws-unconstitutional",
+      "category": "crime",
       "community": false,
       "sources": [
+        "EWN",
         "News24"
       ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "OPINION | SA cannot mine its future without repairing the past",
-      "link": "https://www.news24.com/opinions/columnists/opinion-sa-cannot-mine-its-future-without-repairing-the-past-20261217/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "IN PICS | Durban beaches draw thousands as festive season gets underway",
-      "link": "https://www.ewn.co.za/2026/12/17/in-pics-durban-beaches-draw-thousands-as-festive-season-gets-underway",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "Boy (9) dies after man sets his home on fire in Ekurhuleni",
-      "link": "https://www.ewn.co.za/2026/12/17/boy-9-dies-after-man-sets-his-home-on-fire-in-ekurhuleni",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "Facebook, Instagram roll out features aimed at limiting teen use",
-      "link": "https://www.ewn.co.za/2026/12/17/facebook-instagram-roll-out-features-aimed-at-limiting-teen-use",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "State to provide update on Madlanga Commission intruder\u2019s bail investigations",
-      "link": "https://www.ewn.co.za/2026/12/17/state-to-provide-update-on-madlanga-commission-intruder-s-bail-investigations",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "Mali army says has freed 18 abducted Chinese",
-      "link": "https://www.ewn.co.za/2026/12/17/mali-army-says-has-freed-18-abducted-chinese",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "10 events that defined 2026",
-      "link": "https://www.ewn.co.za/2026/12/17/10-events-that-defined-2026",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
+      "published_at": "2026-12-15T09:29:39.658Z"
     },
     {
       "headline": "US trade tensions casts shadow over G20 Summit",
@@ -339,6 +368,66 @@
         "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "NSFAS cannot fund every eligible student in 2027 as funding crisis deepens",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-nsfas-cannot-fund-every-eligible-student-in-2027-as-funding-crisis-deepens/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T13:02+02:00"
+    },
+    {
+      "headline": "The financial risks of changing your tax residency",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-the-financial-risks-of-changing-your-tax-residency/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T11:33+02:00"
+    },
+    {
+      "headline": "Caryn Dolley: The \u2018Big Five\u2019 cartel was never just five guys",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-caryn-dolley-the-big-five-cartel-was-never-just-five-guys/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T11:30+02:00"
+    },
+    {
+      "headline": "Obesity to surge 250% by 2050 in sub-Saharan Africa \u2014 what can be done?",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-obesity-to-surge-250-by-2050-in-sub-saharan-africa-what-can-be-done/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T11:14+02:00"
+    },
+    {
+      "headline": "\u2018Let the people live\u2019 \u2014 midwife, like her mom, answers every call for help",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-17-let-the-people-live-midwife-like-her-mom-answers-every-call-for-help/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T10:40+02:00"
+    },
+    {
+      "headline": "A R250 bonus? We\u2019ll take it.",
+      "link": "https://www.dailymaverick.co.za/article/3001054-a-r250-bonus-well-take-it-1",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-17T10:27+02:00"
     },
     {
       "headline": "UK\u2019s Burnham to unveil sweeping 10-year plan to reshape Britain",
@@ -411,104 +500,14 @@
       "published_at": "2026-12-17T04:41+02:00"
     },
     {
-      "headline": "From PIC board to decade-long leadership ban: PSA\u2019s Shiburi blames \u2018cabal\u2019 for his axing",
-      "link": "https://www.news24.com/politics/from-pic-board-to-decade-long-leadership-ban-psas-shiburi-blames-cabal-for-his-axing-20261217/",
-      "category": "news",
+      "headline": "Fifa\u2019s Peace Prize to be revamped after Trump award",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-17-fifas-peace-prize-to-be-revamped-after-trump-award/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "News24"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "Zero bids: Western Cape\u2019s promised illegal-goods vehicle scanners hit procurement roadblock",
-      "link": "https://www.news24.com/southafrica/news/zero-bids-western-capes-promised-illegal-goods-vehicle-scanners-hit-procurement-roadblock-20261217/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "Wife loses bid to jail husband in three-round divorce money fight",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/wife-loses-bid-to-jail-husband-in-three-round-divorce-money-fight-20261217/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "Bad books, bad prices: Your house price may depend on municipality\u2019s audit \u2013 new research",
-      "link": "https://www.news24.com/southafrica/news/bad-books-bad-prices-your-house-price-may-depend-on-municipalitys-audit-new-research-20261217/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "SA\u2019s Synthetic Financial Centre to go live in 2027, but the devil is still in the details",
-      "link": "https://www.news24.com/business/economy/sas-synthetic-financial-centre-to-go-live-in-2027-but-the-devil-is-still-in-the-details-20261217/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "96-year-old couple reveals how they stayed married for 75 years: \u2018Lots of fighting and lots of kissing!\u2019",
-      "link": "https://www.news24.com/life/all-that/96-year-old-couple-reveals-how-they-stayed-married-for-75-years-lots-of-fighting-and-lots-of-kissing-20261217/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "From the pitch to partnerships: Nic Groom on where Sygnia\u2019s schools programme goes next",
-      "link": "https://www.news24.com/brandstory/partner-content/from-the-pitch-to-partnerships-nic-groom-on-where-sygnias-schools-programme-goes-next-20261217/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "Sygnia scholarships back learners all the way to matric",
-      "link": "https://www.news24.com/brandstory/partner-content/sygnia-scholarships-back-learners-all-the-way-to-matric-20261217/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "Beyond the result: Sygnia\u2019s year with South Africa\u2019s schools",
-      "link": "https://www.news24.com/brandstory/partner-content/beyond-the-result-sygnias-year-with-south-africas-schools-20261217/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
-    },
-    {
-      "headline": "MTN pushes out deadline for R40bn towers transaction",
-      "link": "https://www.news24.com/business/tech/mtn-pushes-out-deadline-for-r40bn-towers-transaction-20261217/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
+      "published_at": "2026-12-17T14:02:04+02:00"
     }
   ]
 }
