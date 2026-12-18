@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T18:15:16.638555+02:00",
-  "sa_count": 545,
+  "generated_at": "2026-12-18T22:15:16.887295+02:00",
+  "sa_count": 542,
   "hero_headline": "Fannie Nkosi\u2019s bail bid fails again",
   "sa_top": [
     {
@@ -16,16 +16,15 @@
       "published_at": "2026-12-18T12:44:06+02:00"
     },
     {
-      "headline": "IEC\u2019s \u2018submit as final\u2019 button was never law, ConCourt rules",
-      "link": "https://www.ewn.co.za/2026/12/18/anc-candidates-list-battle-concourt-rules-submit-as-final-button-not-legally-required",
-      "category": "crime",
+      "headline": "Beitbridge refugee reception office to accept applications from late January",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-beitbridge-refugee-reception-office-to-accept-applications-from-late-january/",
+      "category": "news",
       "community": false,
       "sources": [
-        "EWN",
-        "News24",
-        "TimesLIVE"
+        "TimesLIVE",
+        "News24"
       ],
-      "published_at": "2026-12-18T10:57:52.453Z"
+      "published_at": "2026-12-18T16:44:27+02:00"
     },
     {
       "headline": "PSA warns Eskom tariff hikes will deepen workers\u2019 hardship",
@@ -61,6 +60,17 @@
       "published_at": "2026-12-18T11:07:11+02:00"
     },
     {
+      "headline": "IEC\u2019s \u2018submit as final\u2019 button was never law, ConCourt rules",
+      "link": "https://www.news24.com/politics/iecs-submit-as-final-button-was-never-law-concourt-rules-20261218/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T10:57:52.453Z"
+    },
+    {
       "headline": "5 cops arrested in connection with alleged illegal Polokwane roadblock",
       "link": "https://www.ewn.co.za/2026/12/18/5-cops-arrested-in-connection-with-alleged-illegal-polokwane-roadblock",
       "category": "crime",
@@ -94,6 +104,36 @@
       "published_at": "2026-12-17T00:00:00+02:00"
     },
     {
+      "headline": "Sindane brothers granted bail in R3.2m VAT fraud case",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-sindane-brothers-granted-bail-in-r32m-vat-fraud-case/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T18:17:51+02:00"
+    },
+    {
+      "headline": "Kwaito star Msawawa dies aged 37",
+      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-18-kwaito-star-msawawa-dies-aged-37/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T18:15:26+02:00"
+    },
+    {
+      "headline": "EFF Mpumalanga leader Collen Sedibe arrested on drunk driving charges",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/eff-mpumalanga-leader-collen-sedibe-arrested-on-drunk-driving-charges-20261218/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-18T17:45:33.411Z"
+    },
+    {
       "headline": "Suspended intelligence watchdog boss challenges Ramaphosa\u2019s powers",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-suspended-intelligence-watchdog-boss-challenges-ramaphosas-powers/",
       "category": "politics",
@@ -102,16 +142,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-18T17:36:08+02:00"
-    },
-    {
-      "headline": "Beitbridge refugee reception office to accept applications from late January",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-beitbridge-refugee-reception-office-to-accept-applications-from-late-january/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T16:44:27+02:00"
     },
     {
       "headline": "SA has 30 to 35 fatal crashes a day, and almost half are pedestrians",
@@ -204,6 +234,197 @@
       "published_at": "2026-12-18T10:56:52+02:00"
     },
     {
+      "headline": "Sundowns bank on Williams\u2019 heroics in pursuit of PSG upset in Intercontinental Cup final",
+      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-16T00:00:00+02:00"
+    },
+    {
+      "headline": "Joburg\u2019s cash buffer rises to nearly 14 days after R200m collection drive",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-joburgs-cash-buffer-rises-to-nearly-14-days-after-r200m-collection-drive/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T19:26+02:00"
+    },
+    {
+      "headline": "ConCourt explains why IEC could not disqualify 181 ANC candidates over an online button",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-concourt-explains-why-iec-could-not-disqualify-181-anc-candidates-over-an-online-button/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T19:25+02:00"
+    },
+    {
+      "headline": "I have a picture for you! 12 December-18 December",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-i-have-a-picture-for-you-12-december-18-december/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T18:45+02:00"
+    },
+    {
+      "headline": "Karoo wire-car racers\u2019 homegrown ingenuity speeds all the way to the Emmys",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-karoo-wire-car-racers-homegrown-ingenuity-speeds-all-the-way-to-the-emmys/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T16:55+02:00"
+    },
+    {
+      "headline": "We opened the doors of learning, but we never settled the bill",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-18-we-opened-the-doors-of-learning-but-we-never-settled-the-bill/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T16:54+02:00"
+    },
+    {
+      "headline": "Farewell to a giant of SA letters and culture: Remembering Mongane Wally Serote",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-18-farewell-to-a-giant-of-sa-letters-and-culture-remembering-mongane-wally-serote/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T16:51+02:00"
+    },
+    {
+      "headline": "Heartland \u2014 Clich\u00e9d, toe-tapping thriller is lifted by strong performances",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-heartland-cliched-toe-tapping-thriller-is-lifted-by-strong-performances/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T16:30+02:00"
+    },
+    {
+      "headline": "Three decades of tracking South Africa\u2019s drug use \u2014 and why the evidence matters",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-three-decades-of-tracking-south-africas-drug-use-and-why-the-evidence-matters/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T14:33+02:00"
+    },
+    {
+      "headline": "Business schools were built for another world. Johannesburg is now testing what comes next",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-business-schools-were-built-for-another-world-johannesburg-is-now-testing-what-comes-next/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T12:03+02:00"
+    },
+    {
+      "headline": "Just a bad day all round as Proteas left with mountain to climb",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-18-just-a-bad-day-all-round-as-proteas-left-with-mountain-to-climb/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T21:02:17+02:00"
+    },
+    {
+      "headline": "\u2018He\u2019s a little down on his fortunes,\u2019 Prince backs Markram despite another poor knock",
+      "link": "https://www.news24.com/sport/cricket/proteas/hes-a-little-down-on-his-fortunes-prince-backs-markram-despite-another-poor-knock-20261218/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-18T18:32:15.761Z"
+    },
+    {
+      "headline": "Lethargic Proteas in deep trouble",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-18-lethargic-proteas-in-deep-trouble/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T17:45:13+02:00"
+    },
+    {
+      "headline": "No ball, no problem for high-flying Hull ahead of Man City trip",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-18-no-ball-no-problem-for-high-flying-hull-ahead-of-man-city-trip/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T16:40:00+02:00"
+    },
+    {
+      "headline": "Jansen, Marsh pullouts suggest IPL\u2019s attraction may be waning",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-18-jansen-marsh-pullouts-suggest-ipls-attraction-may-be-waning/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T14:44:00+02:00"
+    },
+    {
+      "headline": "Stormers roll out big guns for Lions clash as they seek to end 2026 on a high",
+      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-18-stormers-roll-out-big-guns-for-lions-clash-as-they-seek-to-end-2026-on-a-high/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T13:44:00+02:00"
+    },
+    {
+      "headline": "England\u2019s seamers destroy Proteas\u2019 top order",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-18-englands-seamers-destroy-proteas-top-order/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T12:13:10+02:00"
+    },
+    {
+      "headline": "Netflix US wins rights for 2030 and 2034 Fifa World Cup",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-18-netflix-us-wins-rights-for-2030-and-2034-fifa-world-cup/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T11:15:00+02:00"
+    },
+    {
+      "headline": "Ouaddou looks for freshness boost as Pirates eye crucial win in Cameroon",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-18-ouaddou-looks-for-freshness-boost-as-pirates-eye-crucial-win-in-cameroon/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T10:45:00+02:00"
+    },
+    {
       "headline": "South African exports to clear Canadian customs faster by 2027",
       "link": "https://www.timeslive.co.za/news/business/2026-12-18-south-african-exports-to-clear-canadian-customs-faster-by-2027/",
       "category": "news",
@@ -292,227 +513,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-18T08:05:06+02:00"
-    },
-    {
-      "headline": "Alleged fraudster promised victim R12m through \u2018ancestral blessings\u2019 scam",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-alleged-fraudster-promised-victim-r12m-through-ancestral-blessings-scam/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T07:52:32+02:00"
-    },
-    {
-      "headline": "New homegrown app aims to take the stress out of managing a household",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-new-homegrown-app-aims-to-take-the-stress-out-of-managing-a-household/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T07:30:03+02:00"
-    },
-    {
-      "headline": "SIM swap scam: That urgent WhatsApp from a friend may cost you",
-      "link": "https://www.news24.com/business/money/sim-swap-scam-that-urgent-whatsapp-from-a-friend-may-cost-you-20261218/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-18T06:14:15.572Z"
-    },
-    {
-      "headline": "Sundowns bank on Williams\u2019 heroics in pursuit of PSG upset in Intercontinental Cup final",
-      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-16T00:00:00+02:00"
-    },
-    {
-      "headline": "Karoo wire-car racers\u2019 homegrown ingenuity speeds all the way to the Emmys",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-karoo-wire-car-racers-homegrown-ingenuity-speeds-all-the-way-to-the-emmys/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T16:55+02:00"
-    },
-    {
-      "headline": "We opened the doors of learning, but we never settled the bill",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-18-we-opened-the-doors-of-learning-but-we-never-settled-the-bill/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T16:54+02:00"
-    },
-    {
-      "headline": "Farewell to a giant of SA letters and culture: Remembering Mongane Wally Serote",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-18-farewell-to-a-giant-of-sa-letters-and-culture-remembering-mongane-wally-serote/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T16:51+02:00"
-    },
-    {
-      "headline": "Heartland \u2014 Clich\u00e9d, toe-tapping thriller is lifted by strong performances",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-heartland-cliched-toe-tapping-thriller-is-lifted-by-strong-performances/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T16:30+02:00"
-    },
-    {
-      "headline": "Three decades of tracking South Africa\u2019s drug use \u2014 and why the evidence matters",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-three-decades-of-tracking-south-africas-drug-use-and-why-the-evidence-matters/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T14:33+02:00"
-    },
-    {
-      "headline": "Business schools were built for another world. Johannesburg is now testing what comes next",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-business-schools-were-built-for-another-world-johannesburg-is-now-testing-what-comes-next/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T12:03+02:00"
-    },
-    {
-      "headline": "UK PM Burnham wants consensual path to new 400-member Senate",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-uk-pm-burnham-wants-consensual-path-to-new-400-member-senate/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T10:12+02:00"
-    },
-    {
-      "headline": "Putting the countertop oven to work for festive feasting",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-putting-the-countertop-oven-to-work-for-festive-feasting/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T10:00+02:00"
-    },
-    {
-      "headline": "US says China inaccurately quoted Trump on Taiwan",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-us-says-china-inaccurately-quoted-trump-on-taiwan/",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T09:59+02:00"
-    },
-    {
-      "headline": "Japan\u2019s biggest postwar military buildup reaches factories and homes",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-japans-biggest-postwar-military-buildup-reaches-factories-and-homes/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T09:38+02:00"
-    },
-    {
-      "headline": "India coal mine blast kills 42, few hopes left for trapped workers",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-india-coal-mine-blast-kills-42-few-hopes-left-for-trapped-workers/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T09:28+02:00"
-    },
-    {
-      "headline": "Lethargic Proteas in deep trouble",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-18-lethargic-proteas-in-deep-trouble/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T17:45:13+02:00"
-    },
-    {
-      "headline": "No ball, no problem for high-flying Hull ahead of Man City trip",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-18-no-ball-no-problem-for-high-flying-hull-ahead-of-man-city-trip/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T16:40:00+02:00"
-    },
-    {
-      "headline": "Jansen, Marsh pullouts suggest IPL\u2019s attraction may be waning",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-18-jansen-marsh-pullouts-suggest-ipls-attraction-may-be-waning/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T14:44:00+02:00"
-    },
-    {
-      "headline": "Stormers roll out big guns for Lions clash as they seek to end 2026 on a high",
-      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-18-stormers-roll-out-big-guns-for-lions-clash-as-they-seek-to-end-2026-on-a-high/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T13:44:00+02:00"
-    },
-    {
-      "headline": "England\u2019s seamers destroy Proteas\u2019 top order",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-18-englands-seamers-destroy-proteas-top-order/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T12:13:10+02:00"
-    },
-    {
-      "headline": "Netflix US wins rights for 2030 and 2034 Fifa World Cup",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-18-netflix-us-wins-rights-for-2030-and-2034-fifa-world-cup/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T11:15:00+02:00"
-    },
-    {
-      "headline": "Ouaddou looks for freshness boost as Pirates eye crucial win in Cameroon",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-18-ouaddou-looks-for-freshness-boost-as-pirates-eye-crucial-win-in-cameroon/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T10:45:00+02:00"
     }
   ]
 }
