@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T06:15:15.994593+02:00",
-  "sa_count": 547,
+  "generated_at": "2026-12-18T10:15:18.073844+02:00",
+  "sa_count": 559,
   "hero_headline": "Inside Cape Town\u2019s most divisive new hotel",
   "sa_top": [
     {
@@ -15,15 +15,15 @@
       "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
-      "headline": "Ouaddou defends Pirates after Richards Bay draw, cites fatigue and congested schedule",
-      "link": "https://www.ewn.co.za/2026/12/18/ouaddou-defends-pirates-after-richards-bay-draw-cites-fatigue-and-congested-schedule",
+      "headline": "Sloppy Proteas gift England early advantage in first Test",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-17-sloppy-proteas-gift-england-early-advantage-in-first-test/",
       "category": "sport",
       "community": false,
       "sources": [
-        "EWN",
-        "TimesLIVE"
+        "TimesLIVE",
+        "News24"
       ],
-      "published_at": "2026-12-18T00:00:00+02:00"
+      "published_at": "2026-12-17T12:13:35+02:00"
     },
     {
       "headline": "Eastern Cape man \u2018faked kidnapping\u2019 to extort money from his doctor girlfriend",
@@ -35,6 +35,126 @@
         "News24"
       ],
       "published_at": "2026-12-17T00:00:00+02:00"
+    },
+    {
+      "headline": "South African exports to clear Canadian customs faster by 2027",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-18-south-african-exports-to-clear-canadian-customs-faster-by-2027/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T09:55:53+02:00"
+    },
+    {
+      "headline": "WATCH | Japan takes brewing to the stars with \u2018space beer\u200b\u200c\u2019",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-japan-takes-brewing-to-the-stars-with-space-beer/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T09:30:00+02:00"
+    },
+    {
+      "headline": "Huawei targets 2-million AI chips in 2027 but memory shortage threatens goal: sources",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-huawei-targets-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T09:01:19+02:00"
+    },
+    {
+      "headline": "ANALYSIS | Ban on Chinese cars makes US auto market envy of the world",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-18-analysis-ban-on-chinese-cars-makes-us-auto-market-envy-of-the-world/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T08:34:36+02:00"
+    },
+    {
+      "headline": "\u2018Hatred and fear will not define us\u2019: crime survivor Donovan Marx, wife",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-hatred-and-fear-will-not-define-us-crime-survivor-donovan-marx-wife/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T08:34:11+02:00"
+    },
+    {
+      "headline": "Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T08:33:39+02:00"
+    },
+    {
+      "headline": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-18-oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T08:16:27+02:00"
+    },
+    {
+      "headline": "Gold set for second weekly fall as Fed rate concerns loom",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-18-gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T08:16:08+02:00"
+    },
+    {
+      "headline": "Avbob returns R5.3bn to members as assets reach R52.5bn",
+      "link": "https://www.timeslive.co.za/news/2026-12-18-avbob-returns-r53bn-to-members-as-assets-reach-r525bn/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T08:05:06+02:00"
+    },
+    {
+      "headline": "Alleged fraudster promised victim R12m through \u2018ancestral blessings\u2019 scam",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-alleged-fraudster-promised-victim-r12m-through-ancestral-blessings-scam/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T07:52:32+02:00"
+    },
+    {
+      "headline": "New homegrown app aims to take the stress out of managing a household",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-new-homegrown-app-aims-to-take-the-stress-out-of-managing-a-household/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T07:30:03+02:00"
+    },
+    {
+      "headline": "SIM swap scam: That urgent WhatsApp from a friend may cost you",
+      "link": "https://www.news24.com/business/money/sim-swap-scam-that-urgent-whatsapp-from-a-friend-may-cost-you-20261218/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-18T06:14:15.572Z"
     },
     {
       "headline": "UCT students raise discrimination concerns as university disputes allegations against lecturer",
@@ -217,44 +337,64 @@
       "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
-      "headline": "National Dialogue faith sector calls for Roelf Meyer\u2019s recall",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-17-national-dialogue-faith-sector-calls-for-roelf-meyers-recall/",
+      "headline": "National Consumer Commission extends spam call registration deadline",
+      "link": "https://www.ewn.co.za/2026/12/18/national-consumer-commission-extends-spam-call-registration-deadline",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "EWN"
       ],
-      "published_at": "2026-12-17T19:18:06+02:00"
+      "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
-      "headline": "NPA secures order against Musina farm linked to alleged R600m drug operation",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-17-npa-secures-order-against-musina-farm-linked-to-alleged-r600m-drug-operation/",
-      "category": "news",
+      "headline": "5 cops arrested in connection with alleged illegal Polokwane roadblock",
+      "link": "https://www.ewn.co.za/2026/12/18/5-cops-arrested-in-connection-with-alleged-illegal-polokwane-roadblock",
+      "category": "crime",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "EWN"
       ],
-      "published_at": "2026-12-17T19:15:05+02:00"
+      "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
-      "headline": "Former Netball SA president Cecilia Molokwane banned from the sport for five years",
-      "link": "https://www.timeslive.co.za/sport/2026-12-17-former-netball-sa-president-cecilia-molokwane-banned-from-the-sport-for-five-years/",
+      "headline": "Court expected to deliver judgment on Nkosi\u2019s latest bail bid",
+      "link": "https://www.ewn.co.za/2026/12/18/court-expected-to-deliver-judgment-on-nkosi-s-latest-bail-bid",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-18T00:00:00+02:00"
+    },
+    {
+      "headline": "ConCourt ruling due over ANC candidates list debacle",
+      "link": "https://www.ewn.co.za/2026/12/18/concourt-ruling-due-over-anc-candidates-list-debacle",
       "category": "politics",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "EWN"
       ],
-      "published_at": "2026-12-17T18:53:24+02:00"
+      "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
-      "headline": "Opposition MPs demand action against Meyer after \u2018unauthorised\u2019 US trade proposal",
-      "link": "https://www.news24.com/politics/opposition-mps-demand-action-against-meyer-after-unauthorised-us-trade-proposal-20261217/",
+      "headline": "Capitec introduces AI tool to help customers spot scams",
+      "link": "https://www.ewn.co.za/2026/12/18/capitec-introduces-ai-tool-to-help-customers-spot-scams",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-18T00:00:00+02:00"
+    },
+    {
+      "headline": "Mudslide kills at least 19 in Peruvian Andes",
+      "link": "https://www.ewn.co.za/2026/12/18/mudslide-kills-at-least-19-in-peruvian-andes",
       "category": "news",
       "community": false,
       "sources": [
-        "News24"
+        "EWN"
       ],
-      "published_at": "2026-12-17T18:29:28.017Z"
+      "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
       "headline": "Sundowns bank on Williams\u2019 heroics in pursuit of PSG upset in Intercontinental Cup final",
@@ -277,6 +417,26 @@
         "News24"
       ],
       "published_at": "2026-12-15T09:29:39.658Z"
+    },
+    {
+      "headline": "Japan\u2019s biggest postwar military buildup reaches factories and homes",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-japans-biggest-postwar-military-buildup-reaches-factories-and-homes/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T09:38+02:00"
+    },
+    {
+      "headline": "India coal mine blast kills 42, few hopes left for trapped workers",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-india-coal-mine-blast-kills-42-few-hopes-left-for-trapped-workers/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T09:28+02:00"
     },
     {
       "headline": "South Africa\u2019s barrel racing arena",
@@ -347,166 +507,6 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-18T04:30+02:00"
-    },
-    {
-      "headline": "\u2018NSFAS must fix it\u2019: Mother\u2019s battle to clear 19 students handed to debt collectors",
-      "link": "https://www.news24.com/southafrica/news/nsfas-must-fix-it-mothers-battle-to-clear-19-students-handed-to-debt-collectors-20261218/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "Buy now, suffer later: The festive season debt trap",
-      "link": "https://www.news24.com/southafrica/news/buy-now-suffer-later-the-festive-season-debt-trap-20261218/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "Gunfire at dawn: Residents of Gauteng gold-mining town fear illegal miners are taking over",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/gunfire-at-dawn-residents-of-gauteng-gold-mining-town-fear-illegal-miners-are-taking-over-20261218/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "SA-led TB vaccine research gets R1.3 billion - and help from AI",
-      "link": "https://www.news24.com/business/tech/sa-led-tb-vaccine-research-gets-r13-billion-and-help-from-ai-20261218/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "From dodgy car dealers to doctored dates: Consumer watchdog fines suppliers R2.7m",
-      "link": "https://www.news24.com/business/consumer-lookout/dodgy-dealers-doctored-dates-dud-battery-consumer-tribunal-orders-suppliers-to-cough-up-r27m-20261218/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "Entitlement and betrayal \u2014 how Africa\u2019s liberation movements failed the people they freed",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-17-entitlement-and-betrayal-how-africas-liberation-movements-failed-the-people-they-freed/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T23:32+02:00"
-    },
-    {
-      "headline": "The demise of The Star and the contradictions of the commercial media",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-17-the-demise-of-the-star-and-the-contradictions-of-the-commercial-media/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T22:57+02:00"
-    },
-    {
-      "headline": "Scopa demands answers as RAF finance chief Potgieter is fired and case stalls",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-17-scopa-demands-answers-as-raf-finance-chief-potgieter-is-fired-and-case-stalls/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T22:51+02:00"
-    },
-    {
-      "headline": "World Aquatics slaps multiyear bans on Swimming SA president and CEO",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-17-world-aquatics-slaps-multiyear-bans-on-swimming-sa-president-and-ceo/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T22:47+02:00"
-    },
-    {
-      "headline": "Coalitions built to keep rivals out risk collapse, Mistra warns",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-17-coalitions-built-to-keep-rivals-out-risk-collapse-mistra-warns/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T22:09+02:00"
-    },
-    {
-      "headline": "Chronicle of a Massacre Foretold",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-17-chronicle-of-a-massacre-foretold/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T21:57+02:00"
-    },
-    {
-      "headline": "Mongane Wally Serote \u2014 the writer who carried his grandmother\u2019s lessons",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-17-mongane-wally-serote-the-writer-who-carried-his-grandmothers-lessons/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T21:38+02:00"
-    },
-    {
-      "headline": "The real cost of Lomborg\u2019s cheap energy for Africa",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-17-the-real-cost-of-lomborgs-cheap-energy-for-africa/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T21:20+02:00"
-    },
-    {
-      "headline": "\u2018Selfish\u2019 SA man pleads guilty in US identity theft and $1.5m fraud scheme case",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-17-selfish-sa-man-pleads-guilty-in-us-identity-theft-and-15m-fraud-scheme-case/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T21:19+02:00"
-    },
-    {
-      "headline": "Locked doors, missing pages \u2014 a mother\u2019s reckoning with Durban\u2019s public libraries crisis",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-17-locked-doors-missing-pages-a-mothers-reckoning-with-durbans-public-libraries-crisis/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T21:14+02:00"
-    },
-    {
-      "headline": "Daily Maverick sparks City Power relief from wildly inflated bills for girls\u2019 care home",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-17-daily-maverick-sparks-city-power-relief-from-wildly-inflated-bills-for-girls-care-home/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-17T21:07+02:00"
     }
   ]
 }
