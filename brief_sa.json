@@ -1,8 +1,43 @@
 {
-  "generated_at": "2026-12-18T10:15:18.073844+02:00",
-  "sa_count": 559,
-  "hero_headline": "Inside Cape Town\u2019s most divisive new hotel",
+  "generated_at": "2026-12-18T14:15:16.336936+02:00",
+  "sa_count": 551,
+  "hero_headline": "Fannie Nkosi\u2019s bail bid fails again",
   "sa_top": [
+    {
+      "headline": "Fannie Nkosi\u2019s bail bid fails again",
+      "link": "https://www.ewn.co.za/2026/12/18/court-expected-to-deliver-judgment-on-nkosi-s-latest-bail-bid",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-18T12:44:06+02:00"
+    },
+    {
+      "headline": "IEC\u2019s \u2018submit as final\u2019 button was never law, ConCourt rules",
+      "link": "https://www.ewn.co.za/2026/12/18/anc-candidates-list-battle-concourt-rules-submit-as-final-button-not-legally-required",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T10:57:52.453Z"
+    },
+    {
+      "headline": "US state department takes some systems offline after \u2018potential security incident\u2019: memo",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-us-state-department-takes-some-systems-offline-after-potential-security-incident-memo/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-18T11:07:11+02:00"
+    },
     {
       "headline": "Inside Cape Town\u2019s most divisive new hotel",
       "link": "https://athlonenews.co.za/entertainment/2026-12-14-more-than-just-a-match-inside-cape-town-s-all-in-one-padel-5-a-side-football-and-cafe-hub/",
@@ -15,17 +50,6 @@
       "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
-      "headline": "Sloppy Proteas gift England early advantage in first Test",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-17-sloppy-proteas-gift-england-early-advantage-in-first-test/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-17T12:13:35+02:00"
-    },
-    {
       "headline": "Eastern Cape man \u2018faked kidnapping\u2019 to extort money from his doctor girlfriend",
       "link": "https://dfa.co.za/news/2026-12-14-man-gets-15-years-for-raping-ex-girlfriend-on-northern-cape-farm/",
       "category": "business",
@@ -35,6 +59,76 @@
         "News24"
       ],
       "published_at": "2026-12-17T00:00:00+02:00"
+    },
+    {
+      "headline": "Qualcomm confirms job cuts amid smartphone chip slump",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-qualcomm-confirms-job-cuts-amid-smartphone-chip-slump/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T13:45:00+02:00"
+    },
+    {
+      "headline": "Novo gets US approval for next-gen obesity drug in race with Lilly",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-novo-gets-us-approval-for-next-gen-obesity-drug-in-race-with-lilly/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T13:13:38+02:00"
+    },
+    {
+      "headline": "WARNING | Scammers are targeting Gauteng residents seeking government homes",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-warning-scammers-are-targeting-gauteng-residents-seeking-government-homes/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T12:12:43+02:00"
+    },
+    {
+      "headline": "Fuel prices: New year might start with a welcome breather for SA economy",
+      "link": "https://www.news24.com/business/climate-future/energy/fuel-prices-new-year-might-start-with-a-welcome-breather-for-sa-economy-20261218/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Fin24"
+      ],
+      "published_at": "2026-12-18T12:09:19.95Z"
+    },
+    {
+      "headline": "Magistrate denies bail to accused in Dani\u00ebl Stevens murder",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/magistrate-denies-bail-to-accused-in-daniel-stevens-murder-20261218/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-18T11:39:51.114Z"
+    },
+    {
+      "headline": "Nike misses sales estimates as record China slump clouds turnaround strategy",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-18-nike-misses-sales-estimates-as-record-china-slump-clouds-turnaround-strategy/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T11:08:28+02:00"
+    },
+    {
+      "headline": "Gauteng opens late applications for 2027 grade 1 and 8 placements",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-gauteng-opens-late-applications-for-2027-grade-1-and-8-placements/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T10:56:52+02:00"
     },
     {
       "headline": "South African exports to clear Canadian customs faster by 2027",
@@ -267,136 +361,6 @@
       "published_at": "2026-12-18T02:00:00Z"
     },
     {
-      "headline": "Mashatile called on South Africans to turn reconciliation into a lived reality",
-      "link": "https://www.ewn.co.za/2026/12/18/mashatile-called-on-south-africans-to-turn-reconciliation-into-a-lived-reality",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "ANALYSIS | Heatwaves, Day Zero and doubled rains: the 1.5\u00b0C to 2\u00b0C future for SA",
-      "link": "https://www.news24.com/opinions/fridaybriefing/analysis-heatwaves-day-zero-and-doubled-rains-the-15c-to-2c-future-for-sa-20261218/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "Saliem Fakir | When 41\u00b0C stops play: Extreme heat is not weather, it is a structural crisis",
-      "link": "https://www.news24.com/opinions/saliem-fakir-when-41c-stops-play-extreme-heat-is-not-weather-it-is-a-structural-crisis-20261218/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "Wandile Sihlobo | Floods, then drought: SA farming\u2019s year of weather whiplash",
-      "link": "https://www.news24.com/opinions/wandile-sihlobo-floods-then-drought-sa-farmings-year-of-weather-whiplash-20261218/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "Kids in smaller WC towns increasingly at risk of being recruited into gangs",
-      "link": "https://www.ewn.co.za/2026/12/18/kids-in-smaller-wc-towns-increasingly-at-risk-of-being-recruited-into-gangs",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "NSFAS reveals it owes intuitions over R9bn in outstanding tuition fees",
-      "link": "https://www.ewn.co.za/2026/12/18/nsfas-reveals-it-owes-intuitions-over-r9bn-in-outstanding-tuition-fees",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "Opposition condemns election violence ahead of Nigeria polls",
-      "link": "https://www.ewn.co.za/2026/12/18/opposition-condemns-election-violence-ahead-of-nigeria-polls",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "National Consumer Commission extends spam call registration deadline",
-      "link": "https://www.ewn.co.za/2026/12/18/national-consumer-commission-extends-spam-call-registration-deadline",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "5 cops arrested in connection with alleged illegal Polokwane roadblock",
-      "link": "https://www.ewn.co.za/2026/12/18/5-cops-arrested-in-connection-with-alleged-illegal-polokwane-roadblock",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "Court expected to deliver judgment on Nkosi\u2019s latest bail bid",
-      "link": "https://www.ewn.co.za/2026/12/18/court-expected-to-deliver-judgment-on-nkosi-s-latest-bail-bid",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "ConCourt ruling due over ANC candidates list debacle",
-      "link": "https://www.ewn.co.za/2026/12/18/concourt-ruling-due-over-anc-candidates-list-debacle",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "Capitec introduces AI tool to help customers spot scams",
-      "link": "https://www.ewn.co.za/2026/12/18/capitec-introduces-ai-tool-to-help-customers-spot-scams",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "Mudslide kills at least 19 in Peruvian Andes",
-      "link": "https://www.ewn.co.za/2026/12/18/mudslide-kills-at-least-19-in-peruvian-andes",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
       "headline": "Sundowns bank on Williams\u2019 heroics in pursuit of PSG upset in Intercontinental Cup final",
       "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
       "category": "business",
@@ -408,15 +372,44 @@
       "published_at": "2026-12-16T00:00:00+02:00"
     },
     {
-      "headline": "ConCourt rules SA\u2019s rape law unconstitutional over consent loophole",
-      "link": "https://www.ewn.co.za/2026/12/15/concourt-declares-subjective-consent-loophole-in-sas-rape-laws-unconstitutional",
-      "category": "crime",
+      "headline": "Business schools were built for another world. Johannesburg is now testing what comes next",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-business-schools-were-built-for-another-world-johannesburg-is-now-testing-what-comes-next/",
+      "category": "business",
       "community": false,
       "sources": [
-        "EWN",
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-15T09:29:39.658Z"
+      "published_at": "2026-12-18T12:03+02:00"
+    },
+    {
+      "headline": "UK PM Burnham wants consensual path to new 400-member Senate",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-uk-pm-burnham-wants-consensual-path-to-new-400-member-senate/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T10:12+02:00"
+    },
+    {
+      "headline": "Putting the countertop oven to work for festive feasting",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-putting-the-countertop-oven-to-work-for-festive-feasting/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T10:00+02:00"
+    },
+    {
+      "headline": "US says China inaccurately quoted Trump on Taiwan",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-us-says-china-inaccurately-quoted-trump-on-taiwan/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T09:59+02:00"
     },
     {
       "headline": "Japan\u2019s biggest postwar military buildup reaches factories and homes",
@@ -507,6 +500,16 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-18T04:30+02:00"
+    },
+    {
+      "headline": "Stormers roll out big guns for Lions clash as they seek to end 2026 on a high",
+      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-18-stormers-roll-out-big-guns-for-lions-clash-as-they-seek-to-end-2026-on-a-high/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T13:44:00+02:00"
     }
   ]
 }
