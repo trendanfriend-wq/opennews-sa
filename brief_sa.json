@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T22:15:16.887295+02:00",
-  "sa_count": 542,
+  "generated_at": "2026-12-19T02:15:15.870414+02:00",
+  "sa_count": 547,
   "hero_headline": "Fannie Nkosi\u2019s bail bid fails again",
   "sa_top": [
     {
@@ -16,28 +16,6 @@
       "published_at": "2026-12-18T12:44:06+02:00"
     },
     {
-      "headline": "Beitbridge refugee reception office to accept applications from late January",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-beitbridge-refugee-reception-office-to-accept-applications-from-late-january/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-18T16:44:27+02:00"
-    },
-    {
-      "headline": "PSA warns Eskom tariff hikes will deepen workers\u2019 hardship",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-psa-warns-eskom-tariff-hikes-will-deepen-workers-hardship/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-18T16:19:57+02:00"
-    },
-    {
       "headline": "Former Netball SA president Cecilia Molokwane suspended for five years",
       "link": "https://www.dailymaverick.co.za/article/2026-12-18-former-netball-sa-president-cecilia-molokwane-suspended-for-five-years/",
       "category": "politics",
@@ -47,17 +25,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-18T16:02+02:00"
-    },
-    {
-      "headline": "US state department takes some systems offline after \u2018potential security incident\u2019: memo",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-us-state-department-takes-some-systems-offline-after-potential-security-incident-memo/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-18T11:07:11+02:00"
     },
     {
       "headline": "IEC\u2019s \u2018submit as final\u2019 button was never law, ConCourt rules",
@@ -91,17 +58,6 @@
         "News24"
       ],
       "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "Eastern Cape man \u2018faked kidnapping\u2019 to extort money from his doctor girlfriend",
-      "link": "https://dfa.co.za/news/2026-12-14-man-gets-15-years-for-raping-ex-girlfriend-on-northern-cape-farm/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Diamond Fields Advertiser",
-        "News24"
-      ],
-      "published_at": "2026-12-17T00:00:00+02:00"
     },
     {
       "headline": "Sindane brothers granted bail in R3.2m VAT fraud case",
@@ -144,105 +100,24 @@
       "published_at": "2026-12-18T17:36:08+02:00"
     },
     {
-      "headline": "SA has 30 to 35 fatal crashes a day, and almost half are pedestrians",
-      "link": "https://www.news24.com/southafrica/news/sa-has-30-to-35-fatal-crashes-a-day-and-almost-half-are-pedestrians-20261218/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-18T15:52:10.937Z"
-    },
-    {
-      "headline": "\u2018Be firm but fair\u2019: new Limpopo traffic officers urged to resist bribes and uphold road safety",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-be-firm-but-fair-new-limpopo-traffic-officers-urged-to-resist-bribes-and-uphold-road-safety/",
+      "headline": "Beitbridge refugee reception office to accept applications from late January",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-beitbridge-refugee-reception-office-to-accept-applications-from-late-january/",
       "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-18T14:13:06+02:00"
+      "published_at": "2026-12-18T16:44:27+02:00"
     },
     {
-      "headline": "Qualcomm confirms job cuts amid smartphone chip slump",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-qualcomm-confirms-job-cuts-amid-smartphone-chip-slump/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T13:45:00+02:00"
-    },
-    {
-      "headline": "Novo gets US approval for next-gen obesity drug in race with Lilly",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-novo-gets-us-approval-for-next-gen-obesity-drug-in-race-with-lilly/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T13:13:38+02:00"
-    },
-    {
-      "headline": "WARNING | Scammers are targeting Gauteng residents seeking government homes",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-warning-scammers-are-targeting-gauteng-residents-seeking-government-homes/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T12:12:43+02:00"
-    },
-    {
-      "headline": "Fuel prices: New year might start with a welcome breather for SA economy",
-      "link": "https://www.news24.com/business/climate-future/energy/fuel-prices-new-year-might-start-with-a-welcome-breather-for-sa-economy-20261218/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Fin24"
-      ],
-      "published_at": "2026-12-18T12:09:19.95Z"
-    },
-    {
-      "headline": "Magistrate denies bail to accused in Dani\u00ebl Stevens murder",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/magistrate-denies-bail-to-accused-in-daniel-stevens-murder-20261218/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-18T11:39:51.114Z"
-    },
-    {
-      "headline": "Nike misses sales estimates as record China slump clouds turnaround strategy",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-18-nike-misses-sales-estimates-as-record-china-slump-clouds-turnaround-strategy/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T11:08:28+02:00"
-    },
-    {
-      "headline": "Gauteng opens late applications for 2027 grade 1 and 8 placements",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-gauteng-opens-late-applications-for-2027-grade-1-and-8-placements/",
+      "headline": "PSA warns Eskom tariff hikes will deepen workers\u2019 hardship",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-psa-warns-eskom-tariff-hikes-will-deepen-workers-hardship/",
       "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-18T10:56:52+02:00"
-    },
-    {
-      "headline": "Sundowns bank on Williams\u2019 heroics in pursuit of PSG upset in Intercontinental Cup final",
-      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-16T00:00:00+02:00"
+      "published_at": "2026-12-18T16:19:57+02:00"
     },
     {
       "headline": "Joburg\u2019s cash buffer rises to nearly 14 days after R200m collection drive",
@@ -325,16 +200,6 @@
       "published_at": "2026-12-18T14:33+02:00"
     },
     {
-      "headline": "Business schools were built for another world. Johannesburg is now testing what comes next",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-business-schools-were-built-for-another-world-johannesburg-is-now-testing-what-comes-next/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T12:03+02:00"
-    },
-    {
       "headline": "Just a bad day all round as Proteas left with mountain to climb",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-18-just-a-bad-day-all-round-as-proteas-left-with-mountain-to-climb/",
       "category": "sport",
@@ -385,44 +250,95 @@
       "published_at": "2026-12-18T14:44:00+02:00"
     },
     {
-      "headline": "Stormers roll out big guns for Lions clash as they seek to end 2026 on a high",
-      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-18-stormers-roll-out-big-guns-for-lions-clash-as-they-seek-to-end-2026-on-a-high/",
-      "category": "sport",
+      "headline": "Eastern Cape man \u2018faked kidnapping\u2019 to extort money from his doctor girlfriend",
+      "link": "https://dfa.co.za/news/2026-12-14-man-gets-15-years-for-raping-ex-girlfriend-on-northern-cape-farm/",
+      "category": "business",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Diamond Fields Advertiser",
+        "News24"
       ],
-      "published_at": "2026-12-18T13:44:00+02:00"
+      "published_at": "2026-12-17T00:00:00+02:00"
     },
     {
-      "headline": "England\u2019s seamers destroy Proteas\u2019 top order",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-18-englands-seamers-destroy-proteas-top-order/",
-      "category": "sport",
+      "headline": "\u2018Be firm but fair\u2019: new Limpopo traffic officers urged to resist bribes and uphold road safety",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-be-firm-but-fair-new-limpopo-traffic-officers-urged-to-resist-bribes-and-uphold-road-safety/",
+      "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-18T12:13:10+02:00"
+      "published_at": "2026-12-18T14:13:06+02:00"
     },
     {
-      "headline": "Netflix US wins rights for 2030 and 2034 Fifa World Cup",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-18-netflix-us-wins-rights-for-2030-and-2034-fifa-world-cup/",
-      "category": "sport",
+      "headline": "Qualcomm confirms job cuts amid smartphone chip slump",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-qualcomm-confirms-job-cuts-amid-smartphone-chip-slump/",
+      "category": "business",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-18T11:15:00+02:00"
+      "published_at": "2026-12-18T13:45:00+02:00"
     },
     {
-      "headline": "Ouaddou looks for freshness boost as Pirates eye crucial win in Cameroon",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-18-ouaddou-looks-for-freshness-boost-as-pirates-eye-crucial-win-in-cameroon/",
-      "category": "sport",
+      "headline": "Novo gets US approval for next-gen obesity drug in race with Lilly",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-novo-gets-us-approval-for-next-gen-obesity-drug-in-race-with-lilly/",
+      "category": "tech",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-18T10:45:00+02:00"
+      "published_at": "2026-12-18T13:13:38+02:00"
+    },
+    {
+      "headline": "WARNING | Scammers are targeting Gauteng residents seeking government homes",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-warning-scammers-are-targeting-gauteng-residents-seeking-government-homes/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T12:12:43+02:00"
+    },
+    {
+      "headline": "Magistrate denies bail to accused in Dani\u00ebl Stevens murder",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/magistrate-denies-bail-to-accused-in-daniel-stevens-murder-20261218/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-18T11:39:51.114Z"
+    },
+    {
+      "headline": "Nike misses sales estimates as record China slump clouds turnaround strategy",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-18-nike-misses-sales-estimates-as-record-china-slump-clouds-turnaround-strategy/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T11:08:28+02:00"
+    },
+    {
+      "headline": "US state department takes some systems offline after \u2018potential security incident\u2019: memo",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-us-state-department-takes-some-systems-offline-after-potential-security-incident-memo/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T11:07:11+02:00"
+    },
+    {
+      "headline": "Gauteng opens late applications for 2027 grade 1 and 8 placements",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-gauteng-opens-late-applications-for-2027-grade-1-and-8-placements/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T10:56:52+02:00"
     },
     {
       "headline": "South African exports to clear Canadian customs faster by 2027",
@@ -513,6 +429,86 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-18T08:05:06+02:00"
+    },
+    {
+      "headline": "Alleged fraudster promised victim R12m through \u2018ancestral blessings\u2019 scam",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-alleged-fraudster-promised-victim-r12m-through-ancestral-blessings-scam/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T07:52:32+02:00"
+    },
+    {
+      "headline": "New homegrown app aims to take the stress out of managing a household",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-new-homegrown-app-aims-to-take-the-stress-out-of-managing-a-household/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T07:30:03+02:00"
+    },
+    {
+      "headline": "UCT students raise discrimination concerns as university disputes allegations against lecturer",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-uct-students-raise-discrimination-concerns-as-university-disputes-allegations-against-lecturer/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T04:30:00+02:00"
+    },
+    {
+      "headline": "TOM EATON | I\u2019ll be bold and say it: 2027 is going to be a year",
+      "link": "https://www.timeslive.co.za/opinion/2026-12-18-tom-eaton-ill-be-bold-and-say-it-2027-is-going-to-be-a-year/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T04:30:00+02:00"
+    },
+    {
+      "headline": "Soweto Derby could become South Africa\u2019s own Super Bowl, says advertising guru",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-soweto-derby-could-become-south-africas-own-super-bowl-says-advertising-guru/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T04:30:00+02:00"
+    },
+    {
+      "headline": "MICHAEL SHELDRICK | Africa has entrepreneurs worth backing. Why is it still so hard to invest in them?",
+      "link": "https://www.timeslive.co.za/opinion/2026-12-18-michael-sheldrick-africa-has-entrepreneurs-worth-backing-why-is-it-still-so-hard-to-invest-in-them/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T04:30:00+02:00"
+    },
+    {
+      "headline": "EDITORIAL | South Africa must not switch off as Madlanga commission exposes a criminal justice crisis",
+      "link": "https://www.timeslive.co.za/ideas/2026-12-18-editorial-south-africa-must-not-switch-off-as-madlanga-commission-exposes-a-criminal-justice-crisis/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T04:30:00+02:00"
+    },
+    {
+      "headline": "No class action for Durban residents in UPL fire: judge",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-no-class-action-for-durban-residents-in-upl-fire-judge/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T04:30:00+02:00"
     }
   ]
 }
