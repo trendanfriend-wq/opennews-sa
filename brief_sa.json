@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T18:15:17.666246+02:00",
-  "sa_count": 536,
+  "generated_at": "2026-12-19T22:15:26.783488+02:00",
+  "sa_count": 539,
   "hero_headline": "Here are the best markets you can go to this festive season",
   "sa_top": [
     {
@@ -59,6 +59,16 @@
       "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
+      "headline": "Police officers arrested in alleged attempt to extort R1m from Ugu municipal manager",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/police-officers-arrested-in-alleged-attempt-to-extort-r1m-from-ugu-municipal-manager-20261219/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-19T19:51:58.715Z"
+    },
+    {
       "headline": "OPINION | Investment in a National Youth Service will unlock a triple benefit for South Africa",
       "link": "https://www.timeslive.co.za/opinion/2026-12-19-opinion-investment-in-a-national-youth-service-will-unlock-a-triple-benefit-for-south-africa/",
       "category": "business",
@@ -99,56 +109,6 @@
       "published_at": "2026-12-19T09:50:06.779Z"
     },
     {
-      "headline": "NITA MORGAN | How to protect yourself against mashonisas this festive season",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-nita-morgan-how-to-protect-yourself-against-mashonisas-this-festive-season/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-19T09:00:00+02:00"
-    },
-    {
-      "headline": "Anthropic expands Claude safeguards on AI research",
-      "link": "https://www.timeslive.co.za/news/2026-12-19-anthropic-expands-claude-safeguards-on-ai-research/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-19T09:00:00+02:00"
-    },
-    {
-      "headline": "Festive fun on a budget: free markets and affordable family outings in Gauteng",
-      "link": "https://www.timeslive.co.za/lifestyle/2026-12-19-festive-fun-on-a-budget-free-markets-and-affordable-family-outings-in-gauteng/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-19T07:37:36+02:00"
-    },
-    {
-      "headline": "Sars seeks to recover R1.26bn from businessman Zhong Zhaung",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-19-sars-seeks-to-recover-r126bn-from-businessman-zhong-zhaung/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-19T07:29:24+02:00"
-    },
-    {
-      "headline": "LISTEN | Beware fake deals this festive period and beyond",
-      "link": "https://www.timeslive.co.za/news/2026-12-19-listen-beware-fake-deals-this-festive-period-and-beyond/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-19T07:19:38+02:00"
-    },
-    {
       "headline": "Can AI hear Tuberculosis in a cough?",
       "link": "https://www.dailymaverick.co.za/article/2026-12-19-can-ai-hear-tuberculosis-in-a-cough/",
       "category": "tech",
@@ -167,6 +127,56 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-19T11:30+02:00"
+    },
+    {
+      "headline": "Conrad will continue to support out-of-form Markram",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-19-conrad-will-continue-to-support-out-of-form-markram/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T21:10:14+02:00"
+    },
+    {
+      "headline": "Haaland helps Man City down Hull, Newcastle thrash 10-man Brentford",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-19-haaland-helps-man-city-down-hull-newcastle-thrash-10-man-brentford/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T20:20:17+02:00"
+    },
+    {
+      "headline": "Ackerman\u2019s stunning blitz gives SA the chance to dream of a miracle",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-19-ackermans-stunning-blitz-gives-sa-the-chance-to-dream-of-a-miracle/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T19:37:07+02:00"
+    },
+    {
+      "headline": "Davids dazzles with four-try performance as Stormers crush Lions",
+      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-19-davids-dazzles-with-four-try-performance-as-stormers-crush-lions/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T19:29:13+02:00"
+    },
+    {
+      "headline": "KEO UNCUT | How I choose to remember Boks\u2019 year",
+      "link": "https://www.timeslive.co.za/sport/2026-12-19-keo-uncut-how-i-choose-to-remember-boks-year/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T18:19:18+02:00"
     },
     {
       "headline": "Arteta backs United to beat the drop ahead of Arsenal clash",
@@ -219,16 +229,6 @@
       "published_at": "2026-12-19T10:23:14+02:00"
     },
     {
-      "headline": "Italy backs Diallo over Infantino in Fifa race",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-19-italy-backs-diallo-over-infantino-in-fifa-race/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-19T08:08:07+02:00"
-    },
-    {
       "headline": "Eastern Cape man \u2018faked kidnapping\u2019 to extort money from his doctor girlfriend",
       "link": "https://dfa.co.za/news/2026-12-14-man-gets-15-years-for-raping-ex-girlfriend-on-northern-cape-farm/",
       "category": "business",
@@ -238,6 +238,56 @@
         "News24"
       ],
       "published_at": "2026-12-17T00:00:00+02:00"
+    },
+    {
+      "headline": "NITA MORGAN | How to protect yourself against mashonisas this festive season",
+      "link": "https://www.timeslive.co.za/opinion/2026-12-19-nita-morgan-how-to-protect-yourself-against-mashonisas-this-festive-season/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T09:00:00+02:00"
+    },
+    {
+      "headline": "Anthropic expands Claude safeguards on AI research",
+      "link": "https://www.timeslive.co.za/news/2026-12-19-anthropic-expands-claude-safeguards-on-ai-research/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T09:00:00+02:00"
+    },
+    {
+      "headline": "Festive fun on a budget: free markets and affordable family outings in Gauteng",
+      "link": "https://www.timeslive.co.za/lifestyle/2026-12-19-festive-fun-on-a-budget-free-markets-and-affordable-family-outings-in-gauteng/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T07:37:36+02:00"
+    },
+    {
+      "headline": "Sars seeks to recover R1.26bn from businessman Zhong Zhaung",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-19-sars-seeks-to-recover-r126bn-from-businessman-zhong-zhaung/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T07:29:24+02:00"
+    },
+    {
+      "headline": "LISTEN | Beware fake deals this festive period and beyond",
+      "link": "https://www.timeslive.co.za/news/2026-12-19-listen-beware-fake-deals-this-festive-period-and-beyond/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T07:19:38+02:00"
     },
     {
       "headline": "\u2018Poisoned chalice\u2019: KZN business writes to Zuma, demands R60m for MKP elections work",
@@ -328,16 +378,6 @@
         "EWN"
       ],
       "published_at": "2026-12-19T00:00:00+02:00"
-    },
-    {
-      "headline": "Sindane brothers granted bail in R3.2m VAT fraud case",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-sindane-brothers-granted-bail-in-r32m-vat-fraud-case/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T18:17:51+02:00"
     },
     {
       "headline": "Merry Slopmas: A banned robot puppy, dodgy reviews, and the AI tricks targeting SA shoppers",
@@ -460,54 +500,14 @@
       "published_at": "2026-12-19T00:00:00+02:00"
     },
     {
-      "headline": "Joburg\u2019s cash buffer rises to nearly 14 days after R200m collection drive",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-joburgs-cash-buffer-rises-to-nearly-14-days-after-r200m-collection-drive/",
+      "headline": "Severe storms leave a trail of destruction across KZN",
+      "link": "https://www.news24.com/southafrica/weather/severe-storms-leave-a-trail-of-destruction-across-kzn-20261219/",
       "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T19:26+02:00"
-    },
-    {
-      "headline": "ConCourt explains why IEC could not disqualify 181 ANC candidates over an online button",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-concourt-explains-why-iec-could-not-disqualify-181-anc-candidates-over-an-online-button/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T19:25+02:00"
-    },
-    {
-      "headline": "I have a picture for you! 12 December-18 December",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-i-have-a-picture-for-you-12-december-18-december/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T18:45+02:00"
-    },
-    {
-      "headline": "Nick Mallett | Some gremlins, but Boks should take glass-half-full perspective into 2027",
-      "link": "https://www.news24.com/sport/rugby/springboks/nick-mallett-some-gremlins-but-boks-should-take-glass-half-full-perspective-into-2027-20261219/",
-      "category": "sport",
       "community": false,
       "sources": [
         "News24"
       ],
       "published_at": "2026-12-19T00:00:00+02:00"
-    },
-    {
-      "headline": "Just a bad day all round as Proteas left with mountain to climb",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-18-just-a-bad-day-all-round-as-proteas-left-with-mountain-to-climb/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T21:02:17+02:00"
     }
   ]
 }
