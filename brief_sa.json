@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T06:15:15.145135+02:00",
-  "sa_count": 547,
+  "generated_at": "2026-12-19T10:15:18.065857+02:00",
+  "sa_count": 540,
   "hero_headline": "Fannie Nkosi\u2019s bail bid fails again",
   "sa_top": [
     {
@@ -14,6 +14,17 @@
         "News24"
       ],
       "published_at": "2026-12-18T12:44:06+02:00"
+    },
+    {
+      "headline": "Here are the best markets you can go to this festive season",
+      "link": "https://www.ewn.co.za/from-gingerbread-villages-to-christmas-markets-fun-for-the-whole-family-this-festive-season/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-19T00:00:00+02:00"
     },
     {
       "headline": "IEC\u2019s \u2018submit as final\u2019 button was never law, ConCourt rules",
@@ -49,6 +60,56 @@
       "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
+      "headline": "NITA MORGAN | How to protect yourself against mashonisas this festive season",
+      "link": "https://www.timeslive.co.za/opinion/2026-12-19-nita-morgan-how-to-protect-yourself-against-mashonisas-this-festive-season/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T09:00:00+02:00"
+    },
+    {
+      "headline": "Anthropic expands Claude safeguards on AI research",
+      "link": "https://www.timeslive.co.za/news/2026-12-19-anthropic-expands-claude-safeguards-on-ai-research/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T09:00:00+02:00"
+    },
+    {
+      "headline": "Festive fun on a budget: free markets and affordable family outings in Gauteng",
+      "link": "https://www.timeslive.co.za/lifestyle/2026-12-19-festive-fun-on-a-budget-free-markets-and-affordable-family-outings-in-gauteng/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T07:37:36+02:00"
+    },
+    {
+      "headline": "Sars seeks to recover R1.26bn from businessman Zhong Zhaung",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-19-sars-seeks-to-recover-r126bn-from-businessman-zhong-zhaung/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T07:29:24+02:00"
+    },
+    {
+      "headline": "LISTEN | Beware fake deals this festive period and beyond",
+      "link": "https://www.timeslive.co.za/news/2026-12-19-listen-beware-fake-deals-this-festive-period-and-beyond/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T07:19:38+02:00"
+    },
+    {
       "headline": "\u2018Poisoned chalice\u2019: KZN business writes to Zuma, demands R60m for MKP elections work",
       "link": "https://www.news24.com/politics/poisoned-chalice-kzn-business-writes-to-zuma-demands-r60m-for-mkp-elections-work-20261219/",
       "category": "politics",
@@ -79,36 +140,6 @@
       "published_at": "2026-12-19T01:45:00Z"
     },
     {
-      "headline": "Sindane brothers granted bail in R3.2m VAT fraud case",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-sindane-brothers-granted-bail-in-r32m-vat-fraud-case/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T18:17:51+02:00"
-    },
-    {
-      "headline": "Kwaito star Msawawa dies aged 37",
-      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-18-kwaito-star-msawawa-dies-aged-37/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T18:15:26+02:00"
-    },
-    {
-      "headline": "EFF Mpumalanga leader Collen Sedibe arrested on drunk driving charges",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/eff-mpumalanga-leader-collen-sedibe-arrested-on-drunk-driving-charges-20261218/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-18T17:45:33.411Z"
-    },
-    {
       "headline": "Parole \u2018not a right\u2019: Groenewald wants reform after attack on woman costs state R500 000",
       "link": "https://www.news24.com/southafrica/crime-and-courts/parole-not-a-right-groenewald-wants-reform-after-attack-on-woman-costs-state-r500-000-20261219/",
       "category": "crime",
@@ -119,19 +150,19 @@
       "published_at": "2026-12-19T00:00:00+02:00"
     },
     {
-      "headline": "Merry Slopmas: A banned robot puppy, dodgy reviews, and the AI tricks targeting SA shoppers",
-      "link": "https://www.news24.com/southafrica/debunking/merry-slopmas-a-banned-robot-puppy-dodgy-reviews-and-the-ai-tricks-targeting-sa-shoppers-20261219/",
-      "category": "tech",
+      "headline": "IEC tripped up by law as Constitutional Court clears ANC candidate lists",
+      "link": "https://www.ewn.co.za/2026/12/19/iec-tripped-up-by-law-as-constitutional-court-clears-anc-candidate-lists",
+      "category": "politics",
       "community": false,
       "sources": [
-        "News24"
+        "EWN"
       ],
       "published_at": "2026-12-19T00:00:00+02:00"
     },
     {
-      "headline": "84-year-old amputee to hit the water in Cape Town\u2019s new amphibious wheelchairs",
-      "link": "https://www.news24.com/southafrica/news/84-year-old-amputee-to-hit-the-water-in-cape-towns-new-amphibious-wheelchairs-20261219/",
-      "category": "news",
+      "headline": "Merry Slopmas: A banned robot puppy, dodgy reviews, and the AI tricks targeting SA shoppers",
+      "link": "https://www.news24.com/southafrica/debunking/merry-slopmas-a-banned-robot-puppy-dodgy-reviews-and-the-ai-tricks-targeting-sa-shoppers-20261219/",
+      "category": "tech",
       "community": false,
       "sources": [
         "News24"
@@ -179,34 +210,34 @@
       "published_at": "2026-12-19T00:00:00+02:00"
     },
     {
-      "headline": "Joburg\u2019s cash buffer rises to nearly 14 days after R200m collection drive",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-joburgs-cash-buffer-rises-to-nearly-14-days-after-r200m-collection-drive/",
-      "category": "news",
+      "headline": "Police appeal for help finding missing Eastern Cape detective",
+      "link": "https://www.news24.com/southafrica/police-appeal-for-help-finding-missing-eastern-cape-detective-20261219/",
+      "category": "crime",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "News24"
       ],
-      "published_at": "2026-12-18T19:26+02:00"
+      "published_at": "2026-12-19T00:00:00+02:00"
     },
     {
-      "headline": "ConCourt explains why IEC could not disqualify 181 ANC candidates over an online button",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-concourt-explains-why-iec-could-not-disqualify-181-anc-candidates-over-an-online-button/",
-      "category": "politics",
+      "headline": "Young people fear AI is taking their jobs. Mounting evidence suggests they\u2019re right",
+      "link": "https://www.news24.com/business/economy/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-20261219/",
+      "category": "business",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "News24"
       ],
-      "published_at": "2026-12-18T19:25+02:00"
+      "published_at": "2026-12-19T00:00:00+02:00"
     },
     {
-      "headline": "I have a picture for you! 12 December-18 December",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-i-have-a-picture-for-you-12-december-18-december/",
-      "category": "news",
+      "headline": "Italy backs Diallo over Infantino in Fifa race",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-19-italy-backs-diallo-over-infantino-in-fifa-race/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-18T18:45+02:00"
+      "published_at": "2026-12-19T08:08:07+02:00"
     },
     {
       "headline": "Nick Mallett | Some gremlins, but Boks should take glass-half-full perspective into 2027",
@@ -219,16 +250,6 @@
       "published_at": "2026-12-19T00:00:00+02:00"
     },
     {
-      "headline": "Just a bad day all round as Proteas left with mountain to climb",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-18-just-a-bad-day-all-round-as-proteas-left-with-mountain-to-climb/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T21:02:17+02:00"
-    },
-    {
       "headline": "Eastern Cape man \u2018faked kidnapping\u2019 to extort money from his doctor girlfriend",
       "link": "https://dfa.co.za/news/2026-12-14-man-gets-15-years-for-raping-ex-girlfriend-on-northern-cape-farm/",
       "category": "business",
@@ -238,6 +259,16 @@
         "News24"
       ],
       "published_at": "2026-12-17T00:00:00+02:00"
+    },
+    {
+      "headline": "Sindane brothers granted bail in R3.2m VAT fraud case",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-sindane-brothers-granted-bail-in-r32m-vat-fraud-case/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T18:17:51+02:00"
     },
     {
       "headline": "Suspended intelligence watchdog boss challenges Ramaphosa\u2019s powers",
@@ -300,6 +331,16 @@
       "published_at": "2026-12-18T13:13:38+02:00"
     },
     {
+      "headline": "ANALYSIS | Transnet\u2019s latest cyberattack highlights the limits of SA\u2019s preparedness",
+      "link": "https://www.news24.com/opinions/analysis/analysis-transnets-latest-cyberattack-highlights-the-limits-of-sas-preparedness-20261218/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Fin24"
+      ],
+      "published_at": "2026-12-18T12:52:25.102Z"
+    },
+    {
       "headline": "WARNING | Scammers are targeting Gauteng residents seeking government homes",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-warning-scammers-are-targeting-gauteng-residents-seeking-government-homes/",
       "category": "politics",
@@ -350,116 +391,6 @@
       "published_at": "2026-12-18T10:56:52+02:00"
     },
     {
-      "headline": "South African exports to clear Canadian customs faster by 2027",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-18-south-african-exports-to-clear-canadian-customs-faster-by-2027/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T09:55:53+02:00"
-    },
-    {
-      "headline": "WATCH | Japan takes brewing to the stars with \u2018space beer\u200b\u200c\u2019",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-japan-takes-brewing-to-the-stars-with-space-beer/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T09:30:00+02:00"
-    },
-    {
-      "headline": "Huawei targets 2-million AI chips in 2027 but memory shortage threatens goal: sources",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-huawei-targets-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T09:01:19+02:00"
-    },
-    {
-      "headline": "ANALYSIS | Ban on Chinese cars makes US auto market envy of the world",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-18-analysis-ban-on-chinese-cars-makes-us-auto-market-envy-of-the-world/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T08:34:36+02:00"
-    },
-    {
-      "headline": "\u2018Hatred and fear will not define us\u2019: crime survivor Donovan Marx, wife",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-hatred-and-fear-will-not-define-us-crime-survivor-donovan-marx-wife/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T08:34:11+02:00"
-    },
-    {
-      "headline": "Asian stocks rise after US tech rally, yen steady as BOJ hikes",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T08:33:39+02:00"
-    },
-    {
-      "headline": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-18-oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T08:16:27+02:00"
-    },
-    {
-      "headline": "Gold set for second weekly fall as Fed rate concerns loom",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-18-gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T08:16:08+02:00"
-    },
-    {
-      "headline": "Avbob returns R5.3bn to members as assets reach R52.5bn",
-      "link": "https://www.timeslive.co.za/news/2026-12-18-avbob-returns-r53bn-to-members-as-assets-reach-r525bn/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T08:05:06+02:00"
-    },
-    {
-      "headline": "Alleged fraudster promised victim R12m through \u2018ancestral blessings\u2019 scam",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-alleged-fraudster-promised-victim-r12m-through-ancestral-blessings-scam/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T07:52:32+02:00"
-    },
-    {
-      "headline": "New homegrown app aims to take the stress out of managing a household",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-new-homegrown-app-aims-to-take-the-stress-out-of-managing-a-household/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T07:30:03+02:00"
-    },
-    {
       "headline": "Sharks going swimmingly under JP as Bulls brawl set to separate SA\u2019s form teams",
       "link": "https://www.news24.com/sport/rugby/urc/sharks-going-swimmingly-under-jp-as-bulls-brawl-set-to-separate-sas-form-teams-20261219/",
       "category": "sport",
@@ -490,14 +421,34 @@
       "published_at": "2026-12-19T00:00:00+02:00"
     },
     {
-      "headline": "England\u2019s bowlers show-up Proteas on chastening day for home team",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-englands-bowlers-show-up-proteas-on-chastening-day-for-home-team/",
-      "category": "sport",
+      "headline": "Joburg\u2019s cash buffer rises to nearly 14 days after R200m collection drive",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-joburgs-cash-buffer-rises-to-nearly-14-days-after-r200m-collection-drive/",
+      "category": "news",
       "community": false,
       "sources": [
         "Daily Maverick"
       ],
-      "published_at": "2026-12-18T19:24+02:00"
+      "published_at": "2026-12-18T19:26+02:00"
+    },
+    {
+      "headline": "ConCourt explains why IEC could not disqualify 181 ANC candidates over an online button",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-concourt-explains-why-iec-could-not-disqualify-181-anc-candidates-over-an-online-button/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T19:25+02:00"
+    },
+    {
+      "headline": "I have a picture for you! 12 December-18 December",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-i-have-a-picture-for-you-12-december-18-december/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T18:45+02:00"
     },
     {
       "headline": "Karoo wire-car racers\u2019 homegrown ingenuity speeds all the way to the Emmys",
@@ -508,6 +459,56 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-18T16:55+02:00"
+    },
+    {
+      "headline": "We opened the doors of learning, but we never settled the bill",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-18-we-opened-the-doors-of-learning-but-we-never-settled-the-bill/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T16:54+02:00"
+    },
+    {
+      "headline": "Farewell to a giant of SA letters and culture: Remembering Mongane Wally Serote",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-18-farewell-to-a-giant-of-sa-letters-and-culture-remembering-mongane-wally-serote/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T16:51+02:00"
+    },
+    {
+      "headline": "Heartland \u2014 Clich\u00e9d, toe-tapping thriller is lifted by strong performances",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-heartland-cliched-toe-tapping-thriller-is-lifted-by-strong-performances/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T16:30+02:00"
+    },
+    {
+      "headline": "Former Netball SA president Cecilia Molokwane suspended for five years",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-former-netball-sa-president-cecilia-molokwane-suspended-for-five-years/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T16:02+02:00"
+    },
+    {
+      "headline": "Three decades of tracking South Africa\u2019s drug use \u2014 and why the evidence matters",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-three-decades-of-tracking-south-africas-drug-use-and-why-the-evidence-matters/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-18T14:33+02:00"
     }
   ]
 }
