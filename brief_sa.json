@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T14:15:17.042176+02:00",
-  "sa_count": 538,
+  "generated_at": "2026-12-19T18:15:17.666246+02:00",
+  "sa_count": 536,
   "hero_headline": "Here are the best markets you can go to this festive season",
   "sa_top": [
     {
@@ -57,6 +57,16 @@
         "News24"
       ],
       "published_at": "2026-12-18T00:00:00+02:00"
+    },
+    {
+      "headline": "OPINION | Investment in a National Youth Service will unlock a triple benefit for South Africa",
+      "link": "https://www.timeslive.co.za/opinion/2026-12-19-opinion-investment-in-a-national-youth-service-will-unlock-a-triple-benefit-for-south-africa/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T17:30:28+02:00"
     },
     {
       "headline": "SAPS officer filmed smoking hookah in uniform faces disciplinary action",
@@ -139,36 +149,6 @@
       "published_at": "2026-12-19T07:19:38+02:00"
     },
     {
-      "headline": "\u2018Poisoned chalice\u2019: KZN business writes to Zuma, demands R60m for MKP elections work",
-      "link": "https://www.news24.com/politics/poisoned-chalice-kzn-business-writes-to-zuma-demands-r60m-for-mkp-elections-work-20261219/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-19T02:00:00Z"
-    },
-    {
-      "headline": "After 12 years, govt still can\u2019t get Sarah Baartman Centre right... or even spell her name",
-      "link": "https://www.news24.com/southafrica/news/after-12-years-govt-still-cant-get-sarah-baartman-centre-right-or-even-spell-her-name-20261219/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-19T02:00:00Z"
-    },
-    {
-      "headline": "\u2018Gates of hell are open\u2019: SA cyberattack crisis is just starting, says forensics expert",
-      "link": "https://www.news24.com/business/tech/gates-of-hell-are-open-sa-cyberattack-crisis-is-just-starting-says-forensics-expert-20261219/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-19T01:45:00Z"
-    },
-    {
       "headline": "Can AI hear Tuberculosis in a cough?",
       "link": "https://www.dailymaverick.co.za/article/2026-12-19-can-ai-hear-tuberculosis-in-a-cough/",
       "category": "tech",
@@ -187,6 +167,36 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-19T11:30+02:00"
+    },
+    {
+      "headline": "Arteta backs United to beat the drop ahead of Arsenal clash",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-19-arteta-backs-united-to-beat-the-drop-ahead-of-arsenal-clash/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T18:03:46+02:00"
+    },
+    {
+      "headline": "Chiefs\u2019 poor form continues as they draw against Gallants in Rustenburg",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-19-chiefs-poor-form-continues-as-they-draw-against-gallants-in-rustenburg/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T17:49:58+02:00"
+    },
+    {
+      "headline": "\u2018Robertson Express\u2019 Davids steals the show as red-hot Stormers put Lions to the sword",
+      "link": "https://www.news24.com/sport/live-urc-stormers-v-lions-20261219/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-19T13:30:03.31Z"
     },
     {
       "headline": "Rabada takes his first wicket, but England continue to dominate",
@@ -230,6 +240,36 @@
       "published_at": "2026-12-17T00:00:00+02:00"
     },
     {
+      "headline": "\u2018Poisoned chalice\u2019: KZN business writes to Zuma, demands R60m for MKP elections work",
+      "link": "https://www.news24.com/politics/poisoned-chalice-kzn-business-writes-to-zuma-demands-r60m-for-mkp-elections-work-20261219/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-19T02:00:00Z"
+    },
+    {
+      "headline": "After 12 years, govt still can\u2019t get Sarah Baartman Centre right... or even spell her name",
+      "link": "https://www.news24.com/southafrica/news/after-12-years-govt-still-cant-get-sarah-baartman-centre-right-or-even-spell-her-name-20261219/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-19T02:00:00Z"
+    },
+    {
+      "headline": "\u2018Gates of hell are open\u2019: SA cyberattack crisis is just starting, says forensics expert",
+      "link": "https://www.news24.com/business/tech/gates-of-hell-are-open-sa-cyberattack-crisis-is-just-starting-says-forensics-expert-20261219/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-19T01:45:00Z"
+    },
+    {
       "headline": "Parole \u2018not a right\u2019: Groenewald wants reform after attack on woman costs state R500 000",
       "link": "https://www.news24.com/southafrica/crime-and-courts/parole-not-a-right-groenewald-wants-reform-after-attack-on-woman-costs-state-r500-000-20261219/",
       "category": "crime",
@@ -270,6 +310,26 @@
       "published_at": "2026-12-19T00:00:00+02:00"
     },
     {
+      "headline": "Tim Chadwick | Happy holidays? Small oversights that can void an insurance claim",
+      "link": "https://www.news24.com/business/opinion/tim-chadwick-happy-holidays-small-oversights-that-can-void-an-insurance-claim-20261219/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-19T00:00:00+02:00"
+    },
+    {
+      "headline": "Chikunga praises landmark ConCourt ruling on consent in festive season GBVF message",
+      "link": "https://www.ewn.co.za/2026/12/19/chikunga-praises-landmark-concourt-ruling-on-consent-in-festive-season-gbvf-message",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-19T00:00:00+02:00"
+    },
+    {
       "headline": "Sindane brothers granted bail in R3.2m VAT fraud case",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-sindane-brothers-granted-bail-in-r32m-vat-fraud-case/",
       "category": "crime",
@@ -278,46 +338,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-18T18:17:51+02:00"
-    },
-    {
-      "headline": "Suspended intelligence watchdog boss challenges Ramaphosa\u2019s powers",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-suspended-intelligence-watchdog-boss-challenges-ramaphosas-powers/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T17:36:08+02:00"
-    },
-    {
-      "headline": "Beitbridge refugee reception office to accept applications from late January",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-beitbridge-refugee-reception-office-to-accept-applications-from-late-january/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T16:44:27+02:00"
-    },
-    {
-      "headline": "PSA warns Eskom tariff hikes will deepen workers\u2019 hardship",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-18-psa-warns-eskom-tariff-hikes-will-deepen-workers-hardship/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-18T16:19:57+02:00"
-    },
-    {
-      "headline": "ANALYSIS | Transnet\u2019s latest cyberattack highlights the limits of SA\u2019s preparedness",
-      "link": "https://www.news24.com/opinions/analysis/analysis-transnets-latest-cyberattack-highlights-the-limits-of-sas-preparedness-20261218/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "Fin24"
-      ],
-      "published_at": "2026-12-18T12:52:25.102Z"
     },
     {
       "headline": "Merry Slopmas: A banned robot puppy, dodgy reviews, and the AI tricks targeting SA shoppers",
@@ -420,6 +440,26 @@
       "published_at": "2026-12-19T00:00:00+02:00"
     },
     {
+      "headline": "ANC bars Free State mayors from hiring without deployment committee\u2019s approval",
+      "link": "https://www.news24.com/politics/anc-bars-free-state-mayors-from-hiring-without-deployment-committees-approval-20261219/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-19T00:00:00+02:00"
+    },
+    {
+      "headline": "And then we found love | I thought I\u2019d never see the tall, blond stranger again . . .",
+      "link": "https://www.news24.com/life/and-then-we-found-love-i-thought-id-never-see-the-tall-blond-stranger-again-20261219/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-19T00:00:00+02:00"
+    },
+    {
       "headline": "Joburg\u2019s cash buffer rises to nearly 14 days after R200m collection drive",
       "link": "https://www.dailymaverick.co.za/article/2026-12-18-joburgs-cash-buffer-rises-to-nearly-14-days-after-r200m-collection-drive/",
       "category": "news",
@@ -450,64 +490,24 @@
       "published_at": "2026-12-18T18:45+02:00"
     },
     {
-      "headline": "Karoo wire-car racers\u2019 homegrown ingenuity speeds all the way to the Emmys",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-karoo-wire-car-racers-homegrown-ingenuity-speeds-all-the-way-to-the-emmys/",
-      "category": "news",
+      "headline": "Nick Mallett | Some gremlins, but Boks should take glass-half-full perspective into 2027",
+      "link": "https://www.news24.com/sport/rugby/springboks/nick-mallett-some-gremlins-but-boks-should-take-glass-half-full-perspective-into-2027-20261219/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "News24"
       ],
-      "published_at": "2026-12-18T16:55+02:00"
+      "published_at": "2026-12-19T00:00:00+02:00"
     },
     {
-      "headline": "We opened the doors of learning, but we never settled the bill",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-18-we-opened-the-doors-of-learning-but-we-never-settled-the-bill/",
-      "category": "news",
+      "headline": "Just a bad day all round as Proteas left with mountain to climb",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-18-just-a-bad-day-all-round-as-proteas-left-with-mountain-to-climb/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-18T16:54+02:00"
-    },
-    {
-      "headline": "Farewell to a giant of SA letters and culture: Remembering Mongane Wally Serote",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-18-farewell-to-a-giant-of-sa-letters-and-culture-remembering-mongane-wally-serote/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T16:51+02:00"
-    },
-    {
-      "headline": "Heartland \u2014 Clich\u00e9d, toe-tapping thriller is lifted by strong performances",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-heartland-cliched-toe-tapping-thriller-is-lifted-by-strong-performances/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T16:30+02:00"
-    },
-    {
-      "headline": "Former Netball SA president Cecilia Molokwane suspended for five years",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-former-netball-sa-president-cecilia-molokwane-suspended-for-five-years/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T16:02+02:00"
-    },
-    {
-      "headline": "Three decades of tracking South Africa\u2019s drug use \u2014 and why the evidence matters",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-18-three-decades-of-tracking-south-africas-drug-use-and-why-the-evidence-matters/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-18T14:33+02:00"
+      "published_at": "2026-12-18T21:02:17+02:00"
     }
   ]
 }
