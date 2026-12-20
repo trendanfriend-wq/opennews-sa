@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-20T06:15:15.050752+02:00",
-  "sa_count": 549,
-  "hero_headline": "EDITORIAL |  A new year, a renewed hope for South Africa",
+  "generated_at": "2026-12-20T10:15:15.951615+02:00",
+  "sa_count": 548,
+  "hero_headline": "Stormers boss Dobson on four-try hero Davids: \u2018A work-in-progress, but he\u2019s special\u2019",
   "sa_top": [
+    {
+      "headline": "Stormers boss Dobson on four-try hero Davids: \u2018A work-in-progress, but he\u2019s special\u2019",
+      "link": "https://www.news24.com/sport/rugby/urc/stormers-boss-dobson-on-four-try-hero-davids-a-work-in-progress-but-hes-special-20261220/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-20T00:00:00+02:00"
+    },
     {
       "headline": "EDITORIAL |  A new year, a renewed hope for South Africa",
       "link": "https://www.timeslive.co.za/politics/2026-12-19-editorial-a-new-year-a-renewed-hope-for-south-africa/",
@@ -12,6 +23,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-20T05:34:28+02:00"
+    },
+    {
+      "headline": "LAST WORD | Shedding the masks we wear in a world obsessed with appearances",
+      "link": "https://www.timeslive.co.za/lifestyle/2026-12-20-last-word-shedding-the-masks-we-wear-in-a-world-obsessed-with-appearances/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-20T05:00:00+02:00"
     },
     {
       "headline": "In Sunday. | ActionSA gains as ANC halves, voters approve for now, and a divided wish list",
@@ -426,6 +447,26 @@
       "published_at": "2026-12-20T00:00:00+02:00"
     },
     {
+      "headline": "Anglo American blames El Ni\u00f1o for water pollution at its Chile mine",
+      "link": "https://www.news24.com/business/companies/anglo-american-blames-el-nino-for-water-pollution-at-its-chile-mine-20261220/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-20T00:00:00+02:00"
+    },
+    {
+      "headline": "Gakpo clinical for Liverpool, but Tottenham rue Solanke misses",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-20-gakpo-clinical-for-liverpool-but-tottenham-rue-solanke-misses/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-20T08:03:56+02:00"
+    },
+    {
       "headline": "SA boxers target more history in 2027",
       "link": "https://www.timeslive.co.za/sport/2026-12-19-boxing-wrap-sa-boxers-target-more-history-in-2027/",
       "category": "sport",
@@ -464,46 +505,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-19T23:23:09+02:00"
-    },
-    {
-      "headline": "Conrad will continue to support out-of-form Markram",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-19-conrad-will-continue-to-support-out-of-form-markram/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-19T21:10:14+02:00"
-    },
-    {
-      "headline": "Haaland helps Man City down Hull, Newcastle thrash 10-man Brentford",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-19-haaland-helps-man-city-down-hull-newcastle-thrash-10-man-brentford/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-19T20:20:17+02:00"
-    },
-    {
-      "headline": "Ackerman\u2019s stunning blitz gives SA the chance to dream of a miracle",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-19-ackermans-stunning-blitz-gives-sa-the-chance-to-dream-of-a-miracle/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-19T19:37:07+02:00"
-    },
-    {
-      "headline": "Davids dazzles with four-try performance as Stormers crush Lions",
-      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-19-davids-dazzles-with-four-try-performance-as-stormers-crush-lions/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-19T19:29:13+02:00"
     }
   ]
 }
