@@ -1,8 +1,41 @@
 {
-  "generated_at": "2026-12-20T14:15:15.888171+02:00",
-  "sa_count": 546,
-  "hero_headline": "Stormers boss Dobson on four-try hero Davids: \u2018A work-in-progress, but he\u2019s special\u2019",
+  "generated_at": "2026-12-20T18:15:35.658804+02:00",
+  "sa_count": 544,
+  "hero_headline": "Master\u2019s court official arrested over \u2018misappropriation\u2019 of community trust funds",
   "sa_top": [
+    {
+      "headline": "Master\u2019s court official arrested over \u2018misappropriation\u2019 of community trust funds",
+      "link": "https://www.timeslive.co.za/news/2026-12-20-masters-court-official-arrested-over-misappropriation-of-community-trust-funds/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-20T16:18:14+02:00"
+    },
+    {
+      "headline": "McGregor community rallies to rescue distressed bull trapped in dam",
+      "link": "https://www.news24.com/video/mcgregor-community-rallies-to-rescue-distressed-bull-trapped-in-dam-20261220/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Fin24",
+        "News24"
+      ],
+      "published_at": "2026-12-20T15:27:04Z"
+    },
+    {
+      "headline": "Sales head injury forces postponement of Stellies v Downs",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-20-sales-head-injury-forces-postponement-of-stellies-v-downs/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-20T17:31:45+02:00"
+    },
     {
       "headline": "Stormers boss Dobson on four-try hero Davids: \u2018A work-in-progress, but he\u2019s special\u2019",
       "link": "https://www.news24.com/sport/rugby/urc/stormers-boss-dobson-on-four-try-hero-davids-a-work-in-progress-but-hes-special-20261220/",
@@ -13,6 +46,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-20T00:00:00+02:00"
+    },
+    {
+      "headline": "Government cracks down on landlords who don\u2019t pay municipal bills",
+      "link": "https://www.news24.com/politics/government-cracks-down-on-landlords-who-dont-pay-municipal-bills-20261220/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-20T16:05:49.165Z"
     },
     {
       "headline": "Da Cruz says some Chiefs players are \u2018too comfortable\u2019",
@@ -43,46 +86,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-20T10:40:55+02:00"
-    },
-    {
-      "headline": "EDITORIAL |  A new year, a renewed hope for South Africa",
-      "link": "https://www.timeslive.co.za/politics/2026-12-19-editorial-a-new-year-a-renewed-hope-for-south-africa/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T05:34:28+02:00"
-    },
-    {
-      "headline": "LAST WORD | Shedding the masks we wear in a world obsessed with appearances",
-      "link": "https://www.timeslive.co.za/lifestyle/2026-12-20-last-word-shedding-the-masks-we-wear-in-a-world-obsessed-with-appearances/",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T05:00:00+02:00"
-    },
-    {
-      "headline": "In Sunday. | ActionSA gains as ANC halves, voters approve for now, and a divided wish list",
-      "link": "https://www.news24.com/southafrica/in-sunday-actionsa-gains-as-anc-halves-voters-approve-for-now-and-a-divided-wish-list-20261220/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-20T03:53:56.851Z"
-    },
-    {
-      "headline": "EXCLUSIVE | ActionSA biggest winner of election in Gauteng, ANC biggest loser \u2013 News24/SABI poll",
-      "link": "https://www.news24.com/politics/exclusive-actionsa-biggest-winner-of-election-in-gauteng-anc-biggest-loser-news24sabi-poll-20261220/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-20T02:45:00Z"
     },
     {
       "headline": "5 cops arrested in connection with alleged illegal Polokwane roadblock",
@@ -127,6 +130,26 @@
       "published_at": "2026-12-20T09:59+02:00"
     },
     {
+      "headline": "LIVE | EPL: Arsenal v Manchester United",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-epl-arsenal-v-manchester-united-20261220/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-20T16:02:25.297Z"
+    },
+    {
+      "headline": "Fortuin lacks support from Boxing SA for career-advancing fight in Dubai",
+      "link": "https://www.timeslive.co.za/sport/2026-12-20-fortuin-lacks-support-from-boxing-sa-for-career-advancing-fight-in-dubai/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-20T15:28:39+02:00"
+    },
+    {
       "headline": "\u2018Bulls were mentally more prepared than us\u2019: Pietersen on Sharks\u2019  defeat",
       "link": "https://www.timeslive.co.za/sport/rugby/2026-12-20-bulls-were-mentally-more-prepared-than-us-pietersen-on-sharks-defeat/",
       "category": "sport",
@@ -166,6 +189,46 @@
         "News24"
       ],
       "published_at": "2026-12-18T00:00:00+02:00"
+    },
+    {
+      "headline": "EDITORIAL |  A new year, a renewed hope for South Africa",
+      "link": "https://www.timeslive.co.za/politics/2026-12-19-editorial-a-new-year-a-renewed-hope-for-south-africa/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-20T05:34:28+02:00"
+    },
+    {
+      "headline": "LAST WORD | Shedding the masks we wear in a world obsessed with appearances",
+      "link": "https://www.timeslive.co.za/lifestyle/2026-12-20-last-word-shedding-the-masks-we-wear-in-a-world-obsessed-with-appearances/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-20T05:00:00+02:00"
+    },
+    {
+      "headline": "In Sunday. | ActionSA gains as ANC halves, voters approve for now, and a divided wish list",
+      "link": "https://www.news24.com/southafrica/in-sunday-actionsa-gains-as-anc-halves-voters-approve-for-now-and-a-divided-wish-list-20261220/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-20T03:53:56.851Z"
+    },
+    {
+      "headline": "EXCLUSIVE | ActionSA biggest winner of election in Gauteng, ANC biggest loser \u2013 News24/SABI poll",
+      "link": "https://www.news24.com/politics/exclusive-actionsa-biggest-winner-of-election-in-gauteng-anc-biggest-loser-news24sabi-poll-20261220/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-20T02:45:00Z"
     },
     {
       "headline": "Viral spiral: How the Madlanga commission launched careers",
@@ -441,66 +504,6 @@
       "headline": "Fred Khumalo | The pen, the trumpet, and the velvet glove: Why art remains our most potent weapon",
       "link": "https://www.news24.com/opinions/columnists/fred-khumalo-the-pen-the-trumpet-and-the-velvet-glove-why-art-remains-our-most-potent-weapon-20261220/",
       "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "Sea Point couple trapped at home by Airbnb owners\u2019 protection order",
-      "link": "https://www.news24.com/southafrica/news/sea-point-couple-trapped-at-home-by-airbnb-owners-protection-order-20261220/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "Christo de Wit | 2026 was the year of the stablecoin. What does 2027 hold for crypto?",
-      "link": "https://www.news24.com/business/opinion/christo-de-wit-2026-was-the-year-of-the-stablecoin-what-does-2027-hold-for-crypto-20261220/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "OPINION | Investment in a National Youth Service will unlock a triple benefit for South Africa",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-opinion-investment-in-a-national-youth-service-will-unlock-a-triple-benefit-for-south-africa/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-19T17:30:28+02:00"
-    },
-    {
-      "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
-      "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2027-01-03T00:00:00+02:00"
-    },
-    {
-      "headline": "Netball, Coalition Chaos, Remembering Mongane Serote",
-      "link": "https://www.dailymaverick.co.za/article/3001155-netball-coalition-chaos-remembering-mongane-serote",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-20T09:00+02:00"
-    },
-    {
-      "headline": "SA's name-change debate, cyberattacks every 90 minutes & Africa's first Edition hotel | UNREAD",
-      "link": "https://www.news24.com/video/sas-name-change-debate-cyberattacks-every-90-minutes-africas-first-edition-hotel-unread-20261220/",
-      "category": "tech",
       "community": false,
       "sources": [
         "News24"
