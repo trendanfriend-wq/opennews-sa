@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:15:35.658804+02:00",
+  "generated_at": "2026-12-20T22:15:17.335508+02:00",
   "sa_count": 544,
   "hero_headline": "Master\u2019s court official arrested over \u2018misappropriation\u2019 of community trust funds",
   "sa_top": [
@@ -37,15 +37,14 @@
       "published_at": "2026-12-20T17:31:45+02:00"
     },
     {
-      "headline": "Stormers boss Dobson on four-try hero Davids: \u2018A work-in-progress, but he\u2019s special\u2019",
-      "link": "https://www.news24.com/sport/rugby/urc/stormers-boss-dobson-on-four-try-hero-davids-a-work-in-progress-but-hes-special-20261220/",
-      "category": "sport",
+      "headline": "\u2018We want justice for Brent\u2019: Two women arrested after Germiston murder",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/we-want-justice-for-brent-two-women-arrested-after-germiston-murder-20261220/",
+      "category": "crime",
       "community": false,
       "sources": [
-        "News24",
-        "TimesLIVE"
+        "News24"
       ],
-      "published_at": "2026-12-20T00:00:00+02:00"
+      "published_at": "2026-12-20T19:52:04.248Z"
     },
     {
       "headline": "Government cracks down on landlords who don\u2019t pay municipal bills",
@@ -110,6 +109,66 @@
       "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
+      "headline": "\u2018Cocaine chicken\u2019 flies back into focus as Brazil traffickers try sending stash to SA",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-20-cocaine-chicken-flies-back-into-focus-as-brazil-traffickers-try-sending-stash-to-sa/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-20T20:27+02:00"
+    },
+    {
+      "headline": "Orange Level 5 warning issued for KZN after fierce storm hits eThekwini",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-20-orange-level-5-warning-issued-for-kzn-after-fierce-storm-hits-ethekwini/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-20T20:19+02:00"
+    },
+    {
+      "headline": "Pampered lottery staff score massages, smoothies and R1,800 T-shirts",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-20-pampered-lottery-staff-score-massages-smoothies-and-r1800-t-shirts/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-20T20:03+02:00"
+    },
+    {
+      "headline": "City of Joburg\u2019s crackdown on women traders highlights structural violence behind urban \u2018clean-ups\u2019",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-20-city-of-joburgs-crackdown-on-women-traders-highlights-structural-violence-behind-urban-clean-ups/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-20T19:27+02:00"
+    },
+    {
+      "headline": "From shadow banking to microlending \u2014 is SA ready for private credit?",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-20-from-shadow-banking-to-microlending-is-sa-ready-for-private-credit/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-20T19:05+02:00"
+    },
+    {
+      "headline": "Carbon done the hard way \u2014 how grasslands and soil can finance African conservation",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-20-carbon-done-the-hard-way-how-grasslands-and-soil-can-finance-african-conservation/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-20T18:40+02:00"
+    },
+    {
       "headline": "Lori Lake, the \u2018boundary worker\u2019 championing children\u2019s rights",
       "link": "https://www.dailymaverick.co.za/article/2026-12-20-lori-lake-the-boundary-worker-championing-childrens-rights/",
       "category": "news",
@@ -120,14 +179,24 @@
       "published_at": "2026-12-20T11:07+02:00"
     },
     {
-      "headline": "High price \u2014 Expedited gas industry at the expense of climate change",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-20-high-price-expedited-gas-industry-at-the-expense-of-climate-change/",
-      "category": "news",
+      "headline": "Pirates earn big three points in Cameroon to be right back on track for knockouts",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-20-pirates-earn-big-three-points-in-cameroon-to-be-right-back-on-track-for-knockouts/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-20T09:59+02:00"
+      "published_at": "2026-12-20T19:59:08+02:00"
+    },
+    {
+      "headline": "Bavuma demands Proteas self-reflect after horror start to series",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-20-bavuma-demands-proteas-self-reflect-after-horror-start-to-series/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-20T18:26:23+02:00"
     },
     {
       "headline": "LIVE | EPL: Arsenal v Manchester United",
@@ -168,16 +237,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-20T12:16:52+02:00"
-    },
-    {
-      "headline": "Gakpo clinical for Liverpool, but Tottenham rue Solanke misses",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-20-gakpo-clinical-for-liverpool-but-tottenham-rue-solanke-misses/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T08:03:56+02:00"
     },
     {
       "headline": "Inside Cape Town\u2019s most divisive new hotel",
@@ -447,66 +506,6 @@
       "community": false,
       "sources": [
         "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "Bruising lottery litigation looms in new year",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-19-bruising-lottery-litigation-looms-in-new-year/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "BARNEY MTHOMBOTHI | An artist, a rebel and a unique talent, Wally Serote was fearless",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-barney-mthombothi-an-artist-a-rebel-and-a-unique-talent-wally-serote-was-fearless/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "WILLIAM GUMEDE | The GNU must shape a new, pragmatic foreign policy",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-william-gumede-the-gnu-must-shape-a-new-pragmatic-foreign-policy/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "RONALD LAMOLA | Despite Miami, SA\u2019s G20 agenda has staying power",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-ronald-lamola-despite-miami-sas-g20-agenda-has-staying-power/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "LAWSON NAIDOO | 2027 will be a defining year for SA\u2019s constitutional democracy",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-lawson-naidoo-2027-will-be-a-defining-year-for-sas-constitutional-democracy/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "Fred Khumalo | The pen, the trumpet, and the velvet glove: Why art remains our most potent weapon",
-      "link": "https://www.news24.com/opinions/columnists/fred-khumalo-the-pen-the-trumpet-and-the-velvet-glove-why-art-remains-our-most-potent-weapon-20261220/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
       ],
       "published_at": "2026-12-20T00:00:00+02:00"
     }
