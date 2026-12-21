@@ -1,41 +1,8 @@
 {
-  "generated_at": "2026-12-20T22:15:17.335508+02:00",
-  "sa_count": 544,
-  "hero_headline": "Master\u2019s court official arrested over \u2018misappropriation\u2019 of community trust funds",
+  "generated_at": "2026-12-21T02:15:15.644510+02:00",
+  "sa_count": 540,
+  "hero_headline": "\u2018We want justice for Brent\u2019: Two women arrested after Germiston murder",
   "sa_top": [
-    {
-      "headline": "Master\u2019s court official arrested over \u2018misappropriation\u2019 of community trust funds",
-      "link": "https://www.timeslive.co.za/news/2026-12-20-masters-court-official-arrested-over-misappropriation-of-community-trust-funds/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-20T16:18:14+02:00"
-    },
-    {
-      "headline": "McGregor community rallies to rescue distressed bull trapped in dam",
-      "link": "https://www.news24.com/video/mcgregor-community-rallies-to-rescue-distressed-bull-trapped-in-dam-20261220/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Fin24",
-        "News24"
-      ],
-      "published_at": "2026-12-20T15:27:04Z"
-    },
-    {
-      "headline": "Sales head injury forces postponement of Stellies v Downs",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-20-sales-head-injury-forces-postponement-of-stellies-v-downs/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-20T17:31:45+02:00"
-    },
     {
       "headline": "\u2018We want justice for Brent\u2019: Two women arrested after Germiston murder",
       "link": "https://www.news24.com/southafrica/crime-and-courts/we-want-justice-for-brent-two-women-arrested-after-germiston-murder-20261220/",
@@ -45,6 +12,16 @@
         "News24"
       ],
       "published_at": "2026-12-20T19:52:04.248Z"
+    },
+    {
+      "headline": "Master\u2019s court official arrested over \u2018misappropriation\u2019 of community trust funds",
+      "link": "https://www.timeslive.co.za/news/2026-12-20-masters-court-official-arrested-over-misappropriation-of-community-trust-funds/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-20T16:18:14+02:00"
     },
     {
       "headline": "Government cracks down on landlords who don\u2019t pay municipal bills",
@@ -57,56 +34,14 @@
       "published_at": "2026-12-20T16:05:49.165Z"
     },
     {
-      "headline": "Da Cruz says some Chiefs players are \u2018too comfortable\u2019",
-      "link": "https://www.timeslive.co.za/sport/2026-12-20-da-cruz-says-some-chiefs-players-are-too-comfortable/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T13:42:29+02:00"
-    },
-    {
-      "headline": "Storms cause floods in eThekwini and damage homes, roads and power lines",
-      "link": "https://www.timeslive.co.za/news/2026-12-20-storms-cause-floods-in-ethekwini-and-damage-homes-roads-and-power-lines/",
+      "headline": "McGregor community rallies to rescue distressed bull trapped in dam",
+      "link": "https://www.news24.com/video/mcgregor-community-rallies-to-rescue-distressed-bull-trapped-in-dam-20261220/",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Fin24"
       ],
-      "published_at": "2026-12-20T12:29:47+02:00"
-    },
-    {
-      "headline": "One killed in Alexandra fire, several shacks destroyed in a separate incident",
-      "link": "https://www.timeslive.co.za/news/2026-12-20-one-killed-in-alexandra-fire-several-shacks-destroyed-in-a-separate-incident/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T10:40:55+02:00"
-    },
-    {
-      "headline": "5 cops arrested in connection with alleged illegal Polokwane roadblock",
-      "link": "https://www.ewn.co.za/2026/12/18/5-cops-arrested-in-connection-with-alleged-illegal-polokwane-roadblock",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "Court expected to deliver judgment on Nkosi\u2019s latest bail bid",
-      "link": "https://www.ewn.co.za/2026/12/18/court-expected-to-deliver-judgment-on-nkosi-s-latest-bail-bid",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
+      "published_at": "2026-12-20T15:27:04Z"
     },
     {
       "headline": "\u2018Cocaine chicken\u2019 flies back into focus as Brazil traffickers try sending stash to SA",
@@ -169,16 +104,6 @@
       "published_at": "2026-12-20T18:40+02:00"
     },
     {
-      "headline": "Lori Lake, the \u2018boundary worker\u2019 championing children\u2019s rights",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-20-lori-lake-the-boundary-worker-championing-childrens-rights/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-20T11:07+02:00"
-    },
-    {
       "headline": "Pirates earn big three points in Cameroon to be right back on track for knockouts",
       "link": "https://www.timeslive.co.za/sport/soccer/2026-12-20-pirates-earn-big-three-points-in-cameroon-to-be-right-back-on-track-for-knockouts/",
       "category": "sport",
@@ -199,14 +124,14 @@
       "published_at": "2026-12-20T18:26:23+02:00"
     },
     {
-      "headline": "LIVE | EPL: Arsenal v Manchester United",
-      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-epl-arsenal-v-manchester-united-20261220/",
+      "headline": "Sales head injury forces postponement of Stellies v Downs",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-20-sales-head-injury-forces-postponement-of-stellies-v-downs/",
       "category": "sport",
       "community": false,
       "sources": [
-        "News24"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-20T16:02:25.297Z"
+      "published_at": "2026-12-20T17:31:45+02:00"
     },
     {
       "headline": "Fortuin lacks support from Boxing SA for career-advancing fight in Dubai",
@@ -219,35 +144,34 @@
       "published_at": "2026-12-20T15:28:39+02:00"
     },
     {
-      "headline": "\u2018Bulls were mentally more prepared than us\u2019: Pietersen on Sharks\u2019  defeat",
-      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-20-bulls-were-mentally-more-prepared-than-us-pietersen-on-sharks-defeat/",
-      "category": "sport",
+      "headline": "Da Cruz says some Chiefs players are \u2018too comfortable\u2019",
+      "link": "https://www.timeslive.co.za/sport/2026-12-20-da-cruz-says-some-chiefs-players-are-too-comfortable/",
+      "category": "politics",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-20T14:09:59+02:00"
+      "published_at": "2026-12-20T13:42:29+02:00"
     },
     {
-      "headline": "Baker breaks through to diminish Proteas\u2019 hopes of a miracle",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-20-baker-breaks-through-to-diminish-proteas-hopes-of-a-miracle/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T12:16:52+02:00"
-    },
-    {
-      "headline": "Inside Cape Town\u2019s most divisive new hotel",
-      "link": "https://athlonenews.co.za/entertainment/2026-12-14-more-than-just-a-match-inside-cape-town-s-all-in-one-padel-5-a-side-football-and-cafe-hub/",
+      "headline": "Storms cause floods in eThekwini and damage homes, roads and power lines",
+      "link": "https://www.timeslive.co.za/news/2026-12-20-storms-cause-floods-in-ethekwini-and-damage-homes-roads-and-power-lines/",
       "category": "news",
       "community": false,
       "sources": [
-        "Athlone News",
-        "News24"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-18T00:00:00+02:00"
+      "published_at": "2026-12-20T12:29:47+02:00"
+    },
+    {
+      "headline": "One killed in Alexandra fire, several shacks destroyed in a separate incident",
+      "link": "https://www.timeslive.co.za/news/2026-12-20-one-killed-in-alexandra-fire-several-shacks-destroyed-in-a-separate-incident/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-20T10:40:55+02:00"
     },
     {
       "headline": "EDITORIAL |  A new year, a renewed hope for South Africa",
@@ -290,224 +214,299 @@
       "published_at": "2026-12-20T02:45:00Z"
     },
     {
-      "headline": "Viral spiral: How the Madlanga commission launched careers",
-      "link": "https://www.timeslive.co.za/news/2026-12-19-viral-spiral-how-the-madlanga-commission-launched-careers/",
+      "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
+      "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-03T00:00:00+02:00"
+    },
+    {
+      "headline": "Empty plates and unspent millions \u2014 Eastern Cape\u2019s ECD stalled nutrition pilot",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-20-empty-plates-and-unspent-millions-eastern-capes-ecd-stalled-nutrition-pilot/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-20T20:14+02:00"
+    },
+    {
+      "headline": "Dominant England are deserved winners, but Proteas have been here before",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-20-dominant-england-are-deserved-winners-but-proteas-have-been-here-before/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-20T18:46+02:00"
+    },
+    {
+      "headline": "Lori Lake, the \u2018boundary worker\u2019 championing children\u2019s rights",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-20-lori-lake-the-boundary-worker-championing-childrens-rights/",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-20T00:00:00+02:00"
+      "published_at": "2026-12-20T11:07+02:00"
     },
     {
-      "headline": "Newly minted mayors keen to shine on the socials",
-      "link": "https://www.timeslive.co.za/politics/2026-12-19-newly-minted-mayors-keen-to-shine-on-the-socials/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "The five \u2018fixers\u2019 you didn\u2019t know about before the Madlanga commission",
-      "link": "https://www.timeslive.co.za/news/2026-12-19-the-five-fixers-you-didnt-know-about-before-the-madlanga-commission/",
+      "headline": "High price \u2014 Expedited gas industry at the expense of climate change",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-20-high-price-expedited-gas-industry-at-the-expense-of-climate-change/",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-20T00:00:00+02:00"
+      "published_at": "2026-12-20T09:59+02:00"
     },
     {
-      "headline": "LETTERS | A disgusting fuel rewards decision by Discovery",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-letters-a-disgusting-fuel-rewards-decision-by-discovery/",
+      "headline": "\u2018Bulls were mentally more prepared than us\u2019: Pietersen on Sharks\u2019  defeat",
+      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-20-bulls-were-mentally-more-prepared-than-us-pietersen-on-sharks-defeat/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-20T14:09:59+02:00"
+    },
+    {
+      "headline": "Baker breaks through to diminish Proteas\u2019 hopes of a miracle",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-20-baker-breaks-through-to-diminish-proteas-hopes-of-a-miracle/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-20T12:16:52+02:00"
+    },
+    {
+      "headline": "Gakpo clinical for Liverpool, but Tottenham rue Solanke misses",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-20-gakpo-clinical-for-liverpool-but-tottenham-rue-solanke-misses/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-20T08:03:56+02:00"
+    },
+    {
+      "headline": "Netball, Coalition Chaos, Remembering Mongane Serote",
+      "link": "https://www.dailymaverick.co.za/article/3001155-netball-coalition-chaos-remembering-mongane-serote",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-20T09:00+02:00"
+    },
+    {
+      "headline": "Dirco is looking into who leaked Roelf Meyer\u2019s US trade note, says Dangor",
+      "link": "https://www.news24.com/politics/dirco-is-looking-into-who-leaked-roelf-meyers-us-trade-note-says-dangor-20261219/",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "News24"
       ],
-      "published_at": "2026-12-20T00:00:00+02:00"
+      "published_at": "2026-12-19T09:50:06.779Z"
     },
     {
-      "headline": "WANDILE SIHLOBO | South African farm exports rise despite global uncertainty",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-wandile-sihlobo-south-african-farm-exports-rise-despite-global-uncertainty/",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "The year ANC regional bosses lost their grip",
-      "link": "https://www.timeslive.co.za/politics/2026-12-19-local-polls-the-year-anc-regional-bosses-lost-their-grip/",
+      "headline": "\u2018Poisoned chalice\u2019: KZN business writes to Zuma, demands R60m for MKP elections work",
+      "link": "https://www.news24.com/politics/poisoned-chalice-kzn-business-writes-to-zuma-demands-r60m-for-mkp-elections-work-20261219/",
       "category": "politics",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "News24"
       ],
-      "published_at": "2026-12-20T00:00:00+02:00"
+      "published_at": "2026-12-19T02:00:00Z"
     },
     {
-      "headline": "Q&A with Dullah Omar Institute\u2019s Jean Redpath on Cachalia\u2019s FBI idea",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-qa-with-dullah-omar-institutes-jean-redpath-on-cachalias-fbi-idea/",
+      "headline": "After 12 years, govt still can\u2019t get Sarah Baartman Centre right... or even spell her name",
+      "link": "https://www.news24.com/southafrica/news/after-12-years-govt-still-cant-get-sarah-baartman-centre-right-or-even-spell-her-name-20261219/",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "News24"
       ],
-      "published_at": "2026-12-20T00:00:00+02:00"
+      "published_at": "2026-12-19T02:00:00Z"
     },
     {
-      "headline": "MK Party revolving door hits warp speed",
-      "link": "https://www.timeslive.co.za/politics/2026-12-19-mk-party-revolving-door-hits-warp-speed/",
-      "category": "politics",
+      "headline": "Voters want jobs in Ekurhuleni, water in Joburg, graft gone in Tshwane \u2013 News24/SABI poll",
+      "link": "https://www.news24.com/politics/voters-want-jobs-in-ekurhuleni-water-in-joburg-graft-gone-in-tshwane-news24sabi-poll-20261220/",
+      "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "News24"
       ],
       "published_at": "2026-12-20T00:00:00+02:00"
     },
     {
-      "headline": "MANDLA RADEBE | South Africa\u2019s unity tested by rising ethnic politics",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-mandla-radebe-south-africas-unity-tested-by-rising-ethnic-politics/",
-      "category": "politics",
+      "headline": "Medicine crisis: Care facility residents mutilate themselves as psychiatric drugs run out",
+      "link": "https://www.news24.com/southafrica/news/medicine-crisis-care-facility-residents-mutilate-themselves-as-psychiatric-drugs-run-out-20261220/",
+      "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "News24"
       ],
       "published_at": "2026-12-20T00:00:00+02:00"
     },
     {
-      "headline": "Frozen pizza maker looks beyond just the pizza box",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-19-frozen-pizza-maker-looks-beyond-just-the-pizza-box/",
+      "headline": "Lisa\u2019s dream becomes 24 Heaven: Sister launches app and charity after Danny K\u2019s wife\u2019s death",
+      "link": "https://www.news24.com/southafrica/lisas-dream-becomes-24-heaven-sister-launches-app-and-charity-after-danny-ks-wifes-death-20261220/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-20T00:00:00+02:00"
+    },
+    {
+      "headline": "Free State liquor board accused of \u2018milking\u2019 entity through short meetings and long claims",
+      "link": "https://www.news24.com/politics/free-state-liquor-board-accused-of-milking-entity-through-short-meetings-and-long-claims-20261220/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-20T00:00:00+02:00"
+    },
+    {
+      "headline": "Afrikaner refugee allegedly dodges US child abuse material trial, flees to Kokstad",
+      "link": "https://www.news24.com/southafrica/news/afrikaner-refugee-allegedly-dodges-us-child-abuse-material-trial-flees-to-kokstad-20261220/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-20T00:00:00+02:00"
+    },
+    {
+      "headline": "5 cops arrested in connection with alleged illegal Polokwane roadblock",
+      "link": "https://www.ewn.co.za/2026/12/18/5-cops-arrested-in-connection-with-alleged-illegal-polokwane-roadblock",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-18T00:00:00+02:00"
+    },
+    {
+      "headline": "Court expected to deliver judgment on Nkosi\u2019s latest bail bid",
+      "link": "https://www.ewn.co.za/2026/12/18/court-expected-to-deliver-judgment-on-nkosi-s-latest-bail-bid",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-18T00:00:00+02:00"
+    },
+    {
+      "headline": "Sundowns bank on Williams\u2019 heroics in pursuit of PSG upset in Intercontinental Cup final",
+      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
       "category": "business",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "EWN",
+        "News24"
       ],
-      "published_at": "2026-12-20T00:00:00+02:00"
+      "published_at": "2026-12-16T00:00:00+02:00"
     },
     {
-      "headline": "Mampara of the Year: Fadiel Adams",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-mampara-of-the-year-fadiel-adams/",
+      "headline": "ConCourt rules SA\u2019s rape law unconstitutional over consent loophole",
+      "link": "https://www.ewn.co.za/2026/12/15/concourt-declares-subjective-consent-loophole-in-sas-rape-laws-unconstitutional",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-15T09:29:39.658Z"
+    },
+    {
+      "headline": "US trade tensions casts shadow over G20 Summit",
+      "link": "https://www.ewn.co.za/2026/12/15/us-trade-tensions-casts-shadow-over-g20-summit",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "EWN",
+        "News24"
       ],
-      "published_at": "2026-12-20T00:00:00+02:00"
+      "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
-      "headline": "Renewables offer strong value for VC firms eyeing India",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-19-renewables-offer-strong-value-for-vc-firms-eyeing-india/",
-      "category": "business",
+      "headline": "New kid Wyngaard: How quick whisperer Barnes turned Strand youngster into Proteas weapon",
+      "link": "https://www.news24.com/sport/cricket/proteas/new-kid-wyngaard-how-speed-whisperer-barnes-turned-strand-youngster-into-proteas-weapon-20261220/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "News24"
       ],
       "published_at": "2026-12-20T00:00:00+02:00"
     },
     {
-      "headline": "PETER BRUCE | Hold on to your hats for 2027",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-peter-bruce-hold-on-to-your-hats-for-2027/",
+      "headline": "ANALYSIS | The cover drive taketh more than it giveth, but Makram\u2019s not going anywhere",
+      "link": "https://www.news24.com/sport/cricket/proteas/analysis-the-cover-drive-taketh-more-than-it-giveth-but-makrams-not-going-anywhere-20261220/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-20T00:00:00+02:00"
+    },
+    {
+      "headline": "Parole \u2018not a right\u2019: Groenewald wants reform after attack on woman costs state R500 000",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/parole-not-a-right-groenewald-wants-reform-after-attack-on-woman-costs-state-r500-000-20261219/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-19T00:00:00+02:00"
+    },
+    {
+      "headline": "Suspect in custody after man shot dead at Pretoria shopping mall",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/suspect-in-custody-after-man-shot-dead-at-pretoria-shopping-mall-20261219/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-19T00:00:00+02:00"
+    },
+    {
+      "headline": "Magistrate denies bail to accused in Dani\u00ebl Stevens murder",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/magistrate-denies-bail-to-accused-in-daniel-stevens-murder-20261218/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-18T11:39:51.114Z"
+    },
+    {
+      "headline": "IEC\u2019s \u2018submit as final\u2019 button was never law, ConCourt rules",
+      "link": "https://www.news24.com/politics/iecs-submit-as-final-button-was-never-law-concourt-rules-20261218/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-18T10:57:52.453Z"
+    },
+    {
+      "headline": "FRIDAY BRIEFING | Too hot to handle? Why Earth\u2019s first grim climate marker demands more than a shrug",
+      "link": "https://www.news24.com/opinions/friday-briefing-too-hot-to-handle-why-earths-first-grim-climate-marker-demands-more-than-a-shrug-20261218/",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "News24"
       ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "Clock it: SA\u2019s 2026 from AKA to Zille",
-      "link": "https://www.timeslive.co.za/news/2026-12-19-clock-it-sas-2026-from-aka-to-zille/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "A-LISTERS | Round-up of the year: hotshots, highlights and an AI low note",
-      "link": "https://www.timeslive.co.za/lifestyle/2026-12-19-a-listers-round-up-of-the-year-hotshots-highlights-and-an-ai-low-note/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "Holding the line in a year of turmoil",
-      "link": "https://www.timeslive.co.za/politics/2026-12-19-holding-the-line-in-a-year-of-turmoil/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "MANDLA LANGA | Carving a nation out of unyielding stone",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-mandla-langa-carving-a-nation-out-of-unyielding-stone/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "MCEBISI JONAS | The desperate need for a responsive politics",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-mcebisi-jonas-the-desperate-need-for-a-responsive-politics/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "EXTRACT | There are more devils out there",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-extract-there-are-more-devils-out-there/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "MAKHUDU SEFARA | The bitter d\u00e9j\u00e0 vu scandal sauce that Ramaphosa is eating with his turkey",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-makhudu-sefara-the-bitter-deja-vu-scandal-sauce-that-ramaphosa-is-eating-with-his-turkey/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "EDITORIAL | A year to turn promise into progress",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-19-editorial-a-year-to-turn-promise-into-progress/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "Young Africans want skills abroad, but see future at home",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-19-young-africans-want-skills-abroad-but-see-future-at-home/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
+      "published_at": "2026-12-18T02:14:54.59Z"
     }
   ]
 }
