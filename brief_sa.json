@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:44:24.062784+02:00",
+  "generated_at": "2026-12-21T10:00:46.855965+02:00",
   "sa_count": 546,
   "hero_headline": "Spar breaks down R19m golden handshake paid to former CEO Angelo Swartz",
   "sa_top": [
@@ -454,16 +454,6 @@
       "published_at": "2026-12-20T11:07+02:00"
     },
     {
-      "headline": "High price \u2014 Expedited gas industry at the expense of climate change",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-20-high-price-expedited-gas-industry-at-the-expense-of-climate-change/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-20T09:59+02:00"
-    },
-    {
       "headline": "Pirates earn big three points in Cameroon to be right back on track for knockouts",
       "link": "https://www.timeslive.co.za/sport/soccer/2026-12-20-pirates-earn-big-three-points-in-cameroon-to-be-right-back-on-track-for-knockouts/",
       "category": "sport",
@@ -502,6 +492,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-20T15:28:39+02:00"
+    },
+    {
+      "headline": "\u2018Bulls were mentally more prepared than us\u2019: Pietersen on Sharks\u2019  defeat",
+      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-20-bulls-were-mentally-more-prepared-than-us-pietersen-on-sharks-defeat/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-20T14:09:59+02:00"
     }
   ]
 }
