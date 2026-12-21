@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T14:15:15.999392+02:00",
-  "sa_count": 541,
+  "generated_at": "2026-12-21T18:15:15.782518+02:00",
+  "sa_count": 552,
   "hero_headline": "Brown Mogotsi\u2019s R10 000 bail bid hangs in balance as court reserves judgment",
   "sa_top": [
     {
@@ -25,6 +25,106 @@
         "News24"
       ],
       "published_at": "2026-12-21T10:04:33+02:00"
+    },
+    {
+      "headline": "\u2018South Africa, you owe me nothing\u2019: Brandy pens emotional tribute to fans after tour",
+      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-21-south-africa-you-owe-me-nothing-brandy-pens-emotional-tribute-to-fans-after-tour/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T17:07:22+02:00"
+    },
+    {
+      "headline": "Eight days without power: Joburg residents face bleak festive season",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-eight-days-without-power-joburg-residents-face-bleak-festive-season/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T17:04:11+02:00"
+    },
+    {
+      "headline": "More South Africans getting divorced as fewer tie the knot",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-more-south-africans-getting-divorced-as-fewer-tie-the-knot/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T16:54:27+02:00"
+    },
+    {
+      "headline": "MK Party moves to lodge Phala Phala appeal papers in high court",
+      "link": "https://www.timeslive.co.za/politics/2026-12-21-mk-party-moves-to-lodge-phala-phala-appeal-papers-in-high-court/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T15:57:14+02:00"
+    },
+    {
+      "headline": "Meta\u2019s $16.8bn settlement spurs scramble to ensure money helps US teens",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-21-metas-168bn-settlement-spurs-scramble-to-ensure-money-helps-us-teens/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T15:46:07+02:00"
+    },
+    {
+      "headline": "Tinkled pink: Rare rosy elephant calf spotted in Kruger on Reconciliation Day",
+      "link": "https://www.news24.com/southafrica/news/tinkled-pink-rare-rosy-elephant-calf-spotted-in-kruger-on-reconciliation-day-20261221/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-21T15:36:31.197Z"
+    },
+    {
+      "headline": "Sun International breaks silence on CEO\u2019s sudden exit",
+      "link": "https://www.news24.com/business/companies/sun-international-breaks-silence-on-ceos-sudden-exit-20261222/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-21T15:33:34.198Z"
+    },
+    {
+      "headline": "No quick fix for Cape Flats gang violence as Cachalia says FBI-style Hawks will take time",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/no-quick-fix-for-cape-flats-gang-violence-as-cachalia-says-fbi-style-hawks-will-take-time-20261221/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-21T15:22:04.617Z"
+    },
+    {
+      "headline": "WATCH | Mining boss \u2018MySol\u2019 gives staff 7x salary bonus at year-end function, reveals cleaners earn R15k",
+      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-21-watch-mining-boss-mysol-gives-staff-7x-salary-bonus-at-year-end-function-reveals-cleaners-earn-r15k/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T15:11:21+02:00"
+    },
+    {
+      "headline": "Police shut down more than 1,000 illegal shebeens across the country",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-police-shut-down-more-than-1000-illegal-shebeens-across-the-country/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T14:29:20+02:00"
     },
     {
       "headline": "No memorial service for Msawawa due to festive season, says family",
@@ -217,14 +317,24 @@
       "published_at": "2026-12-21T07:50:47+02:00"
     },
     {
-      "headline": "Break-ups, divorce and the battle over money",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-break-ups-divorce-and-the-battle-over-money/",
-      "category": "business",
+      "headline": "AI smart glasses hit SA as Meta faces price, patchy connectivity and privacy problems",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-21-ai-smart-glasses-hit-sa-as-meta-faces-price-patchy-connectivity-and-privacy-problems/",
+      "category": "tech",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-21T05:00:00+02:00"
+      "published_at": "2026-12-21T16:41+02:00"
+    },
+    {
+      "headline": "An accidental discovery 50 years ago showed we don\u2019t just hear with our ears",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-21-an-accidental-discovery-50-years-ago-showed-we-dont-just-hear-with-our-ears/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-21T16:30+02:00"
     },
     {
       "headline": "The dead are not a footnote \u2014 a community\u2019s fight over graves and permits",
@@ -277,6 +387,16 @@
       "published_at": "2026-12-21T06:52+02:00"
     },
     {
+      "headline": "\u2018Lets speak again after the next Test,\u2019 says Ackerman",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-21-lets-speak-again-after-the-next-test-says-ackerman/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T16:29:53+02:00"
+    },
+    {
       "headline": "After another slow start to a series, Proteas must show resilience \u2014 again",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-21-after-another-slow-start-to-a-series-proteas-must-show-resilience-again/",
       "category": "sport",
@@ -327,6 +447,16 @@
       "published_at": "2026-12-21T07:37:27.45Z"
     },
     {
+      "headline": "Break-ups, divorce and the battle over money",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-break-ups-divorce-and-the-battle-over-money/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T05:00:00+02:00"
+    },
+    {
       "headline": "Max du Preez | Why the world finds it so easy to snub South Africa",
       "link": "https://www.news24.com/opinions/columnists/max-du-preez-why-the-world-finds-it-so-easy-to-snub-south-africa-20261221/",
       "category": "world",
@@ -367,144 +497,14 @@
       "published_at": "2026-12-21T00:00:00+02:00"
     },
     {
-      "headline": "AI-powered hacking kits supercharge cyber criminals",
-      "link": "https://www.ewn.co.za/2026/12/21/ai-powered-hacking-kits-supercharge-cyber-criminals",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-21T00:00:00+02:00"
-    },
-    {
-      "headline": "R36 near Tzaneen closed after serious bus and truck collision",
-      "link": "https://www.ewn.co.za/2026/12/21/r36-near-tzaneen-closed-after-serious-bus-and-truck-collision",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-21T00:00:00+02:00"
-    },
-    {
-      "headline": "Festive traffic surge strains Lebombo and Beitbridge borders",
-      "link": "https://www.ewn.co.za/2026/12/21/festive-traffic-surge-strains-lebombo-and-beitbridge-borders",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-21T00:00:00+02:00"
-    },
-    {
-      "headline": "Man (32) nabbed in connection with cable theft worth R35k",
-      "link": "https://www.ewn.co.za/2026/12/21/man-32-nabbed-in-connection-with-cable-theft-worth-r35k",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-21T00:00:00+02:00"
-    },
-    {
-      "headline": "Five months on, two victims in Ekurhuleni killings remain unidentified",
-      "link": "https://www.ewn.co.za/2026/12/21/five-months-on-two-victims-in-ekurhuleni-killings-remain-unidentified",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-21T00:00:00+02:00"
-    },
-    {
-      "headline": "Eskom hits highest festive season energy availability factor",
-      "link": "https://www.ewn.co.za/2026/12/21/eskom-hits-highest-festive-season-energy-availability-factor",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-21T00:00:00+02:00"
-    },
-    {
-      "headline": "OPINION | Minister Manamela, who budgets for a NSFAS shortfall?",
-      "link": "https://www.news24.com/opinions/columnists/opinion-minister-manamela-who-budgets-for-a-nsfas-shortfall-20261221/",
-      "category": "politics",
+      "headline": "WeBuyCars investment case upended by Chinese vehicle boom \u2013 but that may change",
+      "link": "https://www.news24.com/business/investing/webuycars-investment-case-upended-by-chinese-vehicle-boom-but-that-may-change-20261221/",
+      "category": "business",
       "community": false,
       "sources": [
         "News24"
       ],
       "published_at": "2026-12-21T00:00:00+02:00"
-    },
-    {
-      "headline": "'Please don't post pictures of my kids': Navigating difficulty family boundaries this festive season",
-      "link": "https://www.ewn.co.za/2026/12/21/please-dont-post-pictures-of-my-kids-navigating-difficuly-family-boundaries-this-festive-season",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-21T00:00:00+02:00"
-    },
-    {
-      "headline": "14 people die in horrific crash near Tzaneen",
-      "link": "https://www.ewn.co.za/2026/12/21/14-people-die-in-horrific-crash-near-tzaneen",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-21T00:00:00+02:00"
-    },
-    {
-      "headline": "Master\u2019s court official arrested over \u2018misappropriation\u2019 of community trust funds",
-      "link": "https://www.timeslive.co.za/news/2026-12-20-masters-court-official-arrested-over-misappropriation-of-community-trust-funds/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T16:18:14+02:00"
-    },
-    {
-      "headline": "Government cracks down on landlords who don\u2019t pay municipal bills",
-      "link": "https://www.news24.com/politics/government-cracks-down-on-landlords-who-dont-pay-municipal-bills-20261220/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-20T16:05:49.165Z"
-    },
-    {
-      "headline": "McGregor community rallies to rescue distressed bull trapped in dam",
-      "link": "https://www.news24.com/video/mcgregor-community-rallies-to-rescue-distressed-bull-trapped-in-dam-20261220/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Fin24"
-      ],
-      "published_at": "2026-12-20T15:27:04Z"
-    },
-    {
-      "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
-      "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2027-01-03T00:00:00+02:00"
-    },
-    {
-      "headline": "Dominant England are deserved winners, but Proteas have been here before",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-21-dominant-england-are-deserved-winners-but-proteas-have-been-here-before/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-21T10:53+02:00"
     }
   ]
 }
