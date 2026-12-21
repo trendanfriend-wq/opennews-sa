@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-21T18:15:15.782518+02:00",
-  "sa_count": 552,
-  "hero_headline": "Brown Mogotsi\u2019s R10 000 bail bid hangs in balance as court reserves judgment",
+  "generated_at": "2026-12-21T22:15:19.081820+02:00",
+  "sa_count": 550,
+  "hero_headline": "Mabuyane reshuffles Eastern Cape cabinet as ANC acknowledges service delivery failures",
   "sa_top": [
+    {
+      "headline": "Mabuyane reshuffles Eastern Cape cabinet as ANC acknowledges service delivery failures",
+      "link": "https://www.ewn.co.za/2026/12/21/mabuyane-shakes-up-eastern-cape-cabinet-to-tackle-persistent-service-delivery-woes",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-21T20:30:15+02:00"
+    },
     {
       "headline": "Brown Mogotsi\u2019s R10 000 bail bid hangs in balance as court reserves judgment",
       "link": "https://www.ewn.co.za/2026/12/18/court-expected-to-deliver-judgment-on-nkosi-s-latest-bail-bid",
@@ -16,6 +28,17 @@
       "published_at": "2026-12-21T10:46:10.002Z"
     },
     {
+      "headline": "Mogalakwena manager gets R500,000 bail in R71m probe",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-mogalakwena-manager-gets-r500000-bail-in-r71m-probe/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-21T20:31:54+02:00"
+    },
+    {
       "headline": "Four dead, more than 30 injured in N1 bus crash in Free State",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-four-dead-more-than-30-injured-in-n1-bus-crash-in-free-state/",
       "category": "news",
@@ -25,6 +48,66 @@
         "News24"
       ],
       "published_at": "2026-12-21T10:04:33+02:00"
+    },
+    {
+      "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-21-openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T20:37:17+02:00"
+    },
+    {
+      "headline": "Garth Brown previews new collaboration with Busi N at friendsmas",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-garth-brown-previews-new-collaboration-with-busi-n-at-friendsmas/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T20:35:35+02:00"
+    },
+    {
+      "headline": "From court battles to cuddles - Sello Maake kaNcube and Pearl Mbewe call off divorce",
+      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-21-from-court-battles-to-cuddles-sello-maake-kancube-and-pearl-mbewe-call-off-divorce/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T20:35:15+02:00"
+    },
+    {
+      "headline": "\u2018Every December they come\u2019: Woman alleges extortion by Joburg Water workers",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-every-december-they-come-woman-alleges-extortion-by-joburg-water-workers/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T20:32:57+02:00"
+    },
+    {
+      "headline": "Icasa seizes Jozi FM equipment in compliance crackdown",
+      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-21-icasa-seizes-jozi-fm-equipment-in-compliance-crackdown/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T20:31:27+02:00"
+    },
+    {
+      "headline": "Popular SA chocolate desserts recalled over e.coli risk",
+      "link": "https://www.news24.com/business/consumer-lookout/popular-sa-chocolate-desserts-recalled-over-ecoli-risk-20261221/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-21T17:14:42.113Z"
     },
     {
       "headline": "\u2018South Africa, you owe me nothing\u2019: Brandy pens emotional tribute to fans after tour",
@@ -55,6 +138,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-21T16:54:27+02:00"
+    },
+    {
+      "headline": "\u2018This is an act of sabotage\u2019: Emfuleni mayor claims vandals out to derail coalition",
+      "link": "https://www.news24.com/southafrica/news/this-is-an-act-of-sabotage-emfuleni-mayor-claims-vandals-out-to-derail-coalition-20261221/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-21T16:51:57.079Z"
     },
     {
       "headline": "MK Party moves to lodge Phala Phala appeal papers in high court",
@@ -247,16 +340,6 @@
       "published_at": "2026-12-21T10:16:44+02:00"
     },
     {
-      "headline": "Nine family members killed in road accident in KZN",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-nine-family-members-killed-in-road-accident-in-kzn/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T10:08:51+02:00"
-    },
-    {
       "headline": "Old turkeys in shops: Not really cheaper - and you could buy a tough old bird",
       "link": "https://www.news24.com/business/consumer-lookout/old-turkeys-in-shops-not-really-cheaper-and-you-could-buy-a-tough-old-bird-20261221/",
       "category": "news",
@@ -267,54 +350,54 @@
       "published_at": "2026-12-21T09:37:15.583Z"
     },
     {
-      "headline": "Spar breaks down R19m golden handshake paid to former CEO Angelo Swartz",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-21-spar-breaks-down-r19m-golden-handshake-paid-to-former-ceo-angelo-swartz/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T09:21:14+02:00"
-    },
-    {
-      "headline": "BMA sets record straight on viral Beitbridge \u2018chaos\u2019 video",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-bma-sets-the-record-straight-on-viral-beitbridge-chaos-video/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T08:27:41+02:00"
-    },
-    {
-      "headline": "Anglo wins legal fight over Zambia lead mine claims",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-21-anglo-wins-legal-fight-over-zambia-lead-mine-claims/",
+      "headline": "From people\u2019s democracy to elite arrangements \u2014 why mining communities remain unheard",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-21-from-peoples-democracy-to-elite-arrangements-why-mining-communities-remain-unheard/",
       "category": "business",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-21T08:21:34+02:00"
+      "published_at": "2026-12-21T20:22+02:00"
     },
     {
-      "headline": "Initiation school shut down after suspicious death, youths \u2018beaten\u2019",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-initiation-school-shut-down-after-suspicious-death-youths-beaten/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T08:01:00+02:00"
-    },
-    {
-      "headline": "Police arrest 4,721 road users in festive traffic crackdown",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-police-arrest-4721-road-users-in-festive-traffic-crackdown/",
+      "headline": "Holomisa wants answers after teen arrested for UDM councillor Luxolo Namette\u2019s murder",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-21-holomisa-wants-answers-after-teen-arrested-for-udm-councillor-luxolo-namettes-murder/",
       "category": "crime",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-21T07:50:47+02:00"
+      "published_at": "2026-12-21T20:11+02:00"
+    },
+    {
+      "headline": "Ex-US Marine extradited over alleged plot with South Africans to train Chinese pilots",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-21-ex-us-marine-extradited-over-alleged-plot-with-south-africans-to-train-chinese-pilots/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-21T20:03+02:00"
+    },
+    {
+      "headline": "Trash talk \u2014 SA\u2019s draft waste regulation revisions may leave informal reclaimers in lurch",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-21-trash-talk-sas-draft-waste-regulation-revisions-may-leave-informal-reclaimers-in-lurch/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-21T20:00+02:00"
+    },
+    {
+      "headline": "Data deep dive \u2014 R1.3bn in declared party donations unpacked",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-21-data-deep-dive-r13bn-in-declared-party-donations-unpacked/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-21T19:58+02:00"
     },
     {
       "headline": "AI smart glasses hit SA as Meta faces price, patchy connectivity and privacy problems",
@@ -377,16 +460,6 @@
       "published_at": "2026-12-21T10:55+02:00"
     },
     {
-      "headline": "Thin at what cost \u2014 does weighing less mean ageing better?",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-21-thin-at-what-cost-does-weighing-less-mean-ageing-better/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-21T06:52+02:00"
-    },
-    {
       "headline": "\u2018Lets speak again after the next Test,\u2019 says Ackerman",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-21-lets-speak-again-after-the-next-test-says-ackerman/",
       "category": "sport",
@@ -427,84 +500,14 @@
       "published_at": "2026-12-21T10:43:34+02:00"
     },
     {
-      "headline": "WATCH | Italian fans at Imola celebrate Antonelli\u2019s F1 title",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-21-italian-fans-at-imola-celebrate-antonellis-f1-title/",
-      "category": "sport",
+      "headline": "Nine family members killed in road accident in KZN",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-nine-family-members-killed-in-road-accident-in-kzn/",
+      "category": "crime",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-21T08:06:45+02:00"
-    },
-    {
-      "headline": "Proteas\u2019 Pretorius out of England Test series with fractured thumb",
-      "link": "https://www.news24.com/sport/cricket/proteas/proteas-pretorius-out-of-england-test-series-with-fractured-thumb-20261221/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-21T07:37:27.45Z"
-    },
-    {
-      "headline": "Break-ups, divorce and the battle over money",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-break-ups-divorce-and-the-battle-over-money/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T05:00:00+02:00"
-    },
-    {
-      "headline": "Max du Preez | Why the world finds it so easy to snub South Africa",
-      "link": "https://www.news24.com/opinions/columnists/max-du-preez-why-the-world-finds-it-so-easy-to-snub-south-africa-20261221/",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-21T00:00:00+02:00"
-    },
-    {
-      "headline": "Christo van der Rheede | An airport called Krotoa cannot rescue the Cape Flats from poverty, gangs and neglect",
-      "link": "https://www.news24.com/opinions/columnists/christo-van-der-rheede-an-airport-called-krotoa-cannot-rescue-the-cape-flats-from-poverty-gangs-and-neglect-20261221/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-21T00:00:00+02:00"
-    },
-    {
-      "headline": "Voters split on DA\u2019s future in GNU - News24/SABI poll",
-      "link": "https://www.news24.com/politics/voters-split-on-das-future-in-gnu-news24sabi-poll-20261221/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-21T00:00:00+02:00"
-    },
-    {
-      "headline": "Maya on Money | Spiked drinks, stolen phones and suspicious links",
-      "link": "https://www.news24.com/business/money/maya-on-money-spiked-drinks-stolen-phones-and-suspicious-links-20261221/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-21T00:00:00+02:00"
-    },
-    {
-      "headline": "WeBuyCars investment case upended by Chinese vehicle boom \u2013 but that may change",
-      "link": "https://www.news24.com/business/investing/webuycars-investment-case-upended-by-chinese-vehicle-boom-but-that-may-change-20261221/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-21T00:00:00+02:00"
+      "published_at": "2026-12-21T10:08:51+02:00"
     }
   ]
 }
