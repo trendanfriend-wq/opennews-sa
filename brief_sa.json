@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:15:15.570806+02:00",
+  "generated_at": "2026-12-21T11:38:01.153649+02:00",
   "sa_count": 545,
   "hero_headline": "Four dead, more than 30 injured in N1 bus crash in Free State",
   "sa_top": [
@@ -395,16 +395,6 @@
       "published_at": "2026-12-20T12:29:47+02:00"
     },
     {
-      "headline": "One killed in Alexandra fire, several shacks destroyed in a separate incident",
-      "link": "https://www.timeslive.co.za/news/2026-12-20-one-killed-in-alexandra-fire-several-shacks-destroyed-in-a-separate-incident/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T10:40:55+02:00"
-    },
-    {
       "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
       "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
       "category": "sport",
@@ -503,6 +493,16 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-20T19:05+02:00"
+    },
+    {
+      "headline": "Carbon done the hard way \u2014 how grasslands and soil can finance African conservation",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-20-carbon-done-the-hard-way-how-grasslands-and-soil-can-finance-african-conservation/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-20T18:40+02:00"
     }
   ]
 }
