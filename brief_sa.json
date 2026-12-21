@@ -1,8 +1,58 @@
 {
-  "generated_at": "2026-12-21T06:15:15.757868+02:00",
-  "sa_count": 544,
-  "hero_headline": "Break-ups, divorce and the battle over money",
+  "generated_at": "2026-12-21T09:44:24.062784+02:00",
+  "sa_count": 546,
+  "hero_headline": "Spar breaks down R19m golden handshake paid to former CEO Angelo Swartz",
   "sa_top": [
+    {
+      "headline": "Spar breaks down R19m golden handshake paid to former CEO Angelo Swartz",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-21-spar-breaks-down-r19m-golden-handshake-paid-to-former-ceo-angelo-swartz/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T09:21:14+02:00"
+    },
+    {
+      "headline": "BMA sets record straight on viral Beitbridge \u2018chaos\u2019 video",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-bma-sets-the-record-straight-on-viral-beitbridge-chaos-video/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T08:27:41+02:00"
+    },
+    {
+      "headline": "Anglo wins legal fight over Zambia lead mine claims",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-21-anglo-wins-legal-fight-over-zambia-lead-mine-claims/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T08:21:34+02:00"
+    },
+    {
+      "headline": "Initiation school shut down after suspicious death, youths \u2018beaten\u2019",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-initiation-school-shut-down-after-suspicious-death-youths-beaten/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T08:01:00+02:00"
+    },
+    {
+      "headline": "Police arrest 4,721 road users in festive traffic crackdown",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-police-arrest-4721-road-users-in-festive-traffic-crackdown/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T07:50:47+02:00"
+    },
     {
       "headline": "Break-ups, divorce and the battle over money",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-break-ups-divorce-and-the-battle-over-money/",
@@ -44,6 +94,16 @@
       "published_at": "2026-12-21T00:00:00+02:00"
     },
     {
+      "headline": "Maya on Money | Spiked drinks, stolen phones and suspicious links",
+      "link": "https://www.news24.com/business/money/maya-on-money-spiked-drinks-stolen-phones-and-suspicious-links-20261221/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-21T00:00:00+02:00"
+    },
+    {
       "headline": "AI-powered hacking kits supercharge cyber criminals",
       "link": "https://www.ewn.co.za/2026/12/21/ai-powered-hacking-kits-supercharge-cyber-criminals",
       "category": "tech",
@@ -54,14 +114,44 @@
       "published_at": "2026-12-21T00:00:00+02:00"
     },
     {
-      "headline": "\u2018We want justice for Brent\u2019: Two women arrested after Germiston murder",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/we-want-justice-for-brent-two-women-arrested-after-germiston-murder-20261220/",
-      "category": "crime",
+      "headline": "R36 near Tzaneen closed after serious bus and truck collision",
+      "link": "https://www.ewn.co.za/2026/12/21/r36-near-tzaneen-closed-after-serious-bus-and-truck-collision",
+      "category": "news",
       "community": false,
       "sources": [
-        "News24"
+        "EWN"
       ],
-      "published_at": "2026-12-20T19:52:04.248Z"
+      "published_at": "2026-12-21T00:00:00+02:00"
+    },
+    {
+      "headline": "Festive traffic surge strains Lebombo and Beitbridge borders",
+      "link": "https://www.ewn.co.za/2026/12/21/festive-traffic-surge-strains-lebombo-and-beitbridge-borders",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-21T00:00:00+02:00"
+    },
+    {
+      "headline": "Man (32) nabbed in connection with cable theft worth R35k",
+      "link": "https://www.ewn.co.za/2026/12/21/man-32-nabbed-in-connection-with-cable-theft-worth-r35k",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-21T00:00:00+02:00"
+    },
+    {
+      "headline": "Thin at what cost \u2014 does weighing less mean ageing better?",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-21-thin-at-what-cost-does-weighing-less-mean-ageing-better/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-21T06:52+02:00"
     },
     {
       "headline": "\u2018Water security is a bigger challenge than energy\u2019: Winde on festive-season squeeze",
@@ -114,16 +204,6 @@
       "published_at": "2026-12-21T00:00:00+02:00"
     },
     {
-      "headline": "Maya on Money | Spiked drinks, stolen phones and suspicious links",
-      "link": "https://www.news24.com/business/money/maya-on-money-spiked-drinks-stolen-phones-and-suspicious-links-20261221/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-21T00:00:00+02:00"
-    },
-    {
       "headline": "WeBuyCars investment case upended by Chinese vehicle boom \u2013 but that may change",
       "link": "https://www.news24.com/business/investing/webuycars-investment-case-upended-by-chinese-vehicle-boom-but-that-may-change-20261221/",
       "category": "business",
@@ -134,64 +214,44 @@
       "published_at": "2026-12-21T00:00:00+02:00"
     },
     {
-      "headline": "\u2018Cocaine chicken\u2019 flies back into focus as Brazil traffickers try sending stash to SA",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-20-cocaine-chicken-flies-back-into-focus-as-brazil-traffickers-try-sending-stash-to-sa/",
+      "headline": "503 creatives used makeup to confront gender-based violence",
+      "link": "https://www.news24.com/brandstory/partner-content/503-creatives-used-makeup-to-confront-gender-based-violence-20261221/",
       "category": "news",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "News24"
       ],
-      "published_at": "2026-12-20T20:27+02:00"
+      "published_at": "2026-12-21T00:00:00+02:00"
     },
     {
-      "headline": "Orange Level 5 warning issued for KZN after fierce storm hits eThekwini",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-20-orange-level-5-warning-issued-for-kzn-after-fierce-storm-hits-ethekwini/",
-      "category": "news",
+      "headline": "OpenAI halts experiment after agents arrange a virtual wedding",
+      "link": "https://www.news24.com/business/tech/openai-halts-experiment-after-agents-arrange-a-virtual-wedding-20261221/",
+      "category": "tech",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "News24"
       ],
-      "published_at": "2026-12-20T20:19+02:00"
+      "published_at": "2026-12-21T00:00:00+02:00"
     },
     {
-      "headline": "Pampered lottery staff score massages, smoothies and R1,800 T-shirts",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-20-pampered-lottery-staff-score-massages-smoothies-and-r1800-t-shirts/",
-      "category": "news",
+      "headline": "WATCH | Italian fans at Imola celebrate Antonelli\u2019s F1 title",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-21-italian-fans-at-imola-celebrate-antonellis-f1-title/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-20T20:03+02:00"
+      "published_at": "2026-12-21T08:06:45+02:00"
     },
     {
-      "headline": "City of Joburg\u2019s crackdown on women traders highlights structural violence behind urban \u2018clean-ups\u2019",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-20-city-of-joburgs-crackdown-on-women-traders-highlights-structural-violence-behind-urban-clean-ups/",
-      "category": "news",
+      "headline": "Proteas\u2019 Pretorius out of England Test series with fractured thumb",
+      "link": "https://www.news24.com/sport/cricket/proteas/proteas-pretorius-out-of-england-test-series-with-fractured-thumb-20261221/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "News24"
       ],
-      "published_at": "2026-12-20T19:27+02:00"
-    },
-    {
-      "headline": "From shadow banking to microlending \u2014 is SA ready for private credit?",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-20-from-shadow-banking-to-microlending-is-sa-ready-for-private-credit/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-20T19:05+02:00"
-    },
-    {
-      "headline": "Carbon done the hard way \u2014 how grasslands and soil can finance African conservation",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-20-carbon-done-the-hard-way-how-grasslands-and-soil-can-finance-african-conservation/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-20T18:40+02:00"
+      "published_at": "2026-12-21T07:37:27.45Z"
     },
     {
       "headline": "Ouaddou praises Pirates' resilience after hard-fought CAF Champions League victory",
@@ -204,24 +264,14 @@
       "published_at": "2026-12-21T00:00:00+02:00"
     },
     {
-      "headline": "Pirates earn big three points in Cameroon to be right back on track for knockouts",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-20-pirates-earn-big-three-points-in-cameroon-to-be-right-back-on-track-for-knockouts/",
+      "headline": "PSL postpones Sundowns vs Stellenbosch fixture following Arthur Sales\u2019 hospitalisation",
+      "link": "https://www.ewn.co.za/2026/12/21/psl-postpones-sundowns-vs-stellenbosch-fixture-following-arthur-sales-hospitalisation",
       "category": "sport",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "EWN"
       ],
-      "published_at": "2026-12-20T19:59:08+02:00"
-    },
-    {
-      "headline": "Bavuma demands Proteas self-reflect after horror start to series",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-20-bavuma-demands-proteas-self-reflect-after-horror-start-to-series/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T18:26:23+02:00"
+      "published_at": "2026-12-21T00:00:00+02:00"
     },
     {
       "headline": "Master\u2019s court official arrested over \u2018misappropriation\u2019 of community trust funds",
@@ -314,24 +364,84 @@
       "published_at": "2026-12-21T00:00:00+02:00"
     },
     {
-      "headline": "Empty plates and unspent millions \u2014 Eastern Cape\u2019s ECD stalled nutrition pilot",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-20-empty-plates-and-unspent-millions-eastern-capes-ecd-stalled-nutrition-pilot/",
+      "headline": "Pochettino confident of saving Man United from relegation \u2018disaster\u2019",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/pochettino-confident-of-saving-man-united-from-relegation-disaster-20261221/",
       "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "News24"
       ],
-      "published_at": "2026-12-20T20:14+02:00"
+      "published_at": "2026-12-21T00:00:00+02:00"
     },
     {
-      "headline": "Dominant England are deserved winners, but Proteas have been here before",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-20-dominant-england-are-deserved-winners-but-proteas-have-been-here-before/",
+      "headline": "Appollis strikes as Orlando Pirates win away in CAF Champions League",
+      "link": "https://www.news24.com/sport/soccer/psl/appollis-strikes-as-orlando-pirates-win-away-in-caf-champions-league-20261221/",
       "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-21T00:00:00+02:00"
+    },
+    {
+      "headline": "\u2018Cocaine chicken\u2019 flies back into focus as Brazil traffickers try sending stash to SA",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-20-cocaine-chicken-flies-back-into-focus-as-brazil-traffickers-try-sending-stash-to-sa/",
+      "category": "news",
       "community": false,
       "sources": [
         "Daily Maverick"
       ],
-      "published_at": "2026-12-20T18:46+02:00"
+      "published_at": "2026-12-20T20:27+02:00"
+    },
+    {
+      "headline": "Orange Level 5 warning issued for KZN after fierce storm hits eThekwini",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-20-orange-level-5-warning-issued-for-kzn-after-fierce-storm-hits-ethekwini/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-20T20:19+02:00"
+    },
+    {
+      "headline": "Pampered lottery staff score massages, smoothies and R1,800 T-shirts",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-20-pampered-lottery-staff-score-massages-smoothies-and-r1800-t-shirts/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-20T20:03+02:00"
+    },
+    {
+      "headline": "City of Joburg\u2019s crackdown on women traders highlights structural violence behind urban \u2018clean-ups\u2019",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-20-city-of-joburgs-crackdown-on-women-traders-highlights-structural-violence-behind-urban-clean-ups/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-20T19:27+02:00"
+    },
+    {
+      "headline": "From shadow banking to microlending \u2014 is SA ready for private credit?",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-20-from-shadow-banking-to-microlending-is-sa-ready-for-private-credit/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-20T19:05+02:00"
+    },
+    {
+      "headline": "Carbon done the hard way \u2014 how grasslands and soil can finance African conservation",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-20-carbon-done-the-hard-way-how-grasslands-and-soil-can-finance-african-conservation/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-20T18:40+02:00"
     },
     {
       "headline": "Lori Lake, the \u2018boundary worker\u2019 championing children\u2019s rights",
@@ -354,6 +464,26 @@
       "published_at": "2026-12-20T09:59+02:00"
     },
     {
+      "headline": "Pirates earn big three points in Cameroon to be right back on track for knockouts",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-20-pirates-earn-big-three-points-in-cameroon-to-be-right-back-on-track-for-knockouts/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-20T19:59:08+02:00"
+    },
+    {
+      "headline": "Bavuma demands Proteas self-reflect after horror start to series",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-20-bavuma-demands-proteas-self-reflect-after-horror-start-to-series/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-20T18:26:23+02:00"
+    },
+    {
       "headline": "Sales head injury forces postponement of Stellies v Downs",
       "link": "https://www.timeslive.co.za/sport/soccer/2026-12-20-sales-head-injury-forces-postponement-of-stellies-v-downs/",
       "category": "sport",
@@ -372,138 +502,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-20T15:28:39+02:00"
-    },
-    {
-      "headline": "\u2018Bulls were mentally more prepared than us\u2019: Pietersen on Sharks\u2019  defeat",
-      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-20-bulls-were-mentally-more-prepared-than-us-pietersen-on-sharks-defeat/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T14:09:59+02:00"
-    },
-    {
-      "headline": "Baker breaks through to diminish Proteas\u2019 hopes of a miracle",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-20-baker-breaks-through-to-diminish-proteas-hopes-of-a-miracle/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T12:16:52+02:00"
-    },
-    {
-      "headline": "Gakpo clinical for Liverpool, but Tottenham rue Solanke misses",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-20-gakpo-clinical-for-liverpool-but-tottenham-rue-solanke-misses/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T08:03:56+02:00"
-    },
-    {
-      "headline": "Netball, Coalition Chaos, Remembering Mongane Serote",
-      "link": "https://www.dailymaverick.co.za/article/3001155-netball-coalition-chaos-remembering-mongane-serote",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-20T09:00+02:00"
-    },
-    {
-      "headline": "In Sunday. | ActionSA gains as ANC halves, voters approve for now, and a divided wish list",
-      "link": "https://www.news24.com/southafrica/in-sunday-actionsa-gains-as-anc-halves-voters-approve-for-now-and-a-divided-wish-list-20261220/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-20T03:53:56.851Z"
-    },
-    {
-      "headline": "EXCLUSIVE | ActionSA biggest winner of election in Gauteng, ANC biggest loser \u2013 News24/SABI poll",
-      "link": "https://www.news24.com/politics/exclusive-actionsa-biggest-winner-of-election-in-gauteng-anc-biggest-loser-news24sabi-poll-20261220/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-20T02:45:00Z"
-    },
-    {
-      "headline": "Dirco is looking into who leaked Roelf Meyer\u2019s US trade note, says Dangor",
-      "link": "https://www.news24.com/politics/dirco-is-looking-into-who-leaked-roelf-meyers-us-trade-note-says-dangor-20261219/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-19T09:50:06.779Z"
-    },
-    {
-      "headline": "Medicine crisis: Care facility residents mutilate themselves as psychiatric drugs run out",
-      "link": "https://www.news24.com/southafrica/news/medicine-crisis-care-facility-residents-mutilate-themselves-as-psychiatric-drugs-run-out-20261220/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "Lisa\u2019s dream becomes 24 Heaven: Sister launches app and charity after Danny K\u2019s wife\u2019s death",
-      "link": "https://www.news24.com/southafrica/lisas-dream-becomes-24-heaven-sister-launches-app-and-charity-after-danny-ks-wifes-death-20261220/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "Free State liquor board accused of \u2018milking\u2019 entity through short meetings and long claims",
-      "link": "https://www.news24.com/politics/free-state-liquor-board-accused-of-milking-entity-through-short-meetings-and-long-claims-20261220/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "Afrikaner refugee allegedly dodges US child abuse material trial, flees to Kokstad",
-      "link": "https://www.news24.com/southafrica/news/afrikaner-refugee-allegedly-dodges-us-child-abuse-material-trial-flees-to-kokstad-20261220/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-20T00:00:00+02:00"
-    },
-    {
-      "headline": "5 cops arrested in connection with alleged illegal Polokwane roadblock",
-      "link": "https://www.ewn.co.za/2026/12/18/5-cops-arrested-in-connection-with-alleged-illegal-polokwane-roadblock",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "Court expected to deliver judgment on Nkosi\u2019s latest bail bid",
-      "link": "https://www.ewn.co.za/2026/12/18/court-expected-to-deliver-judgment-on-nkosi-s-latest-bail-bid",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-18T00:00:00+02:00"
     }
   ]
 }
