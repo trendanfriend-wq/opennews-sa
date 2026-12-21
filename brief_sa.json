@@ -1,8 +1,29 @@
 {
-  "generated_at": "2026-12-21T10:00:46.855965+02:00",
-  "sa_count": 546,
-  "hero_headline": "Spar breaks down R19m golden handshake paid to former CEO Angelo Swartz",
+  "generated_at": "2026-12-21T10:15:15.570806+02:00",
+  "sa_count": 545,
+  "hero_headline": "Four dead, more than 30 injured in N1 bus crash in Free State",
   "sa_top": [
+    {
+      "headline": "Four dead, more than 30 injured in N1 bus crash in Free State",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-four-dead-more-than-30-injured-in-n1-bus-crash-in-free-state/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-21T10:04:33+02:00"
+    },
+    {
+      "headline": "Nine family members killed in road accident in KZN",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-nine-family-members-killed-in-road-accident-in-kzn/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T10:08:51+02:00"
+    },
     {
       "headline": "Spar breaks down R19m golden handshake paid to former CEO Angelo Swartz",
       "link": "https://www.timeslive.co.za/news/business/2026-12-21-spar-breaks-down-r19m-golden-handshake-paid-to-former-ceo-angelo-swartz/",
@@ -144,6 +165,26 @@
       "published_at": "2026-12-21T00:00:00+02:00"
     },
     {
+      "headline": "Five months on, two victims in Ekurhuleni killings remain unidentified",
+      "link": "https://www.ewn.co.za/2026/12/21/five-months-on-two-victims-in-ekurhuleni-killings-remain-unidentified",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-21T00:00:00+02:00"
+    },
+    {
+      "headline": "Eskom hits highest festive season energy availability factor",
+      "link": "https://www.ewn.co.za/2026/12/21/eskom-hits-highest-festive-season-energy-availability-factor",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-21T00:00:00+02:00"
+    },
+    {
       "headline": "Thin at what cost \u2014 does weighing less mean ageing better?",
       "link": "https://www.dailymaverick.co.za/article/2026-12-21-thin-at-what-cost-does-weighing-less-mean-ageing-better/",
       "category": "news",
@@ -234,6 +275,26 @@
       "published_at": "2026-12-21T00:00:00+02:00"
     },
     {
+      "headline": "Man to appear in court for attempted murder of Beaufort West shopkeeper",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/man-to-appear-in-court-for-attempted-murder-of-beaufort-west-shopkeeper-20261221/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-21T00:00:00+02:00"
+    },
+    {
+      "headline": "We\u2019ve got your back: what to know before dining at an Eat Out star restaurant",
+      "link": "https://www.news24.com/eat-out/weve-got-your-back-what-to-know-before-dining-at-an-eat-out-star-restaurant-20261221/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-21T00:00:00+02:00"
+    },
+    {
       "headline": "WATCH | Italian fans at Imola celebrate Antonelli\u2019s F1 title",
       "link": "https://www.timeslive.co.za/motoring/2026-12-21-italian-fans-at-imola-celebrate-antonellis-f1-title/",
       "category": "sport",
@@ -266,6 +327,16 @@
     {
       "headline": "PSL postpones Sundowns vs Stellenbosch fixture following Arthur Sales\u2019 hospitalisation",
       "link": "https://www.ewn.co.za/2026/12/21/psl-postpones-sundowns-vs-stellenbosch-fixture-following-arthur-sales-hospitalisation",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-21T00:00:00+02:00"
+    },
+    {
+      "headline": "England crush Proteas by 218 runs in first Test at Wanderers",
+      "link": "https://www.ewn.co.za/2026/12/21/england-crush-proteas-by-218-runs-in-first-test-at-wanderers",
       "category": "sport",
       "community": false,
       "sources": [
@@ -432,76 +503,6 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-20T19:05+02:00"
-    },
-    {
-      "headline": "Carbon done the hard way \u2014 how grasslands and soil can finance African conservation",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-20-carbon-done-the-hard-way-how-grasslands-and-soil-can-finance-african-conservation/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-20T18:40+02:00"
-    },
-    {
-      "headline": "Lori Lake, the \u2018boundary worker\u2019 championing children\u2019s rights",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-20-lori-lake-the-boundary-worker-championing-childrens-rights/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-20T11:07+02:00"
-    },
-    {
-      "headline": "Pirates earn big three points in Cameroon to be right back on track for knockouts",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-20-pirates-earn-big-three-points-in-cameroon-to-be-right-back-on-track-for-knockouts/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T19:59:08+02:00"
-    },
-    {
-      "headline": "Bavuma demands Proteas self-reflect after horror start to series",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-20-bavuma-demands-proteas-self-reflect-after-horror-start-to-series/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T18:26:23+02:00"
-    },
-    {
-      "headline": "Sales head injury forces postponement of Stellies v Downs",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-20-sales-head-injury-forces-postponement-of-stellies-v-downs/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T17:31:45+02:00"
-    },
-    {
-      "headline": "Fortuin lacks support from Boxing SA for career-advancing fight in Dubai",
-      "link": "https://www.timeslive.co.za/sport/2026-12-20-fortuin-lacks-support-from-boxing-sa-for-career-advancing-fight-in-dubai/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T15:28:39+02:00"
-    },
-    {
-      "headline": "\u2018Bulls were mentally more prepared than us\u2019: Pietersen on Sharks\u2019  defeat",
-      "link": "https://www.timeslive.co.za/sport/rugby/2026-12-20-bulls-were-mentally-more-prepared-than-us-pietersen-on-sharks-defeat/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-20T14:09:59+02:00"
     }
   ]
 }
