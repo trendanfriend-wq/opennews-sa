@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T18:15:18.364479+02:00",
-  "sa_count": 554,
+  "generated_at": "2026-12-22T22:15:17.264180+02:00",
+  "sa_count": 557,
   "hero_headline": "WATCH LIVE | Special state funeral for renowned poet Mongane Wally Serote",
   "sa_top": [
     {
@@ -14,6 +14,17 @@
         "News24"
       ],
       "published_at": "2026-12-22T09:52:26+02:00"
+    },
+    {
+      "headline": "Attorney and advocate accused of bribing magistrate granted R2,000 bail",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-attorney-and-advocate-accused-of-bribing-magistrate-granted-r2000-bail/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-22T19:53:13+02:00"
     },
     {
       "headline": "\u2018Killing machine\u2019 charged with Nelson Mandela Bay councillor\u2019s murder",
@@ -49,17 +60,6 @@
       "published_at": "2026-12-22T11:08:05+02:00"
     },
     {
-      "headline": "Musk, SpaceX begin distributing shares to millions of children in US",
-      "link": "https://www.timeslive.co.za/news/2026-12-22-musk-spacex-begin-distributing-shares-to-millions-of-children-in-us/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-22T09:04:22+02:00"
-    },
-    {
       "headline": "SIU freezes assets of company linked to R219 million Moqhaka security tender",
       "link": "https://www.ewn.co.za/2026/12/22/siu-freezes-over-r40m-in-assets-in-alleged-r219m-free-state-security-tender-fraud",
       "category": "business",
@@ -71,15 +71,15 @@
       "published_at": "2026-12-22T00:00:00+02:00"
     },
     {
-      "headline": "Mabuyane reshuffles Eastern Cape cabinet as ANC acknowledges service delivery failures",
-      "link": "https://www.timeslive.co.za/politics/2026-12-21-mabuyane-reshuffles-eastern-cape-cabinet-as-anc-acknowledges-service-delivery-failures/",
-      "category": "politics",
+      "headline": "Musk, SpaceX begin distributing shares to millions of children in US",
+      "link": "https://www.timeslive.co.za/news/2026-12-22-musk-spacex-begin-distributing-shares-to-millions-of-children-in-us/",
+      "category": "sport",
       "community": false,
       "sources": [
         "TimesLIVE",
         "News24"
       ],
-      "published_at": "2026-12-21T20:30:15+02:00"
+      "published_at": "2026-12-22T09:04:22+02:00"
     },
     {
       "headline": "Brown Mogotsi\u2019s R10 000 bail bid hangs in balance as court reserves judgment",
@@ -91,6 +91,16 @@
         "News24"
       ],
       "published_at": "2026-12-21T10:46:10.002Z"
+    },
+    {
+      "headline": "Joburg cuts Nigerian consulate\u2019s services over R8.1m debt",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-joburg-cuts-nigerian-consulates-services-over-r81m-debt/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T18:49:55+02:00"
     },
     {
       "headline": "Body of missing Gauteng tourist found in Crocodile River in Mpumalanga",
@@ -111,6 +121,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-22T17:09:26+02:00"
+    },
+    {
+      "headline": "Woman\u2019s body with shark bites, head injuries washes up at Durban nature reserve",
+      "link": "https://www.news24.com/southafrica/news/womans-body-with-shark-bites-head-injuries-washes-up-at-durban-nature-reserve-20261222/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T17:04:30.451Z"
     },
     {
       "headline": "\u2018What happens when they run out?\u2019: Medicine supply crisis leaves patients and families in distress",
@@ -293,56 +313,6 @@
       "published_at": "2026-12-22T10:54:24.433Z"
     },
     {
-      "headline": "WATCH LIVE | \u2018Shebeshxt\u2019 bail bid",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-watch-live-shebeshxt-bail-bid/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T09:51:21+02:00"
-    },
-    {
-      "headline": "Nine lottery winners risk losing nearly R2.9m in prizes",
-      "link": "https://www.timeslive.co.za/news/2026-12-22-nine-lottery-winners-risk-losing-nearly-r29m-in-prizes/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T09:09:43+02:00"
-    },
-    {
-      "headline": "Four Gauteng rail lines earmarked for $1bn Brics bank upgrade",
-      "link": "https://www.timeslive.co.za/news/2026-12-22-four-gauteng-rail-lines-earmarked-for-1bn-brics-bank-upgrade/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T09:02:08+02:00"
-    },
-    {
-      "headline": "Chant\u00e9 Moore delivers explosive set as Thami Ndlala vows to make up for Grandeur hiccups",
-      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-22-chante-moore-delivers-explosive-set-as-thami-ndlala-vows-to-make-up-for-grandeur-hiccups/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T08:30:24+02:00"
-    },
-    {
-      "headline": "NMB mayor Odendaal\u2019s sandwich and Coke Zero: dietitian explains what makes a healthy lunchbox",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-nmb-mayor-odendaals-sandwich-and-coke-zero-dietitian-explains-what-makes-a-healthy-lunchbox/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T08:27:41+02:00"
-    },
-    {
       "headline": "Former EFF councillor gunned down outside his KwaZulu-Natal home",
       "link": "https://www.news24.com/politics/former-eff-councillor-gunned-down-outside-his-kwazulu-natal-home-20261222/",
       "category": "politics",
@@ -353,24 +323,74 @@
       "published_at": "2026-12-22T08:23:50.948Z"
     },
     {
-      "headline": "E coli in Death by Chocolate, Bar-One frozen desserts: manufacturer saves the day",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-ecoli-in-death-by-chocolate-bar-one-frozen-desserts-manufacturer-saves-the-day/",
+      "headline": "America\u2019s 2027 \u2014 polishing the crystal ball",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-americas-2027-polishing-the-crystal-ball/",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-22T08:01:02+02:00"
+      "published_at": "2026-12-22T21:57+02:00"
     },
     {
-      "headline": "Under attack: The growing list of SA companies hit by hackers",
-      "link": "https://www.news24.com/business/tech/under-attack-the-growing-list-of-sa-companies-hit-by-hackers-20261222/",
-      "category": "business",
+      "headline": "China reports three unusual Mers cases, but experts play down spread risk",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-china-reports-three-unusual-mers-cases-but-experts-play-down-spread-risk/",
+      "category": "world",
       "community": false,
       "sources": [
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-22T07:47:13.275Z"
+      "published_at": "2026-12-22T21:08+02:00"
+    },
+    {
+      "headline": "Real test of Joburg\u2019s revenue drive comes when January bills arrive",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-real-test-of-joburgs-revenue-drive-comes-when-january-bills-arrive/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-22T21:02+02:00"
+    },
+    {
+      "headline": "SA in 2027 \u2014 a dying ANC, coalition wars, xenophobes and a boring Sona",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-sa-in-2027-a-dying-anc-coalition-wars-xenophobes-and-a-boring-sona/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-22T20:51+02:00"
+    },
+    {
+      "headline": "How Australian cops lured a Gauteng-linked cocaine trafficker to his arrest",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-how-australian-cops-lured-a-gauteng-linked-cocaine-trafficker-to-his-arrest/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-22T20:46+02:00"
+    },
+    {
+      "headline": "More than 4,700 arrested as drunk driving drives deadly festive season road toll",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-more-than-4700-arrested-as-drunk-driving-drives-deadly-festive-season-road-toll/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-22T20:41+02:00"
+    },
+    {
+      "headline": "Punishing pong still plagues Pinelands despite R284m sewerage works upgrade",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-punishing-pong-still-plagues-pinelands-despite-r284m-sewerage-works-upgrade/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-22T19:23+02:00"
     },
     {
       "headline": "Eswatini cuts vertical HIV transmission to 3%, showing why data systems matter",
@@ -433,14 +453,14 @@
       "published_at": "2026-12-22T11:09+02:00"
     },
     {
-      "headline": "Remembrance of Things Past",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-22-remembrance-of-things-past/",
-      "category": "news",
+      "headline": "Maradona\u2019s doctors given prison terms of up to 10 years over his death",
+      "link": "https://www.news24.com/sport/soccer/maradonas-doctors-given-prison-terms-of-up-to-10-years-over-his-death-20261222/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "News24"
       ],
-      "published_at": "2026-12-22T08:40+02:00"
+      "published_at": "2026-12-22T16:46:13.61Z"
     },
     {
       "headline": "\u2018Fairy tale stuff\u2019: Former Proteas coach relishes NZ\u2019s Test triumph in Australia",
@@ -473,44 +493,24 @@
       "published_at": "2026-12-22T12:26:06+02:00"
     },
     {
-      "headline": "Patient England to keep feet on ground, but Root braces for Proteas backlash",
-      "link": "https://www.news24.com/sport/cricket/proteas/patient-england-to-keep-feet-on-ground-but-root-braces-for-proteas-backlash-20261222/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T08:06:15.71Z"
-    },
-    {
-      "headline": "Search on for VW Golf driver who caused a major accident on the N2",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-search-on-for-vw-golf-driver-who-caused-a-major-accident-on-the-n2/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T07:47:35+02:00"
-    },
-    {
-      "headline": "NEWS ANALYSIS | Parliament shows signs of stronger oversight, but questions remain over accountability",
-      "link": "https://www.timeslive.co.za/politics/2026-12-22-news-analysis-parliament-shows-signs-of-stronger-oversight-but-questions-remain-over-accountability/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T06:00:00+02:00"
-    },
-    {
-      "headline": "INTERVIEW | \u2018Locals cannot afford to rent\u2019: De Lille sets out to tame Airbnb",
-      "link": "https://www.news24.com/southafrica/news/interview-locals-cannot-afford-to-rent-de-lille-sets-out-to-tame-airbnb-20261222/",
+      "headline": "WATCH LIVE | \u2018Shebeshxt\u2019 bail bid",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-watch-live-shebeshxt-bail-bid/",
       "category": "news",
       "community": false,
       "sources": [
-        "News24"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-22T00:00:00+02:00"
+      "published_at": "2026-12-22T09:51:21+02:00"
+    },
+    {
+      "headline": "Nine lottery winners risk losing nearly R2.9m in prizes",
+      "link": "https://www.timeslive.co.za/news/2026-12-22-nine-lottery-winners-risk-losing-nearly-r29m-in-prizes/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T09:09:43+02:00"
     }
   ]
 }
