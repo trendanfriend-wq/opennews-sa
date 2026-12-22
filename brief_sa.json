@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:15:14.788934+02:00",
+  "generated_at": "2026-12-22T18:15:18.364479+02:00",
   "sa_count": 554,
   "hero_headline": "WATCH LIVE | Special state funeral for renowned poet Mongane Wally Serote",
   "sa_top": [
@@ -14,6 +14,17 @@
         "News24"
       ],
       "published_at": "2026-12-22T09:52:26+02:00"
+    },
+    {
+      "headline": "\u2018Killing machine\u2019 charged with Nelson Mandela Bay councillor\u2019s murder",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-killing-machine-charged-with-nelson-mandela-bay-councillors-murder/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T15:11+02:00"
     },
     {
       "headline": "More than 3.5-million vehicles currently unlicensed on SA roads",
@@ -80,6 +91,106 @@
         "News24"
       ],
       "published_at": "2026-12-21T10:46:10.002Z"
+    },
+    {
+      "headline": "Body of missing Gauteng tourist found in Crocodile River in Mpumalanga",
+      "link": "https://www.timeslive.co.za/news/2026-12-22-body-of-missing-gauteng-tourist-found-in-crocodile-river-in-mpumalanga/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T18:10:32+02:00"
+    },
+    {
+      "headline": "\u2018A new chapter awaits\u2019: Thando Thabethe leaves radio to pursue acting full-time",
+      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-22-a-new-chapter-awaits-thando-thabethe-leaves-radio-to-pursue-acting-full-time/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T17:09:26+02:00"
+    },
+    {
+      "headline": "\u2018What happens when they run out?\u2019: Medicine supply crisis leaves patients and families in distress",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-what-happens-when-they-run-out-medicine-supply-crisis-leaves-patients-and-families-in-distress/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T16:59:41+02:00"
+    },
+    {
+      "headline": "\u2018It\u2019s not an insult to be gay\u2019: McKenzie hits back at The Kiffness petition, defends geographical name changes",
+      "link": "https://www.timeslive.co.za/politics/2026-12-22-its-not-an-insult-to-be-gay-mckenzie-hits-back-at-the-kiffness-petition-defends-geographical-name-changes/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T16:40:03+02:00"
+    },
+    {
+      "headline": "Another blow for \u2018frivolous and vexatious\u2019 litigation against justice David Unterhalter",
+      "link": "https://www.timeslive.co.za/news/2026-12-22-another-blow-for-frivolous-and-vexatious-litigation-against-justice-unterhalter/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T16:00:08+02:00"
+    },
+    {
+      "headline": "OLIVER METH | Felix Hlophe\u2019s mistake could have been Gagasi FM\u2019s teaching moment",
+      "link": "https://www.timeslive.co.za/opinion/2026-12-22-oliver-meth-felix-hlophes-mistake-could-have-been-gagasi-fms-teaching-moment/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T15:58:43+02:00"
+    },
+    {
+      "headline": "ANALYSIS | Chastened by US midterms, data centre industry tries to win over wary Americans",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-22-analysis-chastened-by-us-midterms-data-centre-industry-tries-to-win-over-wary-americans/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T15:51:28+02:00"
+    },
+    {
+      "headline": "No diplomatic immunity from municipal bill as Mashaba switches off Nigerian consulate",
+      "link": "https://www.news24.com/southafrica/news/no-diplomatic-immunity-from-municipal-bill-as-mashaba-switches-off-nigerian-consulate-20261222/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T15:47:05.544Z"
+    },
+    {
+      "headline": "Over 24 000 processed at Lebombo in 24 hours, up to 18 000 at Beitbridge since Monday",
+      "link": "https://www.news24.com/southafrica/news/over-24-000-processed-at-lebombo-in-24-hours-up-to-18-000-at-beitbridge-since-monday-20261222/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T15:37:06.299Z"
+    },
+    {
+      "headline": "Safety warning over baby monitor cables",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-22-safety-warning-over-baby-monitor-cables/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T14:46:54+02:00"
     },
     {
       "headline": "160,000 sign petition over Nsfas 2027 funding",
@@ -262,24 +373,34 @@
       "published_at": "2026-12-22T07:47:13.275Z"
     },
     {
-      "headline": "19-year-old arrested in UDM Nelson Mandela Bay leader\u2019s murder",
-      "link": "https://www.timeslive.co.za/politics/2026-12-22-19-year-old-arrested-in-udm-nelson-mandela-bay-leaders-murder/",
-      "category": "politics",
+      "headline": "Eswatini cuts vertical HIV transmission to 3%, showing why data systems matter",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-eswatini-cuts-vertical-hiv-transmission-to-3-showing-why-data-systems-matter/",
+      "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-22T07:41:54+02:00"
+      "published_at": "2026-12-22T14:56+02:00"
     },
     {
-      "headline": "NEWS ANALYSIS | Parliament shows signs of stronger oversight, but questions remain over accountability",
-      "link": "https://www.timeslive.co.za/politics/2026-12-22-news-analysis-parliament-shows-signs-of-stronger-oversight-but-questions-remain-over-accountability/",
-      "category": "politics",
+      "headline": "Early learning activist dreams of the day his work becomes obsolete",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-early-learning-activist-dreams-of-the-day-his-work-becomes-obsolete/",
+      "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-22T06:00:00+02:00"
+      "published_at": "2026-12-22T14:46+02:00"
+    },
+    {
+      "headline": "Let it be said: The thinking minds among us are a vast minority",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-let-it-be-said-the-thinking-minds-among-us-are-a-vast-minority/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-22T14:10+02:00"
     },
     {
       "headline": "If this is all there is, why not steal?",
@@ -322,14 +443,14 @@
       "published_at": "2026-12-22T08:40+02:00"
     },
     {
-      "headline": "The second great handover \u2014 when AI agents take autonomy from humans",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-22-the-second-great-handover-when-ai-agents-take-autonomy-from-humans/",
-      "category": "tech",
+      "headline": "\u2018Fairy tale stuff\u2019: Former Proteas coach relishes NZ\u2019s Test triumph in Australia",
+      "link": "https://www.news24.com/sport/cricket/fairy-tale-stuff-former-proteas-coach-relishes-nzs-test-triumph-in-australia-20261222/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "News24"
       ],
-      "published_at": "2026-12-22T05:30+02:00"
+      "published_at": "2026-12-22T15:29:51.382Z"
     },
     {
       "headline": "\u2018Fairytale stuff\u2019: adaptability key to Adelaide triumph, says NZ coach Rob Walter",
@@ -372,142 +493,22 @@
       "published_at": "2026-12-22T07:47:35+02:00"
     },
     {
+      "headline": "NEWS ANALYSIS | Parliament shows signs of stronger oversight, but questions remain over accountability",
+      "link": "https://www.timeslive.co.za/politics/2026-12-22-news-analysis-parliament-shows-signs-of-stronger-oversight-but-questions-remain-over-accountability/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T06:00:00+02:00"
+    },
+    {
       "headline": "INTERVIEW | \u2018Locals cannot afford to rent\u2019: De Lille sets out to tame Airbnb",
       "link": "https://www.news24.com/southafrica/news/interview-locals-cannot-afford-to-rent-de-lille-sets-out-to-tame-airbnb-20261222/",
       "category": "news",
       "community": false,
       "sources": [
         "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Bradley Workman-Davies | Cutting pay to avoid retrenchments: What Distell ruling means",
-      "link": "https://www.news24.com/business/opinion/bradley-workman-davies-cutting-pay-to-avoid-retrenchments-what-distell-ruling-means-20261222/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Diabetes is SA\u2019s biggest killer: Does it need a society-level response like HIV?",
-      "link": "https://www.news24.com/business/economy/tue-am-22-dec-diabetes-is-sas-biggest-killer-does-it-need-a-society-level-response-like-hiv-20261222/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight",
-      "link": "https://www.ewn.co.za/2026/12/22/like-a-bad-film-latin-americans-deported-by-trump-to-the-car-rage-at-plight",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Guy Leitch | SAA: Live or let die?",
-      "link": "https://www.news24.com/opinions/guy-leitch-saa-live-or-let-die-20261222/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "BMA eases long queues at some of SA's busiest land ports",
-      "link": "https://www.ewn.co.za/2026/12/22/bma-eases-long-queues-at-some-of-sas-busiest-land-ports",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Poor aftercare & fraudulent paperwork driving EC initiation deaths: COGTA",
-      "link": "https://www.ewn.co.za/2026/12/22/poor-aftercare-fraudulent-paperwork-driving-ec-initiation-deaths-cogta",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Who are the six people on trial over Maradona's death?",
-      "link": "https://www.ewn.co.za/2026/12/22/who-are-the-six-people-on-trial-over-maradonas-death",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "'We are not taught how to deal with money' \u2013 Why SA needs better financial education",
-      "link": "https://www.ewn.co.za/2026/12/22/we-are-not-taught-how-to-deal-with-money-why-sa-needs-better-financial-education",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "El Nino Watch: the impacts around the world this week",
-      "link": "https://www.ewn.co.za/2026/12/22/el-nino-watch-the-impacts-around-the-world-this-week-2",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Jeremy Seekings| Bad faith or bad judgement: Will there be accountability for the high price UCT paid?",
-      "link": "https://www.news24.com/opinions/columnists/jeremy-seekings-bad-faith-or-bad-judgement-will-there-be-accountability-for-the-high-price-uct-paid-20261222/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "December workers: Meet petrol attendants & cashiers keeping Gauteng moving this season",
-      "link": "https://www.ewn.co.za/2026/12/22/december-workers-meet-petrol-attendants-cashiers-keeping-gauteng-moving-this-season",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Award-winning sauce maker aims for major retail shelves",
-      "link": "https://www.ewn.co.za/2026/12/22/award-winning-sauce-maker-aims-for-major-retail-shelves",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "US chip restrictions could disrupt global supplies: ASML",
-      "link": "https://www.ewn.co.za/2026/12/22/us-chip-restrictions-could-disrupt-global-supplies-asml",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "EWN"
       ],
       "published_at": "2026-12-22T00:00:00+02:00"
     }
