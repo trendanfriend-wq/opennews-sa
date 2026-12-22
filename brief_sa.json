@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:15:16.664484+02:00",
+  "generated_at": "2026-12-22T06:15:17.041052+02:00",
   "sa_count": 542,
   "hero_headline": "Brown Mogotsi\u2019s R10 000 bail bid hangs in balance as court reserves judgment",
   "sa_top": [
@@ -36,6 +36,26 @@
         "News24"
       ],
       "published_at": "2026-12-21T10:04:33+02:00"
+    },
+    {
+      "headline": "NEWS ANALYSIS | Parliament shows signs of stronger oversight, but questions remain over accountability",
+      "link": "https://www.timeslive.co.za/politics/2026-12-22-news-analysis-parliament-shows-signs-of-stronger-oversight-but-questions-remain-over-accountability/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T06:00:00+02:00"
+    },
+    {
+      "headline": "'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight",
+      "link": "https://www.ewn.co.za/2026/12/22/like-a-bad-film-latin-americans-deported-by-trump-to-the-car-rage-at-plight",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
     },
     {
       "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
@@ -108,6 +128,176 @@
       "published_at": "2026-12-21T17:14:42.113Z"
     },
     {
+      "headline": "\u2018This is an act of sabotage\u2019: Emfuleni mayor claims vandals out to derail coalition",
+      "link": "https://www.news24.com/southafrica/news/this-is-an-act-of-sabotage-emfuleni-mayor-claims-vandals-out-to-derail-coalition-20261221/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-21T16:51:57.079Z"
+    },
+    {
+      "headline": "The second great handover \u2014 when AI agents take autonomy from humans",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-the-second-great-handover-when-ai-agents-take-autonomy-from-humans/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-22T05:30+02:00"
+    },
+    {
+      "headline": "Lights, lollies, and letters to Santa: The Joburg homes spreading festive joy",
+      "link": "https://www.news24.com/southafrica/news/lights-lollies-and-letters-to-santa-the-joburg-homes-spreading-festive-joy-20261222/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
+      "headline": "Renaming Port Alfred could cost tourism industry dearly, operators warn",
+      "link": "https://www.news24.com/southafrica/news/renaming-port-alfred-could-cost-tourism-industry-dearly-operators-warn-20261222/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
+      "headline": "Sakeliga takes Icasa to court over 30% black ownership rule that could shut out Starlink",
+      "link": "https://www.news24.com/southafrica/news/sakeliga-takes-icasa-to-court-over-30-black-ownership-rule-that-could-shut-out-starlink-20261222/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
+      "headline": "INTERVIEW | \u2018Locals cannot afford to rent\u2019: De Lille sets out to tame Airbnb",
+      "link": "https://www.news24.com/southafrica/news/interview-locals-cannot-afford-to-rent-de-lille-sets-out-to-tame-airbnb-20261222/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
+      "headline": "Homecoming feasts turn into funerals as Eastern Cape initiation death toll rises",
+      "link": "https://www.news24.com/southafrica/news/homecoming-feasts-turn-into-funerals-as-eastern-cape-initiation-death-toll-rises-20261222/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
+      "headline": "Having a hacking panic attack? Pause and follow these top tips to protect your money",
+      "link": "https://www.news24.com/business/money/having-a-hacking-panic-attack-pause-and-follow-these-top-tips-to-protect-your-money-20261222/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
+      "headline": "Bradley Workman-Davies | Cutting pay to avoid retrenchments: What Distell ruling means",
+      "link": "https://www.news24.com/business/opinion/bradley-workman-davies-cutting-pay-to-avoid-retrenchments-what-distell-ruling-means-20261222/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
+      "headline": "Diabetes is SA\u2019s biggest killer: Does it need a society-level response like HIV?",
+      "link": "https://www.news24.com/business/economy/tue-am-22-dec-diabetes-is-sas-biggest-killer-does-it-need-a-society-level-response-like-hiv-20261222/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
+      "headline": "From people\u2019s democracy to elite arrangements \u2014 why mining communities remain unheard",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-21-from-peoples-democracy-to-elite-arrangements-why-mining-communities-remain-unheard/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-21T20:22+02:00"
+    },
+    {
+      "headline": "Holomisa wants answers after teen arrested for UDM councillor Luxolo Namette\u2019s murder",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-21-holomisa-wants-answers-after-teen-arrested-for-udm-councillor-luxolo-namettes-murder/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-21T20:11+02:00"
+    },
+    {
+      "headline": "Ex-US Marine extradited over alleged plot with South Africans to train Chinese pilots",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-21-ex-us-marine-extradited-over-alleged-plot-with-south-africans-to-train-chinese-pilots/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-21T20:03+02:00"
+    },
+    {
+      "headline": "Trash talk \u2014 SA\u2019s draft waste regulation revisions may leave informal reclaimers in lurch",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-21-trash-talk-sas-draft-waste-regulation-revisions-may-leave-informal-reclaimers-in-lurch/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-21T20:00+02:00"
+    },
+    {
+      "headline": "Data deep dive \u2014 R1.3bn in declared party donations unpacked",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-21-data-deep-dive-r13bn-in-declared-party-donations-unpacked/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-21T19:58+02:00"
+    },
+    {
+      "headline": "VERDICT | Backs to the wall, Proteas need Jansen firing to level the England Test series",
+      "link": "https://www.news24.com/sport/cricket/proteas/verdict-backs-to-the-wall-proteas-need-jansen-firing-to-level-the-england-test-series-20261222/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
+      "headline": "Mbekezeli Mbokazi returns home for third edition of his foundation\u2019s soccer tournament",
+      "link": "https://www.ewn.co.za/2026/12/22/mbekezeli-mbokazi-returns-home-for-third-edition-of-his-foundation-s-soccer-tournament",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
       "headline": "\u2018South Africa, you owe me nothing\u2019: Brandy pens emotional tribute to fans after tour",
       "link": "https://www.timeslive.co.za/tshisa-live/2026-12-21-south-africa-you-owe-me-nothing-brandy-pens-emotional-tribute-to-fans-after-tour/",
       "category": "news",
@@ -136,16 +326,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-21T16:54:27+02:00"
-    },
-    {
-      "headline": "\u2018This is an act of sabotage\u2019: Emfuleni mayor claims vandals out to derail coalition",
-      "link": "https://www.news24.com/southafrica/news/this-is-an-act-of-sabotage-emfuleni-mayor-claims-vandals-out-to-derail-coalition-20261221/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-21T16:51:57.079Z"
     },
     {
       "headline": "MK Party moves to lodge Phala Phala appeal papers in high court",
@@ -206,86 +386,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-21T14:29:20+02:00"
-    },
-    {
-      "headline": "From people\u2019s democracy to elite arrangements \u2014 why mining communities remain unheard",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-21-from-peoples-democracy-to-elite-arrangements-why-mining-communities-remain-unheard/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-21T20:22+02:00"
-    },
-    {
-      "headline": "Holomisa wants answers after teen arrested for UDM councillor Luxolo Namette\u2019s murder",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-21-holomisa-wants-answers-after-teen-arrested-for-udm-councillor-luxolo-namettes-murder/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-21T20:11+02:00"
-    },
-    {
-      "headline": "Ex-US Marine extradited over alleged plot with South Africans to train Chinese pilots",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-21-ex-us-marine-extradited-over-alleged-plot-with-south-africans-to-train-chinese-pilots/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-21T20:03+02:00"
-    },
-    {
-      "headline": "Trash talk \u2014 SA\u2019s draft waste regulation revisions may leave informal reclaimers in lurch",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-21-trash-talk-sas-draft-waste-regulation-revisions-may-leave-informal-reclaimers-in-lurch/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-21T20:00+02:00"
-    },
-    {
-      "headline": "Data deep dive \u2014 R1.3bn in declared party donations unpacked",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-21-data-deep-dive-r13bn-in-declared-party-donations-unpacked/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-21T19:58+02:00"
-    },
-    {
-      "headline": "AI smart glasses hit SA as Meta faces price, patchy connectivity and privacy problems",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-21-ai-smart-glasses-hit-sa-as-meta-faces-price-patchy-connectivity-and-privacy-problems/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-21T16:41+02:00"
-    },
-    {
-      "headline": "An accidental discovery 50 years ago showed we don\u2019t just hear with our ears",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-21-an-accidental-discovery-50-years-ago-showed-we-dont-just-hear-with-our-ears/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-21T16:30+02:00"
-    },
-    {
-      "headline": "\u2018Lets speak again after the next Test,\u2019 says Ackerman",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-21-lets-speak-again-after-the-next-test-says-ackerman/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T16:29:53+02:00"
     },
     {
       "headline": "No memorial service for Msawawa due to festive season, says family",
@@ -406,106 +506,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-21T10:16:44+02:00"
-    },
-    {
-      "headline": "Nine family members killed in road accident in KZN",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-nine-family-members-killed-in-road-accident-in-kzn/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T10:08:51+02:00"
-    },
-    {
-      "headline": "Spar breaks down R19m golden handshake paid to former CEO Angelo Swartz",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-21-spar-breaks-down-r19m-golden-handshake-paid-to-former-ceo-angelo-swartz/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T09:21:14+02:00"
-    },
-    {
-      "headline": "BMA sets record straight on viral Beitbridge \u2018chaos\u2019 video",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-bma-sets-the-record-straight-on-viral-beitbridge-chaos-video/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T08:27:41+02:00"
-    },
-    {
-      "headline": "Anglo wins legal fight over Zambia lead mine claims",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-21-anglo-wins-legal-fight-over-zambia-lead-mine-claims/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T08:21:34+02:00"
-    },
-    {
-      "headline": "Initiation school shut down after suspicious death, youths \u2018beaten\u2019",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-initiation-school-shut-down-after-suspicious-death-youths-beaten/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T08:01:00+02:00"
-    },
-    {
-      "headline": "Police arrest 4,721 road users in festive traffic crackdown",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-police-arrest-4721-road-users-in-festive-traffic-crackdown/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T07:50:47+02:00"
-    },
-    {
-      "headline": "Break-ups, divorce and the battle over money",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-break-ups-divorce-and-the-battle-over-money/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T05:00:00+02:00"
-    },
-    {
-      "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
-      "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2027-01-03T00:00:00+02:00"
-    },
-    {
-      "headline": "Western Province rugby faces liquidation threat as Dream World demands R175m debt repayment",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-21-western-province-rugby-faces-liquidation-threat-as-dream-world-demands-r175m-debt-repayment/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-21T19:57+02:00"
-    },
-    {
-      "headline": "The dead are not a footnote \u2014 a community\u2019s fight over graves and permits",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-21-the-dead-are-not-a-footnote-a-communitys-fight-over-graves-and-permits/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-21T14:05+02:00"
     }
   ]
 }
