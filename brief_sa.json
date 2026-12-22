@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T10:15:14.750128+02:00",
-  "sa_count": 549,
+  "generated_at": "2026-12-22T14:15:14.788934+02:00",
+  "sa_count": 554,
   "hero_headline": "WATCH LIVE | Special state funeral for renowned poet Mongane Wally Serote",
   "sa_top": [
     {
@@ -16,27 +16,26 @@
       "published_at": "2026-12-22T09:52:26+02:00"
     },
     {
-      "headline": "Brown Mogotsi\u2019s R10 000 bail bid hangs in balance as court reserves judgment",
-      "link": "https://www.ewn.co.za/2026/12/18/court-expected-to-deliver-judgment-on-nkosi-s-latest-bail-bid",
-      "category": "crime",
+      "headline": "More than 3.5-million vehicles currently unlicensed on SA roads",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-22-more-than-35-million-vehicles-currently-unlicensed-on-sa-roads/",
+      "category": "news",
       "community": false,
       "sources": [
-        "EWN",
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T10:46:10.002Z"
-    },
-    {
-      "headline": "SIU freezes assets of company linked to R219 million Moqhaka security tender",
-      "link": "https://www.ewn.co.za/2026/12/22/siu-freezes-over-r40m-in-assets-in-alleged-r219m-free-state-security-tender-fraud",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "EWN",
+        "TimesLIVE",
         "News24"
       ],
-      "published_at": "2026-12-22T00:00:00+02:00"
+      "published_at": "2026-12-22T11:08:15+02:00"
+    },
+    {
+      "headline": "Kaizer Chiefs coach Da Cruz considers bringing offensive players during transfer window",
+      "link": "https://www.ewn.co.za/2026/12/22/de-cruz-tells-kaizer-chiefs-players-to-wake-up-after-gallants-stalemate",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T11:08:05+02:00"
     },
     {
       "headline": "Musk, SpaceX begin distributing shares to millions of children in US",
@@ -50,6 +49,17 @@
       "published_at": "2026-12-22T09:04:22+02:00"
     },
     {
+      "headline": "SIU freezes assets of company linked to R219 million Moqhaka security tender",
+      "link": "https://www.ewn.co.za/2026/12/22/siu-freezes-over-r40m-in-assets-in-alleged-r219m-free-state-security-tender-fraud",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
       "headline": "Mabuyane reshuffles Eastern Cape cabinet as ANC acknowledges service delivery failures",
       "link": "https://www.timeslive.co.za/politics/2026-12-21-mabuyane-reshuffles-eastern-cape-cabinet-as-anc-acknowledges-service-delivery-failures/",
       "category": "politics",
@@ -59,6 +69,117 @@
         "News24"
       ],
       "published_at": "2026-12-21T20:30:15+02:00"
+    },
+    {
+      "headline": "Brown Mogotsi\u2019s R10 000 bail bid hangs in balance as court reserves judgment",
+      "link": "https://www.ewn.co.za/2026/12/18/court-expected-to-deliver-judgment-on-nkosi-s-latest-bail-bid",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-21T10:46:10.002Z"
+    },
+    {
+      "headline": "160,000 sign petition over Nsfas 2027 funding",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-160000-sign-petition-over-nsfas-2027-funding/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T13:36:25+02:00"
+    },
+    {
+      "headline": "City of Tshwane offers residents and businesses 70% debt write-off before year-end deadline",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-city-of-tshwane-offers-residents-and-businesses-70-debt-write-off-before-year-end-deadline/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T13:02:40+02:00"
+    },
+    {
+      "headline": "Correction and apology to DA and Ashor Sarupen",
+      "link": "https://www.timeslive.co.za/politics/2026-12-22-correction-and-apology-to-da-and-ashor-sarupen/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T12:50:24+02:00"
+    },
+    {
+      "headline": "R1.3bn boost for South African-led effort to develop next generation of TB vaccine",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-22-r13bn-boost-for-south-african-led-effort-to-develop-next-generation-of-tb-vaccine/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T12:42:39+02:00"
+    },
+    {
+      "headline": "Sun, sea and skin cancer: the lasting dangers of summer sun exposure",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-sun-sea-and-skin-cancer-the-lasting-dangers-of-summer-sun-exposure/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T12:27:04+02:00"
+    },
+    {
+      "headline": "Weskoppies electricity cut exposes financial management failures at Gauteng health department",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-weskoppies-electricity-cut-exposes-financial-management-failures-at-gauteng-health-department/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T11:45:24+02:00"
+    },
+    {
+      "headline": "City of Joburg beats December revenue target by R400m as cash coverage improves to 14 days",
+      "link": "https://www.timeslive.co.za/politics/2026-12-22-city-of-joburg-beats-december-revenue-target-by-r400m-as-cash-coverage-improves-to-14-days/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T11:38:41+02:00"
+    },
+    {
+      "headline": "Cape Town must be a beacon of hope, says Hill-Lewis",
+      "link": "https://www.news24.com/southafrica/news/cape-town-must-be-a-beacon-of-hope-says-hill-lewis-20261222/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T11:36:07.575Z"
+    },
+    {
+      "headline": "\u2018None of this happened overnight\u2019: Ezra turns self-belief into summer soundtrack",
+      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-22-none-of-this-happened-overnight-ezra-turns-self-belief-into-summer-soundtrack/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T11:09:53+02:00"
+    },
+    {
+      "headline": "Electricity minister blames monkeys, trees and faulty cables for Durban\u2019s blackout belt",
+      "link": "https://www.news24.com/politics/electricity-minister-blames-monkeys-trees-and-faulty-cables-for-durbans-blackout-belt-20261222/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T10:54:24.433Z"
     },
     {
       "headline": "WATCH LIVE | \u2018Shebeshxt\u2019 bail bid",
@@ -111,6 +232,16 @@
       "published_at": "2026-12-22T08:27:41+02:00"
     },
     {
+      "headline": "Former EFF councillor gunned down outside his KwaZulu-Natal home",
+      "link": "https://www.news24.com/politics/former-eff-councillor-gunned-down-outside-his-kwazulu-natal-home-20261222/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T08:23:50.948Z"
+    },
+    {
       "headline": "E coli in Death by Chocolate, Bar-One frozen desserts: manufacturer saves the day",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-ecoli-in-death-by-chocolate-bar-one-frozen-desserts-manufacturer-saves-the-day/",
       "category": "news",
@@ -151,6 +282,96 @@
       "published_at": "2026-12-22T06:00:00+02:00"
     },
     {
+      "headline": "If this is all there is, why not steal?",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-22-if-this-is-all-there-is-why-not-steal/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-22T13:45+02:00"
+    },
+    {
+      "headline": "Agoa was never ours to keep \u2014 Parliament must ratify the SADC Industry Protocol",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-22-agoa-was-never-ours-to-keep-parliament-must-ratify-the-sadc-industry-protocol/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-22T13:33+02:00"
+    },
+    {
+      "headline": "\u2018My name is Sorta, just that, they call me Peaceful\u2019",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-my-name-is-sorta-just-that-they-call-me-peaceful-1/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-22T11:09+02:00"
+    },
+    {
+      "headline": "Remembrance of Things Past",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-remembrance-of-things-past/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-22T08:40+02:00"
+    },
+    {
+      "headline": "The second great handover \u2014 when AI agents take autonomy from humans",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-the-second-great-handover-when-ai-agents-take-autonomy-from-humans/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-22T05:30+02:00"
+    },
+    {
+      "headline": "\u2018Fairytale stuff\u2019: adaptability key to Adelaide triumph, says NZ coach Rob Walter",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-22-fairytale-stuff-adaptability-key-to-adelaide-triumph-says-nz-coach-rob-walter/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T12:45:00+02:00"
+    },
+    {
+      "headline": "50 years ago, apartheid fallout sent repercussions around SA and global sport",
+      "link": "https://www.timeslive.co.za/sport/2026-12-22-50-years-ago-apartheid-fallout-sent-repercussions-around-sa-and-global-sport/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T12:26:06+02:00"
+    },
+    {
+      "headline": "Patient England to keep feet on ground, but Root braces for Proteas backlash",
+      "link": "https://www.news24.com/sport/cricket/proteas/patient-england-to-keep-feet-on-ground-but-root-braces-for-proteas-backlash-20261222/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T08:06:15.71Z"
+    },
+    {
+      "headline": "Search on for VW Golf driver who caused a major accident on the N2",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-search-on-for-vw-golf-driver-who-caused-a-major-accident-on-the-n2/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-22T07:47:35+02:00"
+    },
+    {
       "headline": "INTERVIEW | \u2018Locals cannot afford to rent\u2019: De Lille sets out to tame Airbnb",
       "link": "https://www.news24.com/southafrica/news/interview-locals-cannot-afford-to-rent-de-lille-sets-out-to-tame-airbnb-20261222/",
       "category": "news",
@@ -164,6 +385,16 @@
       "headline": "Bradley Workman-Davies | Cutting pay to avoid retrenchments: What Distell ruling means",
       "link": "https://www.news24.com/business/opinion/bradley-workman-davies-cutting-pay-to-avoid-retrenchments-what-distell-ruling-means-20261222/",
       "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
+      "headline": "Diabetes is SA\u2019s biggest killer: Does it need a society-level response like HIV?",
+      "link": "https://www.news24.com/business/economy/tue-am-22-dec-diabetes-is-sas-biggest-killer-does-it-need-a-society-level-response-like-hiv-20261222/",
+      "category": "business",
       "community": false,
       "sources": [
         "News24"
@@ -241,28 +472,8 @@
       "published_at": "2026-12-22T00:00:00+02:00"
     },
     {
-      "headline": "Remembrance of Things Past",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-22-remembrance-of-things-past/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-22T08:40+02:00"
-    },
-    {
-      "headline": "The second great handover \u2014 when AI agents take autonomy from humans",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-22-the-second-great-handover-when-ai-agents-take-autonomy-from-humans/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-22T05:30+02:00"
-    },
-    {
-      "headline": "Lights, lollies, and letters to Santa: The Joburg homes spreading festive joy",
-      "link": "https://www.news24.com/southafrica/news/lights-lollies-and-letters-to-santa-the-joburg-homes-spreading-festive-joy-20261222/",
+      "headline": "Jeremy Seekings| Bad faith or bad judgement: Will there be accountability for the high price UCT paid?",
+      "link": "https://www.news24.com/opinions/columnists/jeremy-seekings-bad-faith-or-bad-judgement-will-there-be-accountability-for-the-high-price-uct-paid-20261222/",
       "category": "news",
       "community": false,
       "sources": [
@@ -271,139 +482,9 @@
       "published_at": "2026-12-22T00:00:00+02:00"
     },
     {
-      "headline": "Renaming Port Alfred could cost tourism industry dearly, operators warn",
-      "link": "https://www.news24.com/southafrica/news/renaming-port-alfred-could-cost-tourism-industry-dearly-operators-warn-20261222/",
+      "headline": "December workers: Meet petrol attendants & cashiers keeping Gauteng moving this season",
+      "link": "https://www.ewn.co.za/2026/12/22/december-workers-meet-petrol-attendants-cashiers-keeping-gauteng-moving-this-season",
       "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Sakeliga takes Icasa to court over 30% black ownership rule that could shut out Starlink",
-      "link": "https://www.news24.com/southafrica/news/sakeliga-takes-icasa-to-court-over-30-black-ownership-rule-that-could-shut-out-starlink-20261222/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Homecoming feasts turn into funerals as Eastern Cape initiation death toll rises",
-      "link": "https://www.news24.com/southafrica/news/homecoming-feasts-turn-into-funerals-as-eastern-cape-initiation-death-toll-rises-20261222/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Having a hacking panic attack? Pause and follow these top tips to protect your money",
-      "link": "https://www.news24.com/business/money/having-a-hacking-panic-attack-pause-and-follow-these-top-tips-to-protect-your-money-20261222/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Diabetes is SA\u2019s biggest killer: Does it need a society-level response like HIV?",
-      "link": "https://www.news24.com/business/economy/tue-am-22-dec-diabetes-is-sas-biggest-killer-does-it-need-a-society-level-response-like-hiv-20261222/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Three siblings, 13 medals: Fencing family make their mark at nationals",
-      "link": "https://www.news24.com/southafrica/schools-hub/three-siblings-13-medals-fencing-family-make-their-mark-at-nationals-20261222/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Cape Town teenager, 16, dies after fall at nature reserve near Hermanus",
-      "link": "https://www.news24.com/southafrica/news/cape-town-teenager-16-dies-after-fall-at-nature-reserve-near-hermanus-20261222/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Anglo American beats class action appeal over lead poisoning in Zambia mine",
-      "link": "https://www.news24.com/business/companies/anglo-american-beats-class-action-appeal-over-lead-poisoning-in-zambia-mine-20261222/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "How Zille and Mashaba are  rewriting SA political campaigns",
-      "link": "https://www.news24.com/video/how-zille-and-mashaba-are-rewriting-sa-political-campaigns-20261222/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Business confidence recovers as more tourists arrive",
-      "link": "https://www.news24.com/business/economy/business-confidence-recovers-as-more-tourists-arrive-20261222/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Patient England to keep feet on ground, but Root braces for Proteas backlash",
-      "link": "https://www.news24.com/sport/cricket/proteas/patient-england-to-keep-feet-on-ground-but-root-braces-for-proteas-backlash-20261222/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T08:06:15.71Z"
-    },
-    {
-      "headline": "Search on for VW Golf driver who caused a major accident on the N2",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-search-on-for-vw-golf-driver-who-caused-a-major-accident-on-the-n2/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T07:47:35+02:00"
-    },
-    {
-      "headline": "VERDICT | Backs to the wall, Proteas need Jansen firing to level the England Test series",
-      "link": "https://www.news24.com/sport/cricket/proteas/verdict-backs-to-the-wall-proteas-need-jansen-firing-to-level-the-england-test-series-20261222/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Mbekezeli Mbokazi returns home for third edition of his foundation\u2019s soccer tournament",
-      "link": "https://www.ewn.co.za/2026/12/22/mbekezeli-mbokazi-returns-home-for-third-edition-of-his-foundation-s-soccer-tournament",
-      "category": "sport",
       "community": false,
       "sources": [
         "EWN"
@@ -411,104 +492,24 @@
       "published_at": "2026-12-22T00:00:00+02:00"
     },
     {
-      "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-21-openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script/",
-      "category": "tech",
+      "headline": "Award-winning sauce maker aims for major retail shelves",
+      "link": "https://www.ewn.co.za/2026/12/22/award-winning-sauce-maker-aims-for-major-retail-shelves",
+      "category": "business",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "EWN"
       ],
-      "published_at": "2026-12-21T20:37:17+02:00"
+      "published_at": "2026-12-22T00:00:00+02:00"
     },
     {
-      "headline": "Garth Brown previews new collaboration with Busi N at friendsmas",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-garth-brown-previews-new-collaboration-with-busi-n-at-friendsmas/",
-      "category": "news",
+      "headline": "US chip restrictions could disrupt global supplies: ASML",
+      "link": "https://www.ewn.co.za/2026/12/22/us-chip-restrictions-could-disrupt-global-supplies-asml",
+      "category": "world",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "EWN"
       ],
-      "published_at": "2026-12-21T20:35:35+02:00"
-    },
-    {
-      "headline": "From court battles to cuddles - Sello Maake kaNcube and Pearl Mbewe call off divorce",
-      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-21-from-court-battles-to-cuddles-sello-maake-kancube-and-pearl-mbewe-call-off-divorce/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T20:35:15+02:00"
-    },
-    {
-      "headline": "\u2018Every December they come\u2019: Woman alleges extortion by Joburg Water workers",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-every-december-they-come-woman-alleges-extortion-by-joburg-water-workers/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T20:32:57+02:00"
-    },
-    {
-      "headline": "Mogalakwena manager gets R500,000 bail in R71m probe",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-mogalakwena-manager-gets-r500000-bail-in-r71m-probe/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T20:31:54+02:00"
-    },
-    {
-      "headline": "Icasa seizes Jozi FM equipment in compliance crackdown",
-      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-21-icasa-seizes-jozi-fm-equipment-in-compliance-crackdown/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T20:31:27+02:00"
-    },
-    {
-      "headline": "\u2018South Africa, you owe me nothing\u2019: Brandy pens emotional tribute to fans after tour",
-      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-21-south-africa-you-owe-me-nothing-brandy-pens-emotional-tribute-to-fans-after-tour/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T17:07:22+02:00"
-    },
-    {
-      "headline": "Eight days without power: Joburg residents face bleak festive season",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-eight-days-without-power-joburg-residents-face-bleak-festive-season/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T17:04:11+02:00"
-    },
-    {
-      "headline": "More South Africans getting divorced as fewer tie the knot",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-21-more-south-africans-getting-divorced-as-fewer-tie-the-knot/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-21T16:54:27+02:00"
-    },
-    {
-      "headline": "\u2018This is an act of sabotage\u2019: Emfuleni mayor claims vandals out to derail coalition",
-      "link": "https://www.news24.com/southafrica/news/this-is-an-act-of-sabotage-emfuleni-mayor-claims-vandals-out-to-derail-coalition-20261221/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-21T16:51:57.079Z"
+      "published_at": "2026-12-22T00:00:00+02:00"
     }
   ]
 }
