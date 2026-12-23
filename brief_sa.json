@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-23T10:15:15.861168+02:00",
-  "sa_count": 555,
-  "hero_headline": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+  "generated_at": "2026-12-23T14:15:17.552395+02:00",
+  "sa_count": 552,
+  "hero_headline": "Nine killed in suspected zama zama shooting on West Rand",
   "sa_top": [
+    {
+      "headline": "Nine killed in suspected zama zama shooting on West Rand",
+      "link": "https://www.ewn.co.za/2026/12/23/police-at-scene-of-suspected-mass-shooting-in-joburgs-west-rand",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-23T14:02:42+02:00"
+    },
     {
       "headline": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
       "link": "https://www.dailymaverick.co.za/article/2026-12-23-clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96/",
@@ -15,15 +27,26 @@
       "published_at": "2026-12-23T09:05+02:00"
     },
     {
-      "headline": "Mashaba says Nigerian consulate disconnection is about by-law enforcement",
-      "link": "https://www.ewn.co.za/2026/12/23/mashaba-says-nigerian-consulate-disconnection-is-about-by-law-enforcement",
-      "category": "news",
+      "headline": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-23-tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-tech/",
+      "category": "tech",
       "community": false,
       "sources": [
-        "EWN",
+        "TimesLIVE",
         "News24"
       ],
-      "published_at": "2026-12-23T00:00:00+02:00"
+      "published_at": "2026-12-23T08:48:47+02:00"
+    },
+    {
+      "headline": "SA men\u2019s squash team \u2018incredibly proud\u2019 to finish 10th at World Team Championships",
+      "link": "https://dfa.co.za/sport/2026-12-22-south-african-men-secure-top-10-finish-at-world-team-squash-championships/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Diamond Fields Advertiser",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T13:00:21+02:00"
     },
     {
       "headline": "Judgment expected regarding Brown Mogotsi's bail bid",
@@ -33,6 +56,17 @@
       "sources": [
         "EWN",
         "News24"
+      ],
+      "published_at": "2026-12-23T00:00:00+02:00"
+    },
+    {
+      "headline": "Body found in Crocodile River after days-long search for missing Boksburg man",
+      "link": "https://www.news24.com/southafrica/news/body-found-in-crocodile-river-after-days-long-search-for-missing-boksburg-man-20261223/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24",
+        "TimesLIVE"
       ],
       "published_at": "2026-12-23T00:00:00+02:00"
     },
@@ -48,17 +82,6 @@
       "published_at": "2026-12-22T19:53:13+02:00"
     },
     {
-      "headline": "More than 3.5-million vehicles currently unlicensed on SA roads",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-22-more-than-35-million-vehicles-currently-unlicensed-on-sa-roads/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-22T11:08:15+02:00"
-    },
-    {
       "headline": "Special official funeral service for renowned poet, liberation struggle veteran Wally Serote",
       "link": "https://www.ewn.co.za/2026/12/22/special-official-funeral-service-for-renowned-poet-liberation-struggle-veteran-wally-serote",
       "category": "news",
@@ -68,6 +91,66 @@
         "News24"
       ],
       "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
+      "headline": "Parliament urges criminal probe into Mchunu, Mogotsi ties",
+      "link": "https://www.timeslive.co.za/politics/2026-12-23-parliament-urges-criminal-probe-into-mchunu-mogotsi-ties/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T12:40:35+02:00"
+    },
+    {
+      "headline": "Women dominate university graduations as male numbers fall",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-23-women-dominate-university-graduations-as-male-numbers-fall/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T11:48:30+02:00"
+    },
+    {
+      "headline": "Maumela asks High Court to slam brakes on any resale of his R10.1m Ferrari",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/maumela-asks-high-court-to-slam-brakes-on-any-resale-of-his-r101m-ferrari-20261223/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-23T11:35:43.225Z"
+    },
+    {
+      "headline": "RECORDED | Hangwani Maumela seeks to block auctioned car sale",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-23-watch-live-hangwani-maumela-seeks-to-block-auctioned-car-sale/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T10:55:38+02:00"
+    },
+    {
+      "headline": "Limpopo\u2019s surviving conjoined twin dies",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-23-limpopos-surviving-conjoined-twin-dies/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T10:21:20+02:00"
+    },
+    {
+      "headline": "\u2018He chose to be buried with me\u2019: Widow fights family over Thando Mngomeni Cape Town burial",
+      "link": "https://www.news24.com/southafrica/news/he-chose-to-be-buried-with-me-widow-fights-family-over-thando-mngomeni-cape-town-burial-20261223/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-23T09:57:52.763Z"
     },
     {
       "headline": "Transnet\u2019s first-half loss widens despite improved rail volumes",
@@ -120,16 +203,6 @@
       "published_at": "2026-12-23T09:10:44+02:00"
     },
     {
-      "headline": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-23-tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-tech/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-23T08:48:47+02:00"
-    },
-    {
       "headline": "Road accidents account for nearly 80% of severe brain injuries in children, study finds",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-23-road-accidents-account-for-nearly-80-of-severe-brain-injuries-in-children-study-finds/",
       "category": "news",
@@ -138,6 +211,106 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-23T07:00:00+02:00"
+    },
+    {
+      "headline": "NSFAS reporting puts spotlight on scheme\u2019s dodgy spending habits",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-23-nsfas-reporting-puts-spotlight-on-schemes-dodgy-spending-habits/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-23T11:42+02:00"
+    },
+    {
+      "headline": "Avengers: Doomsday \u2014 the MCU\u2019s biggest ensemble yet, but where are the stakes?",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-23-avengers-doomsday-the-mcus-biggest-ensemble-yet-but-where-are-the-stakes/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-23T11:30+02:00"
+    },
+    {
+      "headline": "The semaglutide quality question is settled \u2014 now SA must get it to public-sector diabetes patients",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-23-the-semaglutide-quality-question-is-settled-now-sa-must-get-it-to-public-sector-diabetes-patients/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-23T11:22+02:00"
+    },
+    {
+      "headline": "Pensioners are not taxed twice \u2014 ask any tax practitioner",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-23-pensioners-are-not-taxed-twice-ask-any-tax-practitioner-1/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-23T11:16+02:00"
+    },
+    {
+      "headline": "A Year in Pictures: Our angry planet",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-23-a-year-in-pictures-our-angry-planet-2/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-23T05:30+02:00"
+    },
+    {
+      "headline": "Sporty new styling kit for Chery Tiggo 4 Cross in SA",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-23-sporty-new-styling-kit-for-chery-tiggo-4-cross-in-sa/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T13:58:05+02:00"
+    },
+    {
+      "headline": "Mnguni edges Qeqe in split-point thriller in Steve Tshwete Boxing League quarters",
+      "link": "https://www.timeslive.co.za/sport/2026-12-23-mnguni-edges-qeqe-in-split-point-thriller-in-steve-tshwete-boxing-league-quarters/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T13:40:00+02:00"
+    },
+    {
+      "headline": "Four players likely to benefit from the upcoming transfer window",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-23-four-players-likely-to-benefit-from-the-upcoming-transfer-window/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T13:02:58+02:00"
+    },
+    {
+      "headline": "Manchester City appeal hearing ends, decision due next month",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-23-manchester-city-appeal-hearing-ends-decision-due-next-month/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T08:46:29+02:00"
+    },
+    {
+      "headline": "WATCH | Markram failing, Marques flying and where Proteas really lost 1st England Test",
+      "link": "https://www.news24.com/sport/cricket/proteas/watch-markram-failing-marques-flying-and-where-proteas-really-lost-1st-england-test-20261223/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-23T06:04:05.699Z"
     },
     {
       "headline": "\u2018If she can\u2019t have him, nobody can\u2019: Ex-girlfriend\u2019s words haunt Brent Andrews\u2019 family",
@@ -153,6 +326,16 @@
       "headline": "Is KZN rates enforcer a rates dodger? IFP councillor\u2019s family business faces R1.95m bill",
       "link": "https://www.news24.com/politics/is-kzn-rates-enforcer-a-rates-dodger-ifp-councillors-family-business-faces-r195m-bill-20261223/",
       "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-23T00:00:00+02:00"
+    },
+    {
+      "headline": "Martin Dippenaar | AI is changing the cryptography timeline. Are you ready?",
+      "link": "https://www.news24.com/business/opinion/martin-dippenaar-ai-is-changing-the-cryptography-timeline-are-you-ready-20261223/",
+      "category": "tech",
       "community": false,
       "sources": [
         "News24"
@@ -200,9 +383,9 @@
       "published_at": "2026-12-23T00:00:00+02:00"
     },
     {
-      "headline": "Police at scene of suspected mass shooting in Joburg's West Rand",
-      "link": "https://www.ewn.co.za/2026/12/23/police-at-scene-of-suspected-mass-shooting-in-joburgs-west-rand",
-      "category": "business",
+      "headline": "Mashaba says Nigerian consulate disconnection is about by-law enforcement",
+      "link": "https://www.ewn.co.za/2026/12/23/mashaba-says-nigerian-consulate-disconnection-is-about-by-law-enforcement",
+      "category": "news",
       "community": false,
       "sources": [
         "EWN"
@@ -230,154 +413,34 @@
       "published_at": "2026-12-23T00:00:00+02:00"
     },
     {
-      "headline": "A Year in Pictures: Our angry planet",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-23-a-year-in-pictures-our-angry-planet-2/",
+      "headline": "South Africa set to return to G20 in 2027 under UK presidency",
+      "link": "https://www.ewn.co.za/2026/12/23/south-africa-set-to-return-to-g20-in-2027-under-uk-presidency",
       "category": "news",
       "community": false,
       "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-23T05:30+02:00"
-    },
-    {
-      "headline": "Chained doors, cracked floors: Inside Sedibeng\u2019s crumbling Vereeniging City Hall",
-      "link": "https://www.news24.com/southafrica/news/chained-doors-cracked-floors-inside-sedibengs-crumbling-vereeniging-city-hall-20261223/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
+        "EWN"
       ],
       "published_at": "2026-12-23T00:00:00+02:00"
     },
     {
-      "headline": "Inadequate firefighting fleet puts thousands of lives at risk in Eastern Cape",
-      "link": "https://www.news24.com/southafrica/news/inadequate-firefighting-fleet-puts-thousands-of-lives-at-risk-in-eastern-cape-20261223/",
-      "category": "news",
+      "headline": "Diego Maradona's death: 6 members of medical team sentenced to up to 10 years in prison",
+      "link": "https://www.ewn.co.za/2026/12/23/diego-maradonas-death-6-members-of-medical-team-sentenced-to-up-to-10-years-in-prison",
+      "category": "crime",
       "community": false,
       "sources": [
-        "News24"
+        "EWN"
       ],
       "published_at": "2026-12-23T00:00:00+02:00"
     },
     {
-      "headline": "Mbeki bids farewell to Serote: \u2018A true and tested revolutionary\u2019 with \u2018a beautiful soul\u2019",
-      "link": "https://www.news24.com/politics/mbeki-bids-farewell-to-serote-a-true-and-tested-revolutionary-with-a-beautiful-soul-20261223/",
-      "category": "news",
+      "headline": "US call Greenland PM's kidnapping fears 'absurd'",
+      "link": "https://www.ewn.co.za/2026/12/23/us-call-greenland-pms-kidnapping-fears-absurd",
+      "category": "crime",
       "community": false,
       "sources": [
-        "News24"
+        "EWN"
       ],
       "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "Settling your car loan early? Give your bank 3 months\u2019 notice",
-      "link": "https://www.news24.com/business/money/settling-your-car-loan-early-give-your-bank-3-months-notice-20261223/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "Martin Dippenaar | AI is changing the cryptography timeline. Are you ready?",
-      "link": "https://www.news24.com/business/opinion/martin-dippenaar-ai-is-changing-the-cryptography-timeline-are-you-ready-20261223/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "South Africa\u2019s next gold rush lies in its old mine dumps",
-      "link": "https://www.news24.com/business/companies/south-africas-next-gold-rush-lies-in-its-old-mine-dumps-20261223/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "Bunny and Bongo\u2019s journey to new joy and dinky donkey fame",
-      "link": "https://www.news24.com/life/news/bunny-and-bongos-journey-to-new-joy-and-dinky-donkey-fame-20261223/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "Swellendam cyclists find freedom and pride on two wheels",
-      "link": "https://www.news24.com/brandstory/partner-content/swellendam-cyclists-find-freedom-and-pride-on-two-wheels-20261223/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "Severe thunderstorms threaten to dampen festive season beach days in eThekwini",
-      "link": "https://www.news24.com/southafrica/news/severe-thunderstorms-threaten-to-dampen-festive-season-beach-days-in-ethekwini-20261223/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "Bitcoin rallies after Anthropic releases \u2018rough notes\u2019 on how to quantum-proof digital wallets",
-      "link": "https://www.news24.com/business/tech/bitcoin-rallies-after-anthropic-releases-rough-notes-on-how-to-quantum-proof-digital-wallets-20261223/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "Reader Home | Light meets privacy in this art lover\u2019s retirement retreat",
-      "link": "https://www.news24.com/life/home/decor/readerhomes/reader-home-light-meets-privacy-in-this-art-lovers-retirement-retreat-20261223/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "Manchester City appeal hearing ends, decision due next month",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-23-manchester-city-appeal-hearing-ends-decision-due-next-month/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-23T08:46:29+02:00"
-    },
-    {
-      "headline": "WATCH | Markram failing, Marques flying and where Proteas really lost 1st England Test",
-      "link": "https://www.news24.com/sport/cricket/proteas/watch-markram-failing-marques-flying-and-where-proteas-really-lost-1st-england-test-20261223/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T06:04:05.699Z"
-    },
-    {
-      "headline": "Body of missing Gauteng tourist found in Crocodile River in Mpumalanga",
-      "link": "https://www.timeslive.co.za/news/2026-12-22-body-of-missing-gauteng-tourist-found-in-crocodile-river-in-mpumalanga/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T18:10:32+02:00"
     },
     {
       "headline": "\u2018A new chapter awaits\u2019: Thando Thabethe leaves radio to pursue acting full-time",
@@ -448,66 +511,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-22T15:51:28+02:00"
-    },
-    {
-      "headline": "Safety warning over baby monitor cables",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-22-safety-warning-over-baby-monitor-cables/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T14:46:54+02:00"
-    },
-    {
-      "headline": "160,000 sign petition over Nsfas 2027 funding",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-160000-sign-petition-over-nsfas-2027-funding/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T13:36:25+02:00"
-    },
-    {
-      "headline": "City of Tshwane offers residents and businesses 70% debt write-off before year-end deadline",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-city-of-tshwane-offers-residents-and-businesses-70-debt-write-off-before-year-end-deadline/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T13:02:40+02:00"
-    },
-    {
-      "headline": "Correction and apology to DA and Ashor Sarupen",
-      "link": "https://www.timeslive.co.za/politics/2026-12-22-correction-and-apology-to-da-and-ashor-sarupen/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T12:50:24+02:00"
-    },
-    {
-      "headline": "R1.3bn boost for South African-led effort to develop next generation of TB vaccine",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-22-r13bn-boost-for-south-african-led-effort-to-develop-next-generation-of-tb-vaccine/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T12:42:39+02:00"
-    },
-    {
-      "headline": "Sun, sea and skin cancer: the lasting dangers of summer sun exposure",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-sun-sea-and-skin-cancer-the-lasting-dangers-of-summer-sun-exposure/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T12:27:04+02:00"
     }
   ]
 }
