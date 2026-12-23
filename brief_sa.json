@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T14:15:17.552395+02:00",
-  "sa_count": 552,
+  "generated_at": "2026-12-23T18:15:29.363354+02:00",
+  "sa_count": 547,
   "hero_headline": "Nine killed in suspected zama zama shooting on West Rand",
   "sa_top": [
     {
@@ -14,6 +14,17 @@
         "News24"
       ],
       "published_at": "2026-12-23T14:02:42+02:00"
+    },
+    {
+      "headline": "SA Corporate swaps industrial property for R1.4bn in residential estates",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-23-sa-corporate-swaps-industrial-property-for-r14bn-in-residential-estates/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-23T15:49:15+02:00"
     },
     {
       "headline": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
@@ -60,17 +71,6 @@
       "published_at": "2026-12-23T00:00:00+02:00"
     },
     {
-      "headline": "Body found in Crocodile River after days-long search for missing Boksburg man",
-      "link": "https://www.news24.com/southafrica/news/body-found-in-crocodile-river-after-days-long-search-for-missing-boksburg-man-20261223/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
       "headline": "Attorney and advocate accused of bribing magistrate granted R2,000 bail",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-attorney-and-advocate-accused-of-bribing-magistrate-granted-r2000-bail/",
       "category": "crime",
@@ -91,6 +91,86 @@
         "News24"
       ],
       "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
+      "headline": "Nsfas crisis could spark university shutdowns as students risk losing places in 2027, expert warns",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-23-nsfas-crisis-could-spark-university-shutdowns-as-students-risk-losing-places-in-2027-expert-warns/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T17:50:49+02:00"
+    },
+    {
+      "headline": "WATCH | Herman Mashaba takes the plunge at reopened Jabulani pool",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-23-watch-herman-mashaba-takes-the-plunge-at-reopened-jabulani-pool/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T17:49:55+02:00"
+    },
+    {
+      "headline": "Bloem dad\u2019s heartbreak: My wife\u2019s just had another baby - but I can\u2019t cuddle it because any virus could kill me",
+      "link": "https://www.news24.com/life/bloem-dads-heartbreak-my-wifes-just-had-another-baby-but-i-cant-cuddle-it-because-any-virus-could-kill-me-20261223/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-23T16:00:00Z"
+    },
+    {
+      "headline": "Tshwane customer care centres close, but emergency services remain available",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-23-tshwane-customer-care-centres-close-but-emergency-services-remain-available/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T15:39:23+02:00"
+    },
+    {
+      "headline": "Former TMPD officer \u2018Gagash\u2019 granted R100k bail",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-23-former-tmpd-officer-gagash-granted-r100000-bail/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T15:10:16+02:00"
+    },
+    {
+      "headline": "Cape Town\u2019s global tourism appeal boosts jobs, investment and economic ambitions",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-23-cape-towns-global-tourism-appeal-boosts-jobs-investment-and-economic-ambitions/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T14:49:52+02:00"
+    },
+    {
+      "headline": "\u2018I will forever be grateful\u2019: Mo Flava marks 20 years on radio",
+      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-23-i-will-forever-be-grateful-mo-flava-marks-20-years-on-radio/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T14:30:26+02:00"
+    },
+    {
+      "headline": "32 years without government help, then a bridge that lasted 16 days for Eastern Cape village",
+      "link": "https://www.news24.com/southafrica/news/32-years-without-government-help-then-a-bridge-that-lasted-16-days-for-eastern-cape-village-20261223/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-23T14:24:57.347Z"
     },
     {
       "headline": "Parliament urges criminal probe into Mchunu, Mogotsi ties",
@@ -173,16 +253,6 @@
       "published_at": "2026-12-23T09:38:56+02:00"
     },
     {
-      "headline": "WATCH LIVE | Former TMPD officer \u2018Gagash\u2019 in court",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-23-watch-live-former-tmpd-officer-gagash-in-court/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-23T09:35:04+02:00"
-    },
-    {
       "headline": "Writing coal\u2019s obituary? Not so fast, say Asia\u2019s three biggest users",
       "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-23-writing-coals-obituary-not-so-fast-say-asias-three-biggest-users/",
       "category": "business",
@@ -211,6 +281,26 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-23T07:00:00+02:00"
+    },
+    {
+      "headline": "The last works of Tamlin Blake \u2014 an unfinished conversation with eternity",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-23-the-last-works-of-tamlin-blake-an-unfinished-conversation-with-eternity/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-23T17:13+02:00"
+    },
+    {
+      "headline": "Bruce Fordyce pumped for Comrades centenary \u2014 \u2018it\u2019s no longer just a marathon\u2019",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-23-bruce-fordyce-pumped-for-comrades-centenary-its-no-longer-just-a-marathon/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-23T16:50+02:00"
     },
     {
       "headline": "NSFAS reporting puts spotlight on scheme\u2019s dodgy spending habits",
@@ -253,14 +343,34 @@
       "published_at": "2026-12-23T11:16+02:00"
     },
     {
-      "headline": "A Year in Pictures: Our angry planet",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-23-a-year-in-pictures-our-angry-planet-2/",
-      "category": "news",
+      "headline": "Marco and Markram must make a stand for Proteas on home ground",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-23-marco-and-markram-must-make-a-stand-for-proteas-on-home-ground/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-23T05:30+02:00"
+      "published_at": "2026-12-23T16:45:27+02:00"
+    },
+    {
+      "headline": "From the stadium to the wedding: 5 sports stars who tied the knot in 2026",
+      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-23-from-the-stadium-to-the-wedding-5-sports-stars-who-tied-the-knot-in-2026/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T15:16:18+02:00"
+    },
+    {
+      "headline": "Tinkler and Durban City part ways\u00a0after string of poor results",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-23-tinkler-and-durban-city-part-ways-after-a-string-of-poor-results/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T14:30:49+02:00"
     },
     {
       "headline": "Sporty new styling kit for Chery Tiggo 4 Cross in SA",
@@ -401,116 +511,6 @@
         "EWN"
       ],
       "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "AI hoaxes imitate Nigerian newspapers ahead of elections",
-      "link": "https://www.ewn.co.za/2026/12/23/ai-hoaxes-imitate-nigerian-newspapers-ahead-of-elections",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "South Africa set to return to G20 in 2027 under UK presidency",
-      "link": "https://www.ewn.co.za/2026/12/23/south-africa-set-to-return-to-g20-in-2027-under-uk-presidency",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "Diego Maradona's death: 6 members of medical team sentenced to up to 10 years in prison",
-      "link": "https://www.ewn.co.za/2026/12/23/diego-maradonas-death-6-members-of-medical-team-sentenced-to-up-to-10-years-in-prison",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "US call Greenland PM's kidnapping fears 'absurd'",
-      "link": "https://www.ewn.co.za/2026/12/23/us-call-greenland-pms-kidnapping-fears-absurd",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "\u2018A new chapter awaits\u2019: Thando Thabethe leaves radio to pursue acting full-time",
-      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-22-a-new-chapter-awaits-thando-thabethe-leaves-radio-to-pursue-acting-full-time/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T17:09:26+02:00"
-    },
-    {
-      "headline": "Woman\u2019s body with shark bites, head injuries washes up at Durban nature reserve",
-      "link": "https://www.news24.com/southafrica/news/womans-body-with-shark-bites-head-injuries-washes-up-at-durban-nature-reserve-20261222/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-22T17:04:30.451Z"
-    },
-    {
-      "headline": "\u2018What happens when they run out?\u2019: Medicine supply crisis leaves patients and families in distress",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-22-what-happens-when-they-run-out-medicine-supply-crisis-leaves-patients-and-families-in-distress/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T16:59:41+02:00"
-    },
-    {
-      "headline": "\u2018It\u2019s not an insult to be gay\u2019: McKenzie hits back at The Kiffness petition, defends geographical name changes",
-      "link": "https://www.timeslive.co.za/politics/2026-12-22-its-not-an-insult-to-be-gay-mckenzie-hits-back-at-the-kiffness-petition-defends-geographical-name-changes/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T16:40:03+02:00"
-    },
-    {
-      "headline": "Another blow for \u2018frivolous and vexatious\u2019 litigation against justice David Unterhalter",
-      "link": "https://www.timeslive.co.za/news/2026-12-22-another-blow-for-frivolous-and-vexatious-litigation-against-justice-unterhalter/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T16:00:08+02:00"
-    },
-    {
-      "headline": "OLIVER METH | Felix Hlophe\u2019s mistake could have been Gagasi FM\u2019s teaching moment",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-22-oliver-meth-felix-hlophes-mistake-could-have-been-gagasi-fms-teaching-moment/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T15:58:43+02:00"
-    },
-    {
-      "headline": "ANALYSIS | Chastened by US midterms, data centre industry tries to win over wary Americans",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-22-analysis-chastened-by-us-midterms-data-centre-industry-tries-to-win-over-wary-americans/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-22T15:51:28+02:00"
     }
   ]
 }
