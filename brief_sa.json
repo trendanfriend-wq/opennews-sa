@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T18:15:18.538593+02:00",
-  "sa_count": 548,
+  "generated_at": "2026-12-24T22:15:16.288517+02:00",
+  "sa_count": 544,
   "hero_headline": "Six people killed by lightning during football match in Limpopo",
   "sa_top": [
     {
@@ -14,6 +14,28 @@
         "News24"
       ],
       "published_at": "2026-12-24T08:22:17+02:00"
+    },
+    {
+      "headline": "Daughter arrested for murder of her 64-year-old mother in Limpopo",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-daughter-arrested-for-murder-of-her-64-year-old-mother-in-limpopo/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-24T19:20:54+02:00"
+    },
+    {
+      "headline": "Sahpra recalls falsified blood pressure medication",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-sahpra-recalls-falsified-blood-pressure-medication/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-24T18:15:51+02:00"
     },
     {
       "headline": "NSFAS has 533,000 employed debtors not repaying historical student loans",
@@ -49,6 +71,17 @@
       "published_at": "2026-12-24T10:55:49.861Z"
     },
     {
+      "headline": "Hot and unbothered, Cape Town gets into summer mode",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-24-hot-and-unbothered-cape-town-gets-into-summer-mode/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "CapeTowner"
+      ],
+      "published_at": "2026-12-24T10:48+02:00"
+    },
+    {
       "headline": "Anglo extends suspension of Los Bronces copper mine operations",
       "link": "https://www.timeslive.co.za/news/business/2026-12-24-anglo-extends-suspension-of-los-bronces-copper-mine-operations/",
       "category": "news",
@@ -71,28 +104,6 @@
       "published_at": "2026-12-24T09:30:24+02:00"
     },
     {
-      "headline": "Hot and unbothered, Cape Town gets into summer mode",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-24-hot-and-unbothered-cape-town-gets-into-summer-mode/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "CapeTowner"
-      ],
-      "published_at": "2026-12-24T10:48+02:00"
-    },
-    {
-      "headline": "Jansen and Mulder must bounce back as Proteas seek redemption against England",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-23-jansen-and-mulder-must-bounce-back-as-proteas-seek-redemption-against-england/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "News24"
-      ],
-      "published_at": "2026-12-23T18:18+02:00"
-    },
-    {
       "headline": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
       "link": "https://www.dailymaverick.co.za/article/2026-12-23-clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96/",
       "category": "news",
@@ -102,6 +113,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-23T09:05+02:00"
+    },
+    {
+      "headline": "Suspect held on gun, drugs, explosives charges as Toekomsrus mass killing probe continues",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/suspect-held-on-gun-drugs-explosives-charges-as-toekomsrus-mass-killing-probe-continues-20261224/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T19:28:01.066Z"
     },
     {
       "headline": "\u2018Lightning struck the tree we were sheltering under\u2019: Limpopo survivor recounts deadly incident",
@@ -264,56 +285,6 @@
       "published_at": "2026-12-24T10:51:24+02:00"
     },
     {
-      "headline": "What to do in a lightning storm: tips to keep safe and help others",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-what-to-do-in-a-lightning-storm-tips-to-keep-safe-and-help-others/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T10:01:35+02:00"
-    },
-    {
-      "headline": "Gold drifts higher as dollar rally pauses",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-24-gold-drifts-higher-as-dollar-rally-pauses/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T09:43:16+02:00"
-    },
-    {
-      "headline": "Bullet-ridden Porsche Cayenne: victim identified as Rutendo Matinyarare",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-bullet-ridden-porsche-cayenne-victim-identified-as-rutendo-matinyarare/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T07:43:12+02:00"
-    },
-    {
-      "headline": "Toys for toddlers: how to help children play for learning",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-toys-for-toddlers-how-to-help-children-play-for-learning/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T07:35:53+02:00"
-    },
-    {
-      "headline": "Zimbabwean activist one of two men killed in Atteridgeville shooting",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/zimbabwean-activist-one-of-two-men-killed-in-atteridgeville-shooting-20261224/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T05:18:32.812Z"
-    },
-    {
       "headline": "Special official funeral service for renowned poet, liberation struggle veteran Wally Serote",
       "link": "https://www.ewn.co.za/2026/12/22/special-official-funeral-service-for-renowned-poet-liberation-struggle-veteran-wally-serote",
       "category": "news",
@@ -323,6 +294,16 @@
         "News24"
       ],
       "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
+      "headline": "Police follow leads after Shauwn Mkhize\u2019s influencer stepdaughter is murdered in Joburg",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-24-police-follow-leads-after-shauwn-mkhizes-influencer-stepdaughter-is-murdered-in-joburg/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-24T21:06+02:00"
     },
     {
       "headline": "US, China agree to extend trade truce for 6 months despite chip tensions",
@@ -345,14 +326,14 @@
       "published_at": "2026-12-24T13:31+02:00"
     },
     {
-      "headline": "A year full of heart, a personal best, and curtain calls for you",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-24-mind-the-gap-your-food-editors-most-read-stories-of-2026/",
-      "category": "news",
+      "headline": "England debutant Tribe falls ill before start of second Test against Proteas",
+      "link": "https://www.news24.com/sport/cricket/proteas/england-debutant-tribe-falls-ill-before-start-of-second-test-against-proteas-20261224/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "News24"
       ],
-      "published_at": "2026-12-24T10:00+02:00"
+      "published_at": "2026-12-24T17:01:35.304Z"
     },
     {
       "headline": "Bavuma wants Proteas to live up to the standards they\u2019ve created",
@@ -395,14 +376,44 @@
       "published_at": "2026-12-24T11:47:46.56Z"
     },
     {
-      "headline": "Saka closing in on festive return for Arsenal",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-24-saka-closing-in-on-festive-return-for-arsenal/",
-      "category": "sport",
+      "headline": "What to do in a lightning storm: tips to keep safe and help others",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-what-to-do-in-a-lightning-storm-tips-to-keep-safe-and-help-others/",
+      "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-24T08:06:26+02:00"
+      "published_at": "2026-12-24T10:01:35+02:00"
+    },
+    {
+      "headline": "Gold drifts higher as dollar rally pauses",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-24-gold-drifts-higher-as-dollar-rally-pauses/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T09:43:16+02:00"
+    },
+    {
+      "headline": "Bullet-ridden Porsche Cayenne: victim identified as Rutendo Matinyarare",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-bullet-ridden-porsche-cayenne-victim-identified-as-rutendo-matinyarare/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T07:43:12+02:00"
+    },
+    {
+      "headline": "Toys for toddlers: how to help children play for learning",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-toys-for-toddlers-how-to-help-children-play-for-learning/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T07:35:53+02:00"
     },
     {
       "headline": "Gun violence claims 8 lives a day in Western Cape as experts warn of escalating crisis",
@@ -413,6 +424,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-24T06:00:00+02:00"
+    },
+    {
+      "headline": "Zimbabwean activist one of two men killed in Atteridgeville shooting",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/zimbabwean-activist-one-of-two-men-killed-in-atteridgeville-shooting-20261224/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T05:18:32.812Z"
     },
     {
       "headline": "Mpumelelo Mkhabela | A party in crisis cannot solve the nation\u2019s crises",
@@ -488,26 +509,6 @@
       "headline": "JMPD arrests six suspects for cable theft and infrastructure tampering",
       "link": "https://www.ewn.co.za/2026/12/24/jmpd-arrests-six-suspects-for-cable-theft-and-infrastructure-tampering",
       "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Police launch murder probe after nine bodies found in Gauteng mining holes",
-      "link": "https://www.ewn.co.za/2026/12/24/police-launch-murder-probe-after-nine-bodies-found-in-randfontein-mining-holes",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "COGTA bemoans customary summer initiation deaths in SA",
-      "link": "https://www.ewn.co.za/2026/12/24/cogta-bemoans-customary-summer-initiation-deaths-in-sa",
-      "category": "news",
       "community": false,
       "sources": [
         "EWN"
