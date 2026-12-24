@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T10:15:17.753593+02:00",
-  "sa_count": 553,
+  "generated_at": "2026-12-24T14:15:18.077017+02:00",
+  "sa_count": 550,
   "hero_headline": "Six people killed by lightning during football match in Limpopo",
   "sa_top": [
     {
@@ -16,15 +16,48 @@
       "published_at": "2026-12-24T08:22:17+02:00"
     },
     {
-      "headline": "Nine killed in suspected zama zama shooting on West Rand",
-      "link": "https://www.ewn.co.za/2026/12/23/police-at-scene-of-suspected-mass-shooting-in-joburgs-west-rand",
+      "headline": "Three men shot dead in vehicle in Delft South",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-three-men-shot-dead-in-vehicle-in-delft-south/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-24T11:40:39+02:00"
+    },
+    {
+      "headline": "Anglo extends suspension of Los Bronces copper mine operations",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-24-anglo-extends-suspension-of-los-bronces-copper-mine-operations/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-24T10:14:14+02:00"
+    },
+    {
+      "headline": "FirstRand selects preferred bidder for Aldermore Group",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-24-firstrand-selects-preferred-bidder-for-aldermore-group/",
       "category": "business",
       "community": false,
       "sources": [
-        "EWN",
-        "TimesLIVE"
+        "TimesLIVE",
+        "News24"
       ],
-      "published_at": "2026-12-23T14:02:42+02:00"
+      "published_at": "2026-12-24T09:30:24+02:00"
+    },
+    {
+      "headline": "Hot and unbothered, Cape Town gets into summer mode",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-24-hot-and-unbothered-cape-town-gets-into-summer-mode/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "CapeTowner"
+      ],
+      "published_at": "2026-12-24T10:48+02:00"
     },
     {
       "headline": "Jansen and Mulder must bounce back as Proteas seek redemption against England",
@@ -38,17 +71,6 @@
       "published_at": "2026-12-23T18:18+02:00"
     },
     {
-      "headline": "SA men\u2019s squash team \u2018incredibly proud\u2019 to finish 10th at World Team Championships",
-      "link": "https://dfa.co.za/sport/2026-12-22-south-african-men-secure-top-10-finish-at-world-team-squash-championships/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Diamond Fields Advertiser",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-23T13:00:21+02:00"
-    },
-    {
       "headline": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
       "link": "https://www.dailymaverick.co.za/article/2026-12-23-clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96/",
       "category": "news",
@@ -60,14 +82,104 @@
       "published_at": "2026-12-23T09:05+02:00"
     },
     {
-      "headline": "Anglo extends suspension of Los Bronces copper mine operations",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-24-anglo-extends-suspension-of-los-bronces-copper-mine-operations/",
+      "headline": "\u2018We are living in fear\u2019: Toekomsrus residents seek help after nine bodies found",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-we-are-living-in-fear-toekomsrus-residents-seek-help-after-nine-bodies-found/",
       "category": "news",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-24T10:14:14+02:00"
+      "published_at": "2026-12-24T13:22:53+02:00"
+    },
+    {
+      "headline": "Minister held liable after patrol boat kills abalone poacher",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-minister-held-liable-after-patrol-boat-kills-abalone-poacher/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T12:59:47+02:00"
+    },
+    {
+      "headline": "South Africans released after Seychelles luggage saga",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-south-africans-released-after-seychelles-luggage-saga/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T12:39:37+02:00"
+    },
+    {
+      "headline": "Who did well in the Premiership as the year draw to a close",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-24-who-did-well-in-the-premiership-as-the-year-draw-to-a-close/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T12:30:35+02:00"
+    },
+    {
+      "headline": "Tyre giant Pirelli loses appeal over R3.7m waste fees",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-tyre-giant-pirelli-loses-appeal-over-r37m-waste-fees/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T12:01:45+02:00"
+    },
+    {
+      "headline": "Record global coal demand creates opportunity for SA exports",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-24-record-global-coal-demand-creates-opportunity-for-sa-exports/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T12:01:00+02:00"
+    },
+    {
+      "headline": "KZN woman declines to pursue rape charge after voicenote reveals demand for R5,000",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-kzn-woman-declines-to-pursue-rape-charge-after-voicenote-reveals-demand-for-r5000/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T11:52:20+02:00"
+    },
+    {
+      "headline": "Man arrested for November murder of KZN induna Mbuzeli Mtshali",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-man-arrested-for-november-murder-of-kzn-induna-mbuzeli-mtshali/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T11:39:47+02:00"
+    },
+    {
+      "headline": "Thando Mngomeni to be buried in Cape Town after family wins High Court burial battle",
+      "link": "https://www.news24.com/southafrica/news/thando-mngomeni-to-be-buried-in-cape-town-after-family-wins-high-court-burial-battle-20261224/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T10:55:49.861Z"
+    },
+    {
+      "headline": "Overloaded, unroadworthy bus intercepted on N2 in KZN",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-overloaded-unroadworthy-bus-intercepted-on-n2-in-kzn/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T10:51:24+02:00"
     },
     {
       "headline": "What to do in a lightning storm: tips to keep safe and help others",
@@ -88,16 +200,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-24T09:43:16+02:00"
-    },
-    {
-      "headline": "FirstRand selects preferred bidder for Aldermore Group",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-24-firstrand-selects-preferred-bidder-for-aldermore-group/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T09:30:24+02:00"
     },
     {
       "headline": "Bullet-ridden Porsche Cayenne: victim identified as Rutendo Matinyarare",
@@ -138,6 +240,87 @@
         "News24"
       ],
       "published_at": "2026-12-24T05:18:32.812Z"
+    },
+    {
+      "headline": "Special official funeral service for renowned poet, liberation struggle veteran Wally Serote",
+      "link": "https://www.ewn.co.za/2026/12/22/special-official-funeral-service-for-renowned-poet-liberation-struggle-veteran-wally-serote",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
+      "headline": "She named her cancer Rabaki and told him to leave: readers share their stories",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-24-she-named-her-cancer-rabaki-and-told-him-to-leave-readers-share-their-stories/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-24T13:31+02:00"
+    },
+    {
+      "headline": "A year full of heart, a personal best, and curtain calls for you",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-24-mind-the-gap-your-food-editors-most-read-stories-of-2026/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-24T10:00+02:00"
+    },
+    {
+      "headline": "Dune: Part Three \u2014 Denis Villeneuve\u2019s darker, dazzling finale passes the torch",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-24-dune-part-three-denis-villeneuves-darker-dazzling-finale-passes-the-torch/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-24T05:30+02:00"
+    },
+    {
+      "headline": "Pepkor, Rain hacked - with millions of IDs, email addresses stolen",
+      "link": "https://www.news24.com/business/tech/pepkor-rain-hacked-with-millions-of-ids-email-addresses-stolen-20261224/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T12:00:43.418Z"
+    },
+    {
+      "headline": "Comrades Marathon Association and Athletics SA open talks ahead of centenary race",
+      "link": "https://www.timeslive.co.za/sport/2026-12-24-comrades-marathon-association-and-athletics-sa-open-talks-ahead-of-centenary-race/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T11:55:43+02:00"
+    },
+    {
+      "headline": "Markram stays up top as Bavuma keeps Proteas XI under wraps for England",
+      "link": "https://www.news24.com/sport/cricket/proteas/markram-stays-up-top-as-bavuma-keeps-proteas-xi-under-wraps-for-england-20261224/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T11:47:46.56Z"
+    },
+    {
+      "headline": "Saka closing in on festive return for Arsenal",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-24-saka-closing-in-on-festive-return-for-arsenal/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T08:06:26+02:00"
     },
     {
       "headline": "Mpumelelo Mkhabela | A party in crisis cannot solve the nation\u2019s crises",
@@ -230,171 +413,49 @@
       "published_at": "2026-12-24T00:00:00+02:00"
     },
     {
-      "headline": "Special official funeral service for renowned poet, liberation struggle veteran Wally Serote",
-      "link": "https://www.ewn.co.za/2026/12/22/special-official-funeral-service-for-renowned-poet-liberation-struggle-veteran-wally-serote",
+      "headline": "NSFAS funding crisis: Thousands of SA students face uncertain future in 2027",
+      "link": "https://www.ewn.co.za/2026/12/24/nsfas-funding-crisis-thousands-of-south-african-students-face-uncertain-future-in-2027",
       "category": "news",
       "community": false,
       "sources": [
-        "EWN",
-        "News24"
+        "EWN"
       ],
-      "published_at": "2026-12-22T00:00:00+02:00"
+      "published_at": "2026-12-24T00:00:00+02:00"
     },
     {
-      "headline": "Brown Mogotsi\u2019s R10 000 bail bid hangs in balance as court reserves judgment",
-      "link": "https://www.ewn.co.za/2026/12/18/court-expected-to-deliver-judgment-on-nkosi-s-latest-bail-bid",
+      "headline": "City Power contractor arrested for alleged cable theft in Randburg",
+      "link": "https://www.ewn.co.za/2026/12/24/city-power-contractor-arrested-for-alleged-cable-theft-in-randburg",
       "category": "crime",
       "community": false,
       "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-21T10:46:10.002Z"
-    },
-    {
-      "headline": "Dune: Part Three \u2014 Denis Villeneuve\u2019s darker, dazzling finale passes the torch",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-24-dune-part-three-denis-villeneuves-darker-dazzling-finale-passes-the-torch/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-24T05:30+02:00"
-    },
-    {
-      "headline": "When \u2018Graceland\u2019 rocked the struggle: Hugh Masekela\u2019s story gets the Hollywood treatment",
-      "link": "https://www.news24.com/southafrica/news/when-graceland-rocked-the-struggle-hugh-masekelas-story-gets-the-hollywood-treatment-20261224/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
+        "EWN"
       ],
       "published_at": "2026-12-24T00:00:00+02:00"
     },
     {
-      "headline": "Inside Cape Town\u2019s abandoned Bree Street hospital \u2013 now Africa\u2019s first Mama Shelter hotel",
-      "link": "https://www.news24.com/life/inside-cape-towns-abandoned-bree-street-hospital-now-africas-first-mama-shelter-hotel-20261224/",
+      "headline": "Shebe Maburna to remain behind bars after fifth bail bid dismissed",
+      "link": "https://www.ewn.co.za/2026/12/24/shebe-maburna-to-remain-behind-bars-after-fifth-bail-bid-dismissed",
       "category": "news",
       "community": false,
       "sources": [
-        "News24"
+        "EWN"
       ],
       "published_at": "2026-12-24T00:00:00+02:00"
     },
     {
-      "headline": "Boy Mamabolo\u2019s party demands independent probe into Polokwane\u2019s engineering tender",
-      "link": "https://www.news24.com/politics/boy-mamabolos-party-demands-independent-probe-into-polokwanes-engineering-tender-20261224/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Father of slain boxer Zolani Tete mourns unfinished dream: \u2018He was ready for action\u2019",
-      "link": "https://www.news24.com/southafrica/news/father-of-slain-boxer-zolani-tete-mourns-unfinished-dream-he-was-ready-for-action-20261224/",
+      "headline": "Court reserves judgment in dispute over Hangwani Maumela's Ferrari",
+      "link": "https://www.ewn.co.za/2026/12/24/court-reserves-judgment-in-dispute-over-hangwani-maumelas-ferrari",
       "category": "crime",
       "community": false,
       "sources": [
-        "News24"
+        "EWN"
       ],
       "published_at": "2026-12-24T00:00:00+02:00"
     },
     {
-      "headline": "The JSE in 2026: Who\u2019s in and who\u2019s out?",
-      "link": "https://www.news24.com/business/companies/the-jse-in-2026-whos-in-and-whos-out-20261224/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "OPINION | Do AI agents have feelings - and how do we prove it?",
-      "link": "https://www.news24.com/business/opinion/opinion-do-ai-agents-have-feelings-and-how-do-we-prove-it-20261224/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Anne Hathaway on being older, bolder and more interesting than ever",
-      "link": "https://www.news24.com/life/fairlady/anne-hathaway-on-being-older-bolder-and-more-interesting-than-ever-20261224/",
+      "headline": "Shakira cancels two Brazil tour shows",
+      "link": "https://www.ewn.co.za/2026/12/24/shakira-cancels-two-brazil-tour-shows",
       "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Bruce Whitfield | Seven failures, then Plato Coffee. Now London",
-      "link": "https://www.news24.com/multimedia/podcasts/bruce-whitfield-seven-failures-then-plato-coffee-now-london-20261224/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Hollywoodbets has a game plan for responsible betting",
-      "link": "https://www.news24.com/brandstory/partner-content/hollywoodbets-has-a-game-plan-for-responsible-betting-20261224/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Little voices, big wishes: Gauteng pupils share what they want from Santa",
-      "link": "https://www.news24.com/southafrica/schools-hub/little-voices-big-wishes-gauteng-pupils-share-what-they-want-from-santa-20261224/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Hundreds of homes destroyed in massive blaze in Cape Town",
-      "link": "https://www.news24.com/southafrica/news/hundreds-of-homes-destroyed-in-massive-blaze-in-cape-town-20261224/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Three men shot dead in vehicle in Cape Town",
-      "link": "https://www.news24.com/southafrica/news/three-men-shot-dead-in-vehicle-in-cape-town-20261224/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Saka closing in on festive return for Arsenal",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-24-saka-closing-in-on-festive-return-for-arsenal/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T08:06:26+02:00"
-    },
-    {
-      "headline": "Soweto giants Olando Pirates and Kaizer Chiefs welcome Coca-Cola as official partner",
-      "link": "https://www.ewn.co.za/2026/12/24/soweto-giants-olando-pirates-and-kaizer-chiefs-welcome-coca-cola-as-official-partner",
-      "category": "sport",
       "community": false,
       "sources": [
         "EWN"
@@ -450,66 +511,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-23T15:39:23+02:00"
-    },
-    {
-      "headline": "Former TMPD officer \u2018Gagash\u2019 granted R100k bail",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-23-former-tmpd-officer-gagash-granted-r100000-bail/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-23T15:10:16+02:00"
-    },
-    {
-      "headline": "Cape Town\u2019s global tourism appeal boosts jobs, investment and economic ambitions",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-23-cape-towns-global-tourism-appeal-boosts-jobs-investment-and-economic-ambitions/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-23T14:49:52+02:00"
-    },
-    {
-      "headline": "\u2018I will forever be grateful\u2019: Mo Flava marks 20 years on radio",
-      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-23-i-will-forever-be-grateful-mo-flava-marks-20-years-on-radio/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-23T14:30:26+02:00"
-    },
-    {
-      "headline": "Parliament urges criminal probe into Mchunu, Mogotsi ties",
-      "link": "https://www.timeslive.co.za/politics/2026-12-23-parliament-urges-criminal-probe-into-mchunu-mogotsi-ties/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-23T12:40:35+02:00"
-    },
-    {
-      "headline": "Women dominate university graduations as male numbers fall",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-23-women-dominate-university-graduations-as-male-numbers-fall/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-23T11:48:30+02:00"
-    },
-    {
-      "headline": "Maumela asks High Court to slam brakes on any resale of his R10.1m Ferrari",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/maumela-asks-high-court-to-slam-brakes-on-any-resale-of-his-r101m-ferrari-20261223/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T11:35:43.225Z"
     }
   ]
 }
