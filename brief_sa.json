@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-25T10:15:15.556013+02:00",
+  "generated_at": "2026-12-25T14:15:17.763549+02:00",
   "sa_count": 552,
-  "hero_headline": "Cummins, Hazlewood return to bolster Australia for Boxing Day test against New Zealand",
+  "hero_headline": "Student found drowned at Clifton Beach",
   "sa_top": [
+    {
+      "headline": "Student found drowned at Clifton Beach",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-25-student-found-drowned-at-clifton-beach/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-25T12:13:13+02:00"
+    },
     {
       "headline": "Cummins, Hazlewood return to bolster Australia for Boxing Day test against New Zealand",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-25-cummins-hazlewood-return-to-bolster-australia-for-boxing-day-test-against-new-zealand/",
@@ -26,26 +37,24 @@
       "published_at": "2026-12-24T17:39:52+02:00"
     },
     {
-      "headline": "Three men shot dead in vehicle in Delft South",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-three-men-shot-dead-in-vehicle-in-delft-south/",
-      "category": "news",
+      "headline": "Cops seek 22-year-old woman\u2019s ex-boyfriend after she is stabbed to death in Limpopo",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/cops-seek-22-year-old-womans-ex-boyfriend-after-she-is-stabbed-to-death-in-limpopo-20261225/",
+      "category": "crime",
       "community": false,
       "sources": [
-        "TimesLIVE",
         "News24"
       ],
-      "published_at": "2026-12-24T11:40:39+02:00"
+      "published_at": "2026-12-25T11:58:54.551Z"
     },
     {
-      "headline": "Hot and unbothered, Cape Town gets into summer mode",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-24-hot-and-unbothered-cape-town-gets-into-summer-mode/",
+      "headline": "Oscar Mbo announces engagement and baby on the way",
+      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-25-oscar-mbo-announces-engagement-and-baby-on-the-way/",
       "category": "news",
       "community": false,
       "sources": [
-        "Daily Maverick",
-        "CapeTowner"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-24T10:48+02:00"
+      "published_at": "2026-12-25T11:26:26+02:00"
     },
     {
       "headline": "Drones, robots and rescue tech: the new wave of beach safety",
@@ -78,6 +87,36 @@
       "published_at": "2026-12-25T01:45:00Z"
     },
     {
+      "headline": "What makes high flying AmaZulu tick",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-25-what-makes-high-flying-amazulu-tick/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-25T11:29:23+02:00"
+    },
+    {
+      "headline": "Rob Houwing | Palpitations? Yes... but some growing positives to Proteas\u2019 batting, too",
+      "link": "https://www.news24.com/sport/cricket/proteas/rob-houwing-palpitations-yes-but-some-growing-positives-to-proteas-batting-too-20261225/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-25T10:33:23.558Z"
+    },
+    {
+      "headline": "From chasing trophies to fearing the drop, Man Utd face mental battle",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-25-from-chasing-trophies-to-fearing-the-drop-man-utd-face-mental-battle/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-25T09:28:44+02:00"
+    },
+    {
       "headline": "Thabo Makgoba | The dangerous cocktail that could turn SA into a gangster state",
       "link": "https://www.news24.com/opinions/columnists/thabo-makgoba-the-dangerous-cocktail-that-could-turn-sa-into-a-gangster-state-20261225/",
       "category": "news",
@@ -108,64 +147,24 @@
       "published_at": "2026-12-25T00:00:00+02:00"
     },
     {
-      "headline": "Post Office referred 1 349 cases to police in 32 months, more than R16.4m in claimed losses",
-      "link": "https://www.news24.com/politics/post-office-referred-1-349-cases-to-police-in-32-months-more-than-r164m-in-claimed-losses-20261225/",
+      "headline": "AZAPO wants ambassador to the US Roelf Meyer recalled",
+      "link": "https://www.ewn.co.za/2026/12/25/azapo-wants-ambassador-to-the-us-roelf-meyer-recalled",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-25T00:00:00+02:00"
+    },
+    {
+      "headline": "Police following 'strong leads' in Toekomsrus mass killing",
+      "link": "https://www.ewn.co.za/2026/12/25/police-following-strong-leads-in-toekomsrus-mass-killing",
       "category": "crime",
       "community": false,
       "sources": [
-        "News24"
+        "EWN"
       ],
       "published_at": "2026-12-25T00:00:00+02:00"
-    },
-    {
-      "headline": "Dish up some more rice for the gravy - just keep an eye on the price",
-      "link": "https://www.news24.com/business/economy/dish-up-some-more-rice-for-the-gravy-just-keep-an-eye-on-the-price-20261225/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-25T00:00:00+02:00"
-    },
-    {
-      "headline": "El Ni\u00f1o-linked drought robbing Mozambican farmers of livelihoods",
-      "link": "https://www.news24.com/business/el-nino-linked-drought-robbing-mozambican-farmers-of-livelihoods-20261225/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-25T00:00:00+02:00"
-    },
-    {
-      "headline": "Wandile Sihlobo | Boiling and - at the same time - under floods",
-      "link": "https://www.news24.com/business/opinion/wandile-sihlobo-boiling-and-at-the-same-time-under-floods-20261225/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-25T00:00:00+02:00"
-    },
-    {
-      "headline": "Saudi Arabian student missing after suspected drowning at Cape Town\u2019s Clifton Beach",
-      "link": "https://www.news24.com/southafrica/news/saudi-arabian-student-missing-after-suspected-drowning-at-cape-towns-clifton-beach-20261225/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-25T00:00:00+02:00"
-    },
-    {
-      "headline": "From chasing trophies to fearing the drop, Man Utd face mental battle",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-25-from-chasing-trophies-to-fearing-the-drop-man-utd-face-mental-battle/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-25T09:28:44+02:00"
     },
     {
       "headline": "Daughter arrested for murder of her 64-year-old mother in Limpopo",
@@ -228,96 +227,6 @@
       "published_at": "2026-12-24T15:17:32+02:00"
     },
     {
-      "headline": "\u2018We are living in fear\u2019: Toekomsrus residents seek help after nine bodies found",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-we-are-living-in-fear-toekomsrus-residents-seek-help-after-nine-bodies-found/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T13:22:53+02:00"
-    },
-    {
-      "headline": "Minister held liable after patrol boat kills abalone poacher",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-minister-held-liable-after-patrol-boat-kills-abalone-poacher/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T12:59:47+02:00"
-    },
-    {
-      "headline": "South Africans released after Seychelles luggage saga",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-south-africans-released-after-seychelles-luggage-saga/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T12:39:37+02:00"
-    },
-    {
-      "headline": "Who did well in the Premiership as the year draw to a close",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-24-who-did-well-in-the-premiership-as-the-year-draw-to-a-close/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T12:30:35+02:00"
-    },
-    {
-      "headline": "Tyre giant Pirelli loses appeal over R3.7m waste fees",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-tyre-giant-pirelli-loses-appeal-over-r37m-waste-fees/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T12:01:45+02:00"
-    },
-    {
-      "headline": "Record global coal demand creates opportunity for SA exports",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-24-record-global-coal-demand-creates-opportunity-for-sa-exports/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T12:01:00+02:00"
-    },
-    {
-      "headline": "KZN woman declines to pursue rape charge after voicenote reveals demand for R5,000",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-kzn-woman-declines-to-pursue-rape-charge-after-voicenote-reveals-demand-for-r5000/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T11:52:20+02:00"
-    },
-    {
-      "headline": "Man arrested for November murder of KZN induna Mbuzeli Mtshali",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-man-arrested-for-november-murder-of-kzn-induna-mbuzeli-mtshali/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T11:39:47+02:00"
-    },
-    {
-      "headline": "Overloaded, unroadworthy bus intercepted on N2 in KZN",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-overloaded-unroadworthy-bus-intercepted-on-n2-in-kzn/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T10:51:24+02:00"
-    },
-    {
       "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
       "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
       "category": "sport",
@@ -328,8 +237,78 @@
       "published_at": "2027-01-03T00:00:00+02:00"
     },
     {
-      "headline": "Bafana Year in Review | When the Boys reignited their relationship with South Africans",
-      "link": "https://www.news24.com/sport/soccer/bafana-bafana-and-banyana-banyana/bafana-year-in-review-when-the-boys-reignited-their-relationship-with-south-africans-20261225/",
+      "headline": "Post Office referred 1 349 cases to police in 32 months, more than R16.4m in claimed losses",
+      "link": "https://www.news24.com/politics/post-office-referred-1-349-cases-to-police-in-32-months-more-than-r164m-in-claimed-losses-20261225/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-25T00:00:00+02:00"
+    },
+    {
+      "headline": "Dish up some more rice for the gravy - just keep an eye on the price",
+      "link": "https://www.news24.com/business/economy/dish-up-some-more-rice-for-the-gravy-just-keep-an-eye-on-the-price-20261225/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-25T00:00:00+02:00"
+    },
+    {
+      "headline": "El Ni\u00f1o-linked drought robbing Mozambican farmers of livelihoods",
+      "link": "https://www.news24.com/business/el-nino-linked-drought-robbing-mozambican-farmers-of-livelihoods-20261225/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-25T00:00:00+02:00"
+    },
+    {
+      "headline": "Wandile Sihlobo | Boiling and - at the same time - under floods",
+      "link": "https://www.news24.com/business/opinion/wandile-sihlobo-boiling-and-at-the-same-time-under-floods-20261225/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-25T00:00:00+02:00"
+    },
+    {
+      "headline": "Fewer chips for China: Trump \u2018won\u2019t veto\u2019 bill on export control",
+      "link": "https://www.news24.com/business/tech/fewer-chips-for-china-trump-wont-veto-bill-on-export-control-20261225/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-25T00:00:00+02:00"
+    },
+    {
+      "headline": "Police follow leads after Shauwn Mkhize\u2019s influencer stepdaughter is murdered in Joburg",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-24-police-follow-leads-after-shauwn-mkhizes-influencer-stepdaughter-is-murdered-in-joburg/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-24T21:06+02:00"
+    },
+    {
+      "headline": "US, China agree to extend trade truce for 6 months despite chip tensions",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-24T15:23+02:00"
+    },
+    {
+      "headline": "Bavuma urges Proteas to be \u2018un-timid\u2019 in high-stakes Boxing Day Test against England",
+      "link": "https://www.news24.com/sport/cricket/proteas/bavuma-urges-proteas-to-be-un-timid-in-high-stakes-boxing-day-test-against-england-20261225/",
       "category": "sport",
       "community": false,
       "sources": [
@@ -338,8 +317,28 @@
       "published_at": "2026-12-25T00:00:00+02:00"
     },
     {
-      "headline": "Bavuma urges Proteas to be \u2018un-timid\u2019 in high-stakes Boxing Day Test against England",
-      "link": "https://www.news24.com/sport/cricket/proteas/bavuma-urges-proteas-to-be-un-timid-in-high-stakes-boxing-day-test-against-england-20261225/",
+      "headline": "\ud83d\udce2 Breaking News Trending SA mourns passing of athletic sprinter Clarence Munyai",
+      "link": "https://www.ewn.co.za/2026/12/25/sa-mourns-passing-of-athletic-sprinter-clarence-munyai",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-25T00:00:00+02:00"
+    },
+    {
+      "headline": "Bavuma wants Proteas to live up to the standards they\u2019ve created",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-24-bavuma-wants-proteas-to-live-up-to-the-standards-theyve-created/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T15:47:14+02:00"
+    },
+    {
+      "headline": "Bafana Year in Review | When the Boys reignited their relationship with South Africans",
+      "link": "https://www.news24.com/sport/soccer/bafana-bafana-and-banyana-banyana/bafana-year-in-review-when-the-boys-reignited-their-relationship-with-south-africans-20261225/",
       "category": "sport",
       "community": false,
       "sources": [
@@ -368,54 +367,14 @@
       "published_at": "2026-12-25T00:00:00+02:00"
     },
     {
-      "headline": "Police follow leads after Shauwn Mkhize\u2019s influencer stepdaughter is murdered in Joburg",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-24-police-follow-leads-after-shauwn-mkhizes-influencer-stepdaughter-is-murdered-in-joburg/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-24T21:06+02:00"
-    },
-    {
-      "headline": "US, China agree to extend trade truce for 6 months despite chip tensions",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-24T15:23+02:00"
-    },
-    {
-      "headline": "She named her cancer Rabaki and told him to leave: readers share their stories",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-24-she-named-her-cancer-rabaki-and-told-him-to-leave-readers-share-their-stories/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-24T13:31+02:00"
-    },
-    {
-      "headline": "Bavuma wants Proteas to live up to the standards they\u2019ve created",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-24-bavuma-wants-proteas-to-live-up-to-the-standards-theyve-created/",
+      "headline": "England\u2019s Tribe ruled out of Proteas series after eye surgery",
+      "link": "https://www.news24.com/sport/cricket/proteas/englands-tribe-ruled-out-of-proteas-series-after-eye-surgery-20261225/",
       "category": "sport",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "News24"
       ],
-      "published_at": "2026-12-24T15:47:14+02:00"
-    },
-    {
-      "headline": "Comrades Marathon Association and Athletics SA open talks ahead of centenary race",
-      "link": "https://www.timeslive.co.za/sport/2026-12-24-comrades-marathon-association-and-athletics-sa-open-talks-ahead-of-centenary-race/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T11:55:43+02:00"
+      "published_at": "2026-12-25T00:00:00+02:00"
     },
     {
       "headline": "Zimbabwean activist one of two men killed in Atteridgeville shooting",
@@ -468,26 +427,6 @@
       "published_at": "2026-12-23T14:57:25.637Z"
     },
     {
-      "headline": "Maumela asks High Court to slam brakes on any resale of his R10.1m Ferrari",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/maumela-asks-high-court-to-slam-brakes-on-any-resale-of-his-r101m-ferrari-20261223/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T11:35:43.225Z"
-    },
-    {
-      "headline": "\u2018He chose to be buried with me\u2019: Widow fights family over Thando Mngomeni Cape Town burial",
-      "link": "https://www.news24.com/southafrica/news/he-chose-to-be-buried-with-me-widow-fights-family-over-thando-mngomeni-cape-town-burial-20261223/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T09:57:52.763Z"
-    },
-    {
       "headline": "When \u2018Graceland\u2019 rocked the struggle: Hugh Masekela\u2019s story gets the Hollywood treatment",
       "link": "https://www.news24.com/southafrica/news/when-graceland-rocked-the-struggle-hugh-masekelas-story-gets-the-hollywood-treatment-20261224/",
       "category": "news",
@@ -500,6 +439,66 @@
     {
       "headline": "Father of slain boxer Zolani Tete mourns unfinished dream: \u2018He was ready for action\u2019",
       "link": "https://www.news24.com/southafrica/news/father-of-slain-boxer-zolani-tete-mourns-unfinished-dream-he-was-ready-for-action-20261224/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T00:00:00+02:00"
+    },
+    {
+      "headline": "Little voices, big wishes: Gauteng pupils share what they want from Santa",
+      "link": "https://www.news24.com/southafrica/schools-hub/little-voices-big-wishes-gauteng-pupils-share-what-they-want-from-santa-20261224/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T00:00:00+02:00"
+    },
+    {
+      "headline": "Hundreds of homes destroyed in massive blaze in Cape Town",
+      "link": "https://www.news24.com/southafrica/news/hundreds-of-homes-destroyed-in-massive-blaze-in-cape-town-20261224/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T00:00:00+02:00"
+    },
+    {
+      "headline": "Three men shot dead in vehicle in Cape Town",
+      "link": "https://www.news24.com/southafrica/news/three-men-shot-dead-in-vehicle-in-cape-town-20261224/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T00:00:00+02:00"
+    },
+    {
+      "headline": "SA government ramps up cyber defense as attacks surge",
+      "link": "https://www.news24.com/politics/sa-government-ramps-up-cyber-defense-as-attacks-surge-20261224/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T00:00:00+02:00"
+    },
+    {
+      "headline": "Inspiring Pretoria teen (and SA\u2019s \u2018future president\u2019) set for Harvard speech contest",
+      "link": "https://www.news24.com/southafrica/good-news/inspiring-pretoria-teen-and-sas-future-president-set-for-harvard-speech-contest-20261224/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T00:00:00+02:00"
+    },
+    {
+      "headline": "R100 000 firearms \u2018bribe\u2019 case: Durban security boss granted R5 000 bail",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/r100-000-firearms-bribe-case-durban-security-boss-granted-r5-000-bail-20261224/",
       "category": "crime",
       "community": false,
       "sources": [
