@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T22:15:16.288517+02:00",
-  "sa_count": 544,
+  "generated_at": "2026-12-25T02:15:17.831810+02:00",
+  "sa_count": 548,
   "hero_headline": "Six people killed by lightning during football match in Limpopo",
   "sa_top": [
     {
@@ -14,28 +14,6 @@
         "News24"
       ],
       "published_at": "2026-12-24T08:22:17+02:00"
-    },
-    {
-      "headline": "Daughter arrested for murder of her 64-year-old mother in Limpopo",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-daughter-arrested-for-murder-of-her-64-year-old-mother-in-limpopo/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-24T19:20:54+02:00"
-    },
-    {
-      "headline": "Sahpra recalls falsified blood pressure medication",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-sahpra-recalls-falsified-blood-pressure-medication/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-24T18:15:51+02:00"
     },
     {
       "headline": "NSFAS has 533,000 employed debtors not repaying historical student loans",
@@ -60,17 +38,6 @@
       "published_at": "2026-12-24T11:40:39+02:00"
     },
     {
-      "headline": "Thando Mngomeni to be buried in Cape Town after family wins High Court burial battle",
-      "link": "https://www.ewn.co.za/2026/12/24/thando-mngomeni-s-family-welcomes-court-ruling-clearing-way-for-cape-town-burial",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-24T10:55:49.861Z"
-    },
-    {
       "headline": "Hot and unbothered, Cape Town gets into summer mode",
       "link": "https://www.dailymaverick.co.za/article/2026-12-24-hot-and-unbothered-cape-town-gets-into-summer-mode/",
       "category": "news",
@@ -80,28 +47,6 @@
         "CapeTowner"
       ],
       "published_at": "2026-12-24T10:48+02:00"
-    },
-    {
-      "headline": "Anglo extends suspension of Los Bronces copper mine operations",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-24-anglo-extends-suspension-of-los-bronces-copper-mine-operations/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-24T10:14:14+02:00"
-    },
-    {
-      "headline": "FirstRand selects preferred bidder for Aldermore Group",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-24-firstrand-selects-preferred-bidder-for-aldermore-group/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-24T09:30:24+02:00"
     },
     {
       "headline": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
@@ -125,6 +70,26 @@
       "published_at": "2026-12-24T19:28:01.066Z"
     },
     {
+      "headline": "Daughter arrested for murder of her 64-year-old mother in Limpopo",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-daughter-arrested-for-murder-of-her-64-year-old-mother-in-limpopo/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T19:20:54+02:00"
+    },
+    {
+      "headline": "Sahpra recalls falsified blood pressure medication",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-sahpra-recalls-falsified-blood-pressure-medication/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T18:15:51+02:00"
+    },
+    {
       "headline": "\u2018Lightning struck the tree we were sheltering under\u2019: Limpopo survivor recounts deadly incident",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-lightning-struck-the-tree-we-were-sheltering-under-limpopo-survivor-recounts-deadly-incident/",
       "category": "news",
@@ -143,16 +108,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-24T16:30:00+02:00"
-    },
-    {
-      "headline": "\u2018I am not afraid of death\u2019: 74-year-old\u2019s front-row view of zama zama\u2019s deadly ambush",
-      "link": "https://www.news24.com/southafrica/news/i-am-not-afraid-of-death-74-year-olds-front-row-view-of-zama-zamas-deadly-ambush-20261224/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T15:56:12.294Z"
     },
     {
       "headline": "MaMkhize\u2019s daughter Sbahle Mpisane found murdered at Joburg dumping site",
@@ -185,14 +140,44 @@
       "published_at": "2026-12-24T15:17:32+02:00"
     },
     {
-      "headline": "KuGompo\u2019s St Anne\u2019s Primary closes after more than 140 years as pleas to save it fail",
-      "link": "https://www.news24.com/southafrica/education/kugompos-st-annes-primary-closes-after-more-than-140-years-as-pleas-to-save-it-fail-20261224/",
-      "category": "news",
+      "headline": "Police follow leads after Shauwn Mkhize\u2019s influencer stepdaughter is murdered in Joburg",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-24-police-follow-leads-after-shauwn-mkhizes-influencer-stepdaughter-is-murdered-in-joburg/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-24T21:06+02:00"
+    },
+    {
+      "headline": "US, China agree to extend trade truce for 6 months despite chip tensions",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-24T15:23+02:00"
+    },
+    {
+      "headline": "England debutant Tribe falls ill before start of second Test against Proteas",
+      "link": "https://www.news24.com/sport/cricket/proteas/england-debutant-tribe-falls-ill-before-start-of-second-test-against-proteas-20261224/",
+      "category": "sport",
       "community": false,
       "sources": [
         "News24"
       ],
-      "published_at": "2026-12-24T14:53:42.072Z"
+      "published_at": "2026-12-24T17:01:35.304Z"
+    },
+    {
+      "headline": "Bavuma wants Proteas to live up to the standards they\u2019ve created",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-24-bavuma-wants-proteas-to-live-up-to-the-standards-theyve-created/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T15:47:14+02:00"
     },
     {
       "headline": "\u2018We are living in fear\u2019: Toekomsrus residents seek help after nine bodies found",
@@ -285,95 +270,14 @@
       "published_at": "2026-12-24T10:51:24+02:00"
     },
     {
-      "headline": "Special official funeral service for renowned poet, liberation struggle veteran Wally Serote",
-      "link": "https://www.ewn.co.za/2026/12/22/special-official-funeral-service-for-renowned-poet-liberation-struggle-veteran-wally-serote",
+      "headline": "Anglo extends suspension of Los Bronces copper mine operations",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-24-anglo-extends-suspension-of-los-bronces-copper-mine-operations/",
       "category": "news",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
-    },
-    {
-      "headline": "Police follow leads after Shauwn Mkhize\u2019s influencer stepdaughter is murdered in Joburg",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-24-police-follow-leads-after-shauwn-mkhizes-influencer-stepdaughter-is-murdered-in-joburg/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-24T21:06+02:00"
-    },
-    {
-      "headline": "US, China agree to extend trade truce for 6 months despite chip tensions",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-24T15:23+02:00"
-    },
-    {
-      "headline": "She named her cancer Rabaki and told him to leave: readers share their stories",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-24-she-named-her-cancer-rabaki-and-told-him-to-leave-readers-share-their-stories/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-24T13:31+02:00"
-    },
-    {
-      "headline": "England debutant Tribe falls ill before start of second Test against Proteas",
-      "link": "https://www.news24.com/sport/cricket/proteas/england-debutant-tribe-falls-ill-before-start-of-second-test-against-proteas-20261224/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T17:01:35.304Z"
-    },
-    {
-      "headline": "Bavuma wants Proteas to live up to the standards they\u2019ve created",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-24-bavuma-wants-proteas-to-live-up-to-the-standards-theyve-created/",
-      "category": "sport",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-24T15:47:14+02:00"
-    },
-    {
-      "headline": "Pepkor, Rain hacked - with millions of IDs, email addresses stolen",
-      "link": "https://www.news24.com/business/tech/pepkor-rain-hacked-with-millions-of-ids-email-addresses-stolen-20261224/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T12:00:43.418Z"
-    },
-    {
-      "headline": "Comrades Marathon Association and Athletics SA open talks ahead of centenary race",
-      "link": "https://www.timeslive.co.za/sport/2026-12-24-comrades-marathon-association-and-athletics-sa-open-talks-ahead-of-centenary-race/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T11:55:43+02:00"
-    },
-    {
-      "headline": "Markram stays up top as Bavuma keeps Proteas XI under wraps for England",
-      "link": "https://www.news24.com/sport/cricket/proteas/markram-stays-up-top-as-bavuma-keeps-proteas-xi-under-wraps-for-england-20261224/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T11:47:46.56Z"
+      "published_at": "2026-12-24T10:14:14+02:00"
     },
     {
       "headline": "What to do in a lightning storm: tips to keep safe and help others",
@@ -394,6 +298,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-24T09:43:16+02:00"
+    },
+    {
+      "headline": "FirstRand selects preferred bidder for Aldermore Group",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-24-firstrand-selects-preferred-bidder-for-aldermore-group/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T09:30:24+02:00"
     },
     {
       "headline": "Bullet-ridden Porsche Cayenne: victim identified as Rutendo Matinyarare",
@@ -436,34 +350,64 @@
       "published_at": "2026-12-24T05:18:32.812Z"
     },
     {
-      "headline": "Mpumelelo Mkhabela | A party in crisis cannot solve the nation\u2019s crises",
-      "link": "https://www.news24.com/opinions/columnists/mpumelelo-mkhabela-a-party-in-crisis-cannot-solve-the-nations-crises-20261224/",
-      "category": "news",
+      "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
+      "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
+      "category": "sport",
       "community": false,
       "sources": [
         "News24"
       ],
-      "published_at": "2026-12-24T00:00:00+02:00"
+      "published_at": "2027-01-03T00:00:00+02:00"
     },
     {
-      "headline": "Michael Weeder | The halaal conspiracy is suspicion dressed up as holiness",
-      "link": "https://www.news24.com/opinions/columnists/michael-weeder-the-halaal-conspiracy-is-suspicion-dressed-up-as-holiness-20261224/",
+      "headline": "She named her cancer Rabaki and told him to leave: readers share their stories",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-24-she-named-her-cancer-rabaki-and-told-him-to-leave-readers-share-their-stories/",
       "category": "news",
       "community": false,
       "sources": [
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-24T00:00:00+02:00"
+      "published_at": "2026-12-24T13:31+02:00"
     },
     {
-      "headline": "Daneel Rossouw | Farmers have proven their resilience. What do they need to grow in 2027?",
-      "link": "https://www.news24.com/business/opinion/daneel-rossouw-farmers-have-proven-their-resilience-what-do-they-need-to-grow-in-2027-20261224/",
+      "headline": "A year full of heart, a personal best, and curtain calls for you",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-24-mind-the-gap-your-food-editors-most-read-stories-of-2026/",
       "category": "news",
       "community": false,
       "sources": [
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-24T00:00:00+02:00"
+      "published_at": "2026-12-24T10:00+02:00"
+    },
+    {
+      "headline": "Dune: Part Three \u2014 Denis Villeneuve\u2019s darker, dazzling finale passes the torch",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-24-dune-part-three-denis-villeneuves-darker-dazzling-finale-passes-the-torch/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-24T05:30+02:00"
+    },
+    {
+      "headline": "Comrades Marathon Association and Athletics SA open talks ahead of centenary race",
+      "link": "https://www.timeslive.co.za/sport/2026-12-24-comrades-marathon-association-and-athletics-sa-open-talks-ahead-of-centenary-race/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T11:55:43+02:00"
+    },
+    {
+      "headline": "Saka closing in on festive return for Arsenal",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-24-saka-closing-in-on-festive-return-for-arsenal/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-24T08:06:26+02:00"
     },
     {
       "headline": "\u2018A wild, wild west movie\u2019: Toekomsrus woman takes cover as zama zamas wage war in her yard",
@@ -496,8 +440,8 @@
       "published_at": "2026-12-24T00:00:00+02:00"
     },
     {
-      "headline": "The December worker: While families make memories at the zoo, Khosi makes her own sacrifices",
-      "link": "https://www.ewn.co.za/2026/12/24/the-december-worker-while-families-make-memories-at-the-zoo-khosi-makes-her-own-sacrifices",
+      "headline": "COGTA bemoans customary summer initiation deaths in SA",
+      "link": "https://www.ewn.co.za/2026/12/24/cogta-bemoans-customary-summer-initiation-deaths-in-sa",
       "category": "news",
       "community": false,
       "sources": [
@@ -506,12 +450,62 @@
       "published_at": "2026-12-24T00:00:00+02:00"
     },
     {
-      "headline": "JMPD arrests six suspects for cable theft and infrastructure tampering",
-      "link": "https://www.ewn.co.za/2026/12/24/jmpd-arrests-six-suspects-for-cable-theft-and-infrastructure-tampering",
+      "headline": "Dirco warns SA travellers after families hit by Seychelles luggage scam",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/dirco-warns-sa-travellers-after-families-hit-by-seychelles-luggage-scam-20261223/",
       "category": "crime",
       "community": false,
       "sources": [
-        "EWN"
+        "News24"
+      ],
+      "published_at": "2026-12-23T14:57:25.637Z"
+    },
+    {
+      "headline": "Maumela asks High Court to slam brakes on any resale of his R10.1m Ferrari",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/maumela-asks-high-court-to-slam-brakes-on-any-resale-of-his-r101m-ferrari-20261223/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-23T11:35:43.225Z"
+    },
+    {
+      "headline": "\u2018He chose to be buried with me\u2019: Widow fights family over Thando Mngomeni Cape Town burial",
+      "link": "https://www.news24.com/southafrica/news/he-chose-to-be-buried-with-me-widow-fights-family-over-thando-mngomeni-cape-town-burial-20261223/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-23T09:57:52.763Z"
+    },
+    {
+      "headline": "When \u2018Graceland\u2019 rocked the struggle: Hugh Masekela\u2019s story gets the Hollywood treatment",
+      "link": "https://www.news24.com/southafrica/news/when-graceland-rocked-the-struggle-hugh-masekelas-story-gets-the-hollywood-treatment-20261224/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T00:00:00+02:00"
+    },
+    {
+      "headline": "Father of slain boxer Zolani Tete mourns unfinished dream: \u2018He was ready for action\u2019",
+      "link": "https://www.news24.com/southafrica/news/father-of-slain-boxer-zolani-tete-mourns-unfinished-dream-he-was-ready-for-action-20261224/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T00:00:00+02:00"
+    },
+    {
+      "headline": "Little voices, big wishes: Gauteng pupils share what they want from Santa",
+      "link": "https://www.news24.com/southafrica/schools-hub/little-voices-big-wishes-gauteng-pupils-share-what-they-want-from-santa-20261224/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
       ],
       "published_at": "2026-12-24T00:00:00+02:00"
     }
