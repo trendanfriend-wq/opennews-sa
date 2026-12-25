@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:15:16.045586+02:00",
+  "generated_at": "2026-12-25T22:15:20.377906+02:00",
   "sa_count": 552,
   "hero_headline": "UPDATE | South African sprint star Clarence Munyai dies",
   "sa_top": [
@@ -77,16 +77,6 @@
       "published_at": "2026-12-25T11:26:26+02:00"
     },
     {
-      "headline": "Drones, robots and rescue tech: the new wave of beach safety",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-25-drones-robots-and-rescue-tech-the-new-wave-of-beach-safety/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-25T10:00:00+02:00"
-    },
-    {
       "headline": "What makes high flying AmaZulu tick",
       "link": "https://www.timeslive.co.za/sport/soccer/2026-12-25-what-makes-high-flying-amazulu-tick/",
       "category": "sport",
@@ -107,14 +97,14 @@
       "published_at": "2026-12-25T10:33:23.558Z"
     },
     {
-      "headline": "From chasing trophies to fearing the drop, Man Utd face mental battle",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-25-from-chasing-trophies-to-fearing-the-drop-man-utd-face-mental-battle/",
-      "category": "sport",
+      "headline": "Drones, robots and rescue tech: the new wave of beach safety",
+      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-25-drones-robots-and-rescue-tech-the-new-wave-of-beach-safety/",
+      "category": "tech",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-25T09:28:44+02:00"
+      "published_at": "2026-12-25T10:00:00+02:00"
     },
     {
       "headline": "Court orders RAF to pay dead crash victim\u2019s estate only R26,240 of R2m claim",
@@ -207,26 +197,6 @@
       "published_at": "2026-12-25T00:00:00+02:00"
     },
     {
-      "headline": "Daughter arrested for murder of her 64-year-old mother in Limpopo",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-daughter-arrested-for-murder-of-her-64-year-old-mother-in-limpopo/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T19:20:54+02:00"
-    },
-    {
-      "headline": "Sahpra recalls falsified blood pressure medication",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-sahpra-recalls-falsified-blood-pressure-medication/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T18:15:51+02:00"
-    },
-    {
       "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
       "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
       "category": "sport",
@@ -287,14 +257,24 @@
       "published_at": "2026-12-25T00:00:00+02:00"
     },
     {
-      "headline": "Police follow leads after Shauwn Mkhize\u2019s influencer stepdaughter is murdered in Joburg",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-24-police-follow-leads-after-shauwn-mkhizes-influencer-stepdaughter-is-murdered-in-joburg/",
+      "headline": "Two suspected illegal miners killed in shootout with Mpumalanga police",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/two-suspected-illegal-miners-killed-in-shootout-with-mpumalanga-police-20261225/",
       "category": "crime",
       "community": false,
       "sources": [
-        "Daily Maverick"
+        "News24"
       ],
-      "published_at": "2026-12-24T21:06+02:00"
+      "published_at": "2026-12-25T00:00:00+02:00"
+    },
+    {
+      "headline": "From chasing trophies to fearing the drop, Man Utd face mental battle",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-25-from-chasing-trophies-to-fearing-the-drop-man-utd-face-mental-battle/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-25T09:28:44+02:00"
     },
     {
       "headline": "Bavuma urges Proteas to be \u2018un-timid\u2019 in high-stakes Boxing Day Test against England",
@@ -349,6 +329,16 @@
     {
       "headline": "England\u2019s Tribe ruled out of Proteas series after eye surgery",
       "link": "https://www.news24.com/sport/cricket/proteas/englands-tribe-ruled-out-of-proteas-series-after-eye-surgery-20261225/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-25T00:00:00+02:00"
+    },
+    {
+      "headline": "Boxing Day weather: Scorching heat in the Cape, thunderstorms in other provinces",
+      "link": "https://www.news24.com/southafrica/weather/boxing-day-weather-scorching-heat-in-the-cape-thunderstorms-in-other-provinces-20261225/",
       "category": "sport",
       "community": false,
       "sources": [
@@ -505,6 +495,17 @@
         "EWN"
       ],
       "published_at": "2026-12-24T00:00:00+02:00"
+    },
+    {
+      "headline": "Special official funeral service for renowned poet, liberation struggle veteran Wally Serote",
+      "link": "https://www.ewn.co.za/2026/12/22/special-official-funeral-service-for-renowned-poet-liberation-struggle-veteran-wally-serote",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
     }
   ]
 }
