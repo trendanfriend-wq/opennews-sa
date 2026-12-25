@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-25T14:15:17.763549+02:00",
+  "generated_at": "2026-12-25T18:15:16.045586+02:00",
   "sa_count": 552,
-  "hero_headline": "Student found drowned at Clifton Beach",
+  "hero_headline": "UPDATE | South African sprint star Clarence Munyai dies",
   "sa_top": [
+    {
+      "headline": "UPDATE | South African sprint star Clarence Munyai dies",
+      "link": "https://www.news24.com/southafrica/news/south-african-sprint-star-clarence-munyai-dies-20261225/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-25T14:05:00.2Z"
+    },
     {
       "headline": "Student found drowned at Clifton Beach",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-25-student-found-drowned-at-clifton-beach/",
@@ -26,15 +37,24 @@
       "published_at": "2026-12-25T09:27:51+02:00"
     },
     {
-      "headline": "NSFAS has 533,000 employed debtors not repaying historical student loans",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-nsfas-has-533000-employed-debtors-not-repaying-historical-student-loans/",
+      "headline": "13-year-old gives birth in Gqeberha",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-25-13-year-old-gives-birth-in-gqeberha/",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-25T17:10:56+02:00"
+    },
+    {
+      "headline": "Petrol price relief may be cancelled by weak rand - but diesel drop still likely",
+      "link": "https://www.news24.com/business/climate-future/energy/petrol-price-relief-may-be-cancelled-by-weak-rand-but-diesel-drop-still-likely-20261225/",
+      "category": "business",
+      "community": false,
+      "sources": [
         "News24"
       ],
-      "published_at": "2026-12-24T17:39:52+02:00"
+      "published_at": "2026-12-25T12:58:07.101Z"
     },
     {
       "headline": "Cops seek 22-year-old woman\u2019s ex-boyfriend after she is stabbed to death in Limpopo",
@@ -67,26 +87,6 @@
       "published_at": "2026-12-25T10:00:00+02:00"
     },
     {
-      "headline": "Court orders RAF to pay dead crash victim\u2019s estate only R26,240 of R2m claim",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-25-court-orders-raf-to-pay-dead-crash-victims-estate-only-r26240-of-r2m-claim/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-25T05:00:00+02:00"
-    },
-    {
-      "headline": "The money and the messaging behind SA\u2019s political fight for voter attention",
-      "link": "https://www.news24.com/business/economy/the-money-and-the-messaging-behind-sas-political-fight-for-voter-attention-20261225/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-25T01:45:00Z"
-    },
-    {
       "headline": "What makes high flying AmaZulu tick",
       "link": "https://www.timeslive.co.za/sport/soccer/2026-12-25-what-makes-high-flying-amazulu-tick/",
       "category": "sport",
@@ -115,6 +115,26 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-25T09:28:44+02:00"
+    },
+    {
+      "headline": "Court orders RAF to pay dead crash victim\u2019s estate only R26,240 of R2m claim",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-25-court-orders-raf-to-pay-dead-crash-victims-estate-only-r26240-of-r2m-claim/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-25T05:00:00+02:00"
+    },
+    {
+      "headline": "The money and the messaging behind SA\u2019s political fight for voter attention",
+      "link": "https://www.news24.com/business/economy/the-money-and-the-messaging-behind-sas-political-fight-for-voter-attention-20261225/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-25T01:45:00Z"
     },
     {
       "headline": "Thabo Makgoba | The dangerous cocktail that could turn SA into a gangster state",
@@ -167,6 +187,26 @@
       "published_at": "2026-12-25T00:00:00+02:00"
     },
     {
+      "headline": "Outgoing UN Secretary-General urges world leaders to put peace first",
+      "link": "https://www.ewn.co.za/2026/12/25/outgoing-un-secretary-general-urges-world-leaders-to-put-peace-first",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-25T00:00:00+02:00"
+    },
+    {
+      "headline": "Catherine Pollard appointed as caretaker UN Secretary-General",
+      "link": "https://www.ewn.co.za/2026/12/25/catherine-pollard-appointed-as-caretaker-un-secretary-general",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-25T00:00:00+02:00"
+    },
+    {
       "headline": "Daughter arrested for murder of her 64-year-old mother in Limpopo",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-daughter-arrested-for-murder-of-her-64-year-old-mother-in-limpopo/",
       "category": "crime",
@@ -185,46 +225,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-24T18:15:51+02:00"
-    },
-    {
-      "headline": "\u2018Lightning struck the tree we were sheltering under\u2019: Limpopo survivor recounts deadly incident",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-lightning-struck-the-tree-we-were-sheltering-under-limpopo-survivor-recounts-deadly-incident/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T16:45:00+02:00"
-    },
-    {
-      "headline": "Kruger National Park hit by storm, leaving some areas without electricity",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-kruger-national-park-hit-by-storm-leaving-some-areas-without-electricity/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T16:30:00+02:00"
-    },
-    {
-      "headline": "MaMkhize\u2019s daughter Sbahle Mpisane found murdered at Joburg dumping site",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-mamkhizes-daughter-sbahle-mpisane-found-murdered-at-joburg-dumping-site/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T15:54:43+02:00"
-    },
-    {
-      "headline": "Cape Town minstrels\u2019 planned Tweede Nuwe Jaar parade has no permit, city warns",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-24-cape-town-minstrels-planned-tweede-nuwe-jaar-parade-has-no-permit-city-warns/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T15:17:32+02:00"
     },
     {
       "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
@@ -297,16 +297,6 @@
       "published_at": "2026-12-24T21:06+02:00"
     },
     {
-      "headline": "US, China agree to extend trade truce for 6 months despite chip tensions",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-24T15:23+02:00"
-    },
-    {
       "headline": "Bavuma urges Proteas to be \u2018un-timid\u2019 in high-stakes Boxing Day Test against England",
       "link": "https://www.news24.com/sport/cricket/proteas/bavuma-urges-proteas-to-be-un-timid-in-high-stakes-boxing-day-test-against-england-20261225/",
       "category": "sport",
@@ -325,16 +315,6 @@
         "EWN"
       ],
       "published_at": "2026-12-25T00:00:00+02:00"
-    },
-    {
-      "headline": "Bavuma wants Proteas to live up to the standards they\u2019ve created",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-24-bavuma-wants-proteas-to-live-up-to-the-standards-theyve-created/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-24T15:47:14+02:00"
     },
     {
       "headline": "Bafana Year in Review | When the Boys reignited their relationship with South Africans",
@@ -417,16 +397,6 @@
       "published_at": "2026-12-24T00:00:00+02:00"
     },
     {
-      "headline": "Dirco warns SA travellers after families hit by Seychelles luggage scam",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/dirco-warns-sa-travellers-after-families-hit-by-seychelles-luggage-scam-20261223/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T14:57:25.637Z"
-    },
-    {
       "headline": "When \u2018Graceland\u2019 rocked the struggle: Hugh Masekela\u2019s story gets the Hollywood treatment",
       "link": "https://www.news24.com/southafrica/news/when-graceland-rocked-the-struggle-hugh-masekelas-story-gets-the-hollywood-treatment-20261224/",
       "category": "news",
@@ -503,6 +473,36 @@
       "community": false,
       "sources": [
         "News24"
+      ],
+      "published_at": "2026-12-24T00:00:00+02:00"
+    },
+    {
+      "headline": "\u2018He was a giver\u2019: Gqeberha pastor dies days after being run over while changing a tyre",
+      "link": "https://www.news24.com/southafrica/news/he-was-a-giver-gqeberha-pastor-dies-days-after-being-run-over-while-changing-a-tyre-20261224/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T00:00:00+02:00"
+    },
+    {
+      "headline": "Lightning strike kills six during football match in Limpopo",
+      "link": "https://www.ewn.co.za/2026/12/24/lightning-strike-kills-six-during-football-match-in-limpopo",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-24T00:00:00+02:00"
+    },
+    {
+      "headline": "Soweto giants Olando Pirates and Kaizer Chiefs welcome Coca-Cola as official partner",
+      "link": "https://www.ewn.co.za/2026/12/24/soweto-giants-olando-pirates-and-kaizer-chiefs-welcome-coca-cola-as-official-partner",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN"
       ],
       "published_at": "2026-12-24T00:00:00+02:00"
     }
