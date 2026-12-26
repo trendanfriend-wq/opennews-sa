@@ -1,8 +1,50 @@
 {
-  "generated_at": "2026-12-26T10:15:16.851390+02:00",
-  "sa_count": 551,
-  "hero_headline": "Gunmen target recently widowed woman, rob family of R50,000",
+  "generated_at": "2026-12-26T14:15:40.073131+02:00",
+  "sa_count": 549,
+  "hero_headline": "K9 tracker dog finds missing three-year-old girl alive after two-day search",
   "sa_top": [
+    {
+      "headline": "K9 tracker dog finds missing three-year-old girl alive after two-day search",
+      "link": "https://www.timeslive.co.za/news/2026-12-26-k9-tracker-dog-finds-missing-three-year-old-girl-alive-after-two-day-search/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-26T14:00:00+02:00"
+    },
+    {
+      "headline": "Unlicensed gambling firms face Premier League sponsorship ban from 2027",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-26-unlicensed-gambling-firms-face-premier-league-sponsorship-ban-from-2027/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-26T12:23:04+02:00"
+    },
+    {
+      "headline": "Joburg wins court battle over claims by mothers of children who drowned in manhole",
+      "link": "https://www.timeslive.co.za/news/2026-12-26-joburg-wins-court-battle-over-claims-by-mothers-of-children-who-drowned-in-manhole/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-26T12:00:00+02:00"
+    },
+    {
+      "headline": "Award-winning journalist Russel Molefe dies aged 57",
+      "link": "https://www.timeslive.co.za/news/2026-12-26-award-winning-journalist-russel-molefe-dies-aged-57/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-26T11:33:52+02:00"
+    },
     {
       "headline": "Gunmen target recently widowed woman, rob family of R50,000",
       "link": "https://www.timeslive.co.za/news/2026-12-26-gunmen-target-recently-widowed-woman-rob-family-of-r50000/",
@@ -52,6 +94,86 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-26T05:30+02:00"
+    },
+    {
+      "headline": "England seamers punish brainless Proteas top order",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-england-seamers-punish-brainless-proteas-top-order/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-26T12:13:41+02:00"
+    },
+    {
+      "headline": "Marsh leaves IPL for record $8.47m PSL deal",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-marsh-leaves-ipl-for-record-847-million-psl-deal/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-26T09:11:56+02:00"
+    },
+    {
+      "headline": "Clarence Munyai helped make South Africa\u2019s relay team world class",
+      "link": "https://www.timeslive.co.za/sport/2026-12-26-clarence-munyai-never-achieved-the-heights-he-seemed-destined-for-but-helped-make-relay-team-world-class/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-26T08:00:00+02:00"
+    },
+    {
+      "headline": "LIVE | Proteas v England, 2nd Test  - Day 1",
+      "link": "https://www.news24.com/sport/cricket/proteas/live-proteas-v-england-2nd-test-20261226/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-26T07:34:42.433Z"
+    },
+    {
+      "headline": "\u2018He was born fast\u2019: Former coach mourns death of 200m star, SA record holder Munyai",
+      "link": "https://www.news24.com/sport/other-sport/he-was-born-fast-former-coach-mourns-death-of-200m-star-sa-record-holder-munyai-20261226/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-26T03:00:01Z"
+    },
+    {
+      "headline": "Social Development Minister condemns murder of Sbahle Mpisane",
+      "link": "https://www.ewn.co.za/2026/12/26/social-development-minister-condemns-murder-of-sbahle-mpisane",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-26T00:00:00+02:00"
+    },
+    {
+      "headline": "13-year-old gives birth in Gqeberha",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-25-13-year-old-gives-birth-in-gqeberha/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-25T17:10:56+02:00"
+    },
+    {
+      "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
+      "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-03T00:00:00+02:00"
     },
     {
       "headline": "5 of 2026\u2019s strangest debunks - from swimming baboons to a R5 000 bottle of water",
@@ -134,84 +256,14 @@
       "published_at": "2026-12-26T00:00:00+02:00"
     },
     {
-      "headline": "Marsh leaves IPL for record $8.47m PSL deal",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-marsh-leaves-ipl-for-record-847-million-psl-deal/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-26T09:11:56+02:00"
-    },
-    {
-      "headline": "Clarence Munyai helped make South Africa\u2019s relay team world class",
-      "link": "https://www.timeslive.co.za/sport/2026-12-26-clarence-munyai-never-achieved-the-heights-he-seemed-destined-for-but-helped-make-relay-team-world-class/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-26T08:00:00+02:00"
-    },
-    {
-      "headline": "LIVE | Proteas v England, 2nd Test  - Day 1",
-      "link": "https://www.news24.com/sport/cricket/proteas/live-proteas-v-england-2nd-test-20261226/",
-      "category": "sport",
+      "headline": "How to soothe sunburn",
+      "link": "https://www.news24.com/life/how-to-soothe-sunburn-20261226/",
+      "category": "news",
       "community": false,
       "sources": [
         "News24"
       ],
-      "published_at": "2026-12-26T07:34:42.433Z"
-    },
-    {
-      "headline": "\u2018He was born fast\u2019: Former coach mourns death of 200m star, SA record holder Munyai",
-      "link": "https://www.news24.com/sport/other-sport/he-was-born-fast-former-coach-mourns-death-of-200m-star-sa-record-holder-munyai-20261226/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-26T03:00:01Z"
-    },
-    {
-      "headline": "13-year-old gives birth in Gqeberha",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-25-13-year-old-gives-birth-in-gqeberha/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-25T17:10:56+02:00"
-    },
-    {
-      "headline": "Student found drowned at Clifton Beach",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-25-student-found-drowned-at-clifton-beach/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-25T12:13:13+02:00"
-    },
-    {
-      "headline": "Oscar Mbo announces engagement and baby on the way",
-      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-25-oscar-mbo-announces-engagement-and-baby-on-the-way/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-25T11:26:26+02:00"
-    },
-    {
-      "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
-      "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2027-01-03T00:00:00+02:00"
+      "published_at": "2026-12-26T00:00:00+02:00"
     },
     {
       "headline": "LIVE | Australia v New Zealand, 2nd Test - Day 1",
@@ -224,14 +276,14 @@
       "published_at": "2026-12-26T00:00:00+02:00"
     },
     {
-      "headline": "What makes high flying AmaZulu tick",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-25-what-makes-high-flying-amazulu-tick/",
+      "headline": "Teen\u2019s rugby dream in shambles after serious bone infection, but he\u2019s not giving up",
+      "link": "https://www.news24.com/southafrica/news/teens-rugby-dream-in-shambles-after-serious-bone-infection-but-hes-not-giving-up-20261226/",
       "category": "sport",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "News24"
       ],
-      "published_at": "2026-12-25T11:29:23+02:00"
+      "published_at": "2026-12-26T00:00:00+02:00"
     },
     {
       "headline": "Post Office referred 1 349 cases to police in 32 months, more than R16.4m in claimed losses",
@@ -360,26 +412,6 @@
       "published_at": "2026-12-23T14:57:25.637Z"
     },
     {
-      "headline": "Maumela asks High Court to slam brakes on any resale of his R10.1m Ferrari",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/maumela-asks-high-court-to-slam-brakes-on-any-resale-of-his-r101m-ferrari-20261223/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T11:35:43.225Z"
-    },
-    {
-      "headline": "\u2018He chose to be buried with me\u2019: Widow fights family over Thando Mngomeni Cape Town burial",
-      "link": "https://www.news24.com/southafrica/news/he-chose-to-be-buried-with-me-widow-fights-family-over-thando-mngomeni-cape-town-burial-20261223/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T09:57:52.763Z"
-    },
-    {
       "headline": "Inside Cape Town\u2019s most divisive new hotel",
       "link": "https://athlonenews.co.za/entertainment/2026-12-14-more-than-just-a-match-inside-cape-town-s-all-in-one-padel-5-a-side-football-and-cafe-hub/",
       "category": "news",
@@ -478,36 +510,6 @@
       "community": false,
       "sources": [
         "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "\u2018He was a giver\u2019: Gqeberha pastor dies days after being run over while changing a tyre",
-      "link": "https://www.news24.com/southafrica/news/he-was-a-giver-gqeberha-pastor-dies-days-after-being-run-over-while-changing-a-tyre-20261224/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Lightning strike kills six during football match in Limpopo",
-      "link": "https://www.ewn.co.za/2026/12/24/lightning-strike-kills-six-during-football-match-in-limpopo",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Soweto giants Olando Pirates and Kaizer Chiefs welcome Coca-Cola as official partner",
-      "link": "https://www.ewn.co.za/2026/12/24/soweto-giants-olando-pirates-and-kaizer-chiefs-welcome-coca-cola-as-official-partner",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "EWN"
       ],
       "published_at": "2026-12-24T00:00:00+02:00"
     }
