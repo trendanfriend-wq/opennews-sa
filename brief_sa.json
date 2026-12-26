@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T18:15:15.634489+02:00",
-  "sa_count": 549,
+  "generated_at": "2026-12-26T22:15:18.831714+02:00",
+  "sa_count": 550,
   "hero_headline": "K9 tracker dog finds missing three-year-old girl alive after two-day search",
   "sa_top": [
     {
@@ -46,14 +46,54 @@
       "published_at": "2026-12-26T11:33:52+02:00"
     },
     {
-      "headline": "Gunmen target recently widowed woman, rob family of R50,000",
-      "link": "https://www.timeslive.co.za/news/2026-12-26-gunmen-target-recently-widowed-woman-rob-family-of-r50000/",
-      "category": "crime",
+      "headline": "Batting failures piles pressure on Proteas bowlers",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-batting-failures-piles-pressure-on-proteas-bowlers/",
+      "category": "sport",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-26T09:57:47+02:00"
+      "published_at": "2026-12-26T19:51:38+02:00"
+    },
+    {
+      "headline": "Brighton crush Fulham 4-0 to climb to second",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-26-brighton-crush-fulham-4-0-to-climb-to-second/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-26T19:39:18+02:00"
+    },
+    {
+      "headline": "Shambolic batting leaves Proteas fighting to stay in series",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-shambolic-batting-leaves-proteas-fighting-to-stay-in-series/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-26T19:09:05+02:00"
+    },
+    {
+      "headline": "From 13 December to Boxing Day: Joburg\u2019s backlog of broken substations",
+      "link": "https://www.news24.com/southafrica/news/from-13-december-to-boxing-day-joburgs-backlog-of-broken-substations-20261226/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-26T18:54:00.722Z"
+    },
+    {
+      "headline": "\u2018A frustrating day\u2019: Dismal batting hurts Proteas... again",
+      "link": "https://www.news24.com/sport/cricket/proteas/a-frustrating-day-dismal-batting-hurts-proteas-again-20261226/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-26T18:32:48.743Z"
     },
     {
       "headline": "England seamers punish brainless Proteas top order",
@@ -66,34 +106,14 @@
       "published_at": "2026-12-26T12:13:41+02:00"
     },
     {
-      "headline": "Marsh leaves IPL for record $8.47m PSL deal",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-marsh-leaves-ipl-for-record-847-million-psl-deal/",
-      "category": "sport",
+      "headline": "Gunmen target recently widowed woman, rob family of R50,000",
+      "link": "https://www.timeslive.co.za/news/2026-12-26-gunmen-target-recently-widowed-woman-rob-family-of-r50000/",
+      "category": "crime",
       "community": false,
       "sources": [
         "TimesLIVE"
       ],
-      "published_at": "2026-12-26T09:11:56+02:00"
-    },
-    {
-      "headline": "Clarence Munyai helped make South Africa\u2019s relay team world class",
-      "link": "https://www.timeslive.co.za/sport/2026-12-26-clarence-munyai-never-achieved-the-heights-he-seemed-destined-for-but-helped-make-relay-team-world-class/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-26T08:00:00+02:00"
-    },
-    {
-      "headline": "LIVE | Proteas v England, 2nd Test  - Day 1",
-      "link": "https://www.news24.com/sport/cricket/proteas/live-proteas-v-england-2nd-test-20261226/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-26T07:34:42.433Z"
+      "published_at": "2026-12-26T09:57:47+02:00"
     },
     {
       "headline": "Eastern Cape couple who lost baby boy fight to save unborn daughter",
@@ -264,6 +284,36 @@
         "News24"
       ],
       "published_at": "2026-12-26T00:00:00+02:00"
+    },
+    {
+      "headline": "Marsh leaves IPL for record $8.47m PSL deal",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-marsh-leaves-ipl-for-record-847-million-psl-deal/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-26T09:11:56+02:00"
+    },
+    {
+      "headline": "Clarence Munyai helped make South Africa\u2019s relay team world class",
+      "link": "https://www.timeslive.co.za/sport/2026-12-26-clarence-munyai-never-achieved-the-heights-he-seemed-destined-for-but-helped-make-relay-team-world-class/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-26T08:00:00+02:00"
+    },
+    {
+      "headline": "LIVE | Proteas v England, 2nd Test  - Day 1",
+      "link": "https://www.news24.com/sport/cricket/proteas/live-proteas-v-england-2nd-test-20261226/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-26T07:34:42.433Z"
     },
     {
       "headline": "\u2018He was born fast\u2019: Former coach mourns death of 200m star, SA record holder Munyai",
@@ -457,56 +507,6 @@
       "headline": "Father of slain boxer Zolani Tete mourns unfinished dream: \u2018He was ready for action\u2019",
       "link": "https://www.news24.com/southafrica/news/father-of-slain-boxer-zolani-tete-mourns-unfinished-dream-he-was-ready-for-action-20261224/",
       "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Little voices, big wishes: Gauteng pupils share what they want from Santa",
-      "link": "https://www.news24.com/southafrica/schools-hub/little-voices-big-wishes-gauteng-pupils-share-what-they-want-from-santa-20261224/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Hundreds of homes destroyed in massive blaze in Cape Town",
-      "link": "https://www.news24.com/southafrica/news/hundreds-of-homes-destroyed-in-massive-blaze-in-cape-town-20261224/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Three men shot dead in vehicle in Cape Town",
-      "link": "https://www.news24.com/southafrica/news/three-men-shot-dead-in-vehicle-in-cape-town-20261224/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "SA government ramps up cyber defense as attacks surge",
-      "link": "https://www.news24.com/politics/sa-government-ramps-up-cyber-defense-as-attacks-surge-20261224/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Inspiring Pretoria teen (and SA\u2019s \u2018future president\u2019) set for Harvard speech contest",
-      "link": "https://www.news24.com/southafrica/good-news/inspiring-pretoria-teen-and-sas-future-president-set-for-harvard-speech-contest-20261224/",
-      "category": "politics",
       "community": false,
       "sources": [
         "News24"
