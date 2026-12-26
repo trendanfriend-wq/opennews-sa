@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:15:40.073131+02:00",
+  "generated_at": "2026-12-26T18:15:15.634489+02:00",
   "sa_count": 549,
   "hero_headline": "K9 tracker dog finds missing three-year-old girl alive after two-day search",
   "sa_top": [
@@ -56,46 +56,6 @@
       "published_at": "2026-12-26T09:57:47+02:00"
     },
     {
-      "headline": "Eastern Cape couple who lost baby boy fight to save unborn daughter",
-      "link": "https://www.news24.com/southafrica/news/eastern-cape-couple-who-lost-baby-boy-fight-to-save-unborn-daughter-20261226/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-26T02:00:00Z"
-    },
-    {
-      "headline": "SA is still rewriting its AI policy. AI is rewriting everything else",
-      "link": "https://www.news24.com/business/tech/sa-is-still-rewriting-its-ai-policy-ai-is-rewriting-everything-else-20261226/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-26T02:00:00Z"
-    },
-    {
-      "headline": "Three new laws put SA\u2019s public service to the accountability test",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-26-three-new-laws-put-sas-public-service-to-the-accountability-test/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-26T06:00+02:00"
-    },
-    {
-      "headline": "From Spielberg to South African gems, these were some of 2026\u2019s best films",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-26-from-spielberg-to-south-african-gems-these-were-some-of-2026s-best-films/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-26T05:30+02:00"
-    },
-    {
       "headline": "England seamers punish brainless Proteas top order",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-england-seamers-punish-brainless-proteas-top-order/",
       "category": "sport",
@@ -136,14 +96,24 @@
       "published_at": "2026-12-26T07:34:42.433Z"
     },
     {
-      "headline": "\u2018He was born fast\u2019: Former coach mourns death of 200m star, SA record holder Munyai",
-      "link": "https://www.news24.com/sport/other-sport/he-was-born-fast-former-coach-mourns-death-of-200m-star-sa-record-holder-munyai-20261226/",
-      "category": "sport",
+      "headline": "Eastern Cape couple who lost baby boy fight to save unborn daughter",
+      "link": "https://www.news24.com/southafrica/news/eastern-cape-couple-who-lost-baby-boy-fight-to-save-unborn-daughter-20261226/",
+      "category": "news",
       "community": false,
       "sources": [
         "News24"
       ],
-      "published_at": "2026-12-26T03:00:01Z"
+      "published_at": "2026-12-26T02:00:00Z"
+    },
+    {
+      "headline": "SA is still rewriting its AI policy. AI is rewriting everything else",
+      "link": "https://www.news24.com/business/tech/sa-is-still-rewriting-its-ai-policy-ai-is-rewriting-everything-else-20261226/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-26T02:00:00Z"
     },
     {
       "headline": "Social Development Minister condemns murder of Sbahle Mpisane",
@@ -156,14 +126,14 @@
       "published_at": "2026-12-26T00:00:00+02:00"
     },
     {
-      "headline": "13-year-old gives birth in Gqeberha",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-25-13-year-old-gives-birth-in-gqeberha/",
+      "headline": "Cape Town minstrels says going ahead with Tweede Nuwejaar parade despite threats of legal action",
+      "link": "https://www.ewn.co.za/2026/12/26/cape-town-minstrels-says-going-ahead-with-tweede-nuwejaar-parade-despite-threats-of-legal-action",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "EWN"
       ],
-      "published_at": "2026-12-25T17:10:56+02:00"
+      "published_at": "2026-12-26T00:00:00+02:00"
     },
     {
       "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
@@ -174,6 +144,26 @@
         "News24"
       ],
       "published_at": "2027-01-03T00:00:00+02:00"
+    },
+    {
+      "headline": "Three new laws put SA\u2019s public service to the accountability test",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-26-three-new-laws-put-sas-public-service-to-the-accountability-test/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-26T06:00+02:00"
+    },
+    {
+      "headline": "From Spielberg to South African gems, these were some of 2026\u2019s best films",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-26-from-spielberg-to-south-african-gems-these-were-some-of-2026s-best-films/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-26T05:30+02:00"
     },
     {
       "headline": "5 of 2026\u2019s strangest debunks - from swimming baboons to a R5 000 bottle of water",
@@ -266,6 +256,26 @@
       "published_at": "2026-12-26T00:00:00+02:00"
     },
     {
+      "headline": "And then we found love| I wanted nothing to do with men, until he walked through my front door",
+      "link": "https://www.news24.com/life/and-then-we-found-love-i-wanted-nothing-to-do-with-men-until-he-walked-through-my-front-door-20261226/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-26T00:00:00+02:00"
+    },
+    {
+      "headline": "\u2018He was born fast\u2019: Former coach mourns death of 200m star, SA record holder Munyai",
+      "link": "https://www.news24.com/sport/other-sport/he-was-born-fast-former-coach-mourns-death-of-200m-star-sa-record-holder-munyai-20261226/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-26T03:00:01Z"
+    },
+    {
       "headline": "LIVE | Australia v New Zealand, 2nd Test - Day 1",
       "link": "https://www.news24.com/sport/cricket/live-australia-v-new-zealand-2nd-test-20261226/",
       "category": "sport",
@@ -278,6 +288,16 @@
     {
       "headline": "Teen\u2019s rugby dream in shambles after serious bone infection, but he\u2019s not giving up",
       "link": "https://www.news24.com/southafrica/news/teens-rugby-dream-in-shambles-after-serious-bone-infection-but-hes-not-giving-up-20261226/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-26T00:00:00+02:00"
+    },
+    {
+      "headline": "Villa beat Leeds after gift from Gruev",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-aston-villa-v-leeds-united-20261226/",
       "category": "sport",
       "community": false,
       "sources": [
@@ -402,16 +422,6 @@
       "published_at": "2026-12-24T00:00:00+02:00"
     },
     {
-      "headline": "Dirco warns SA travellers after families hit by Seychelles luggage scam",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/dirco-warns-sa-travellers-after-families-hit-by-seychelles-luggage-scam-20261223/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T14:57:25.637Z"
-    },
-    {
       "headline": "Inside Cape Town\u2019s most divisive new hotel",
       "link": "https://athlonenews.co.za/entertainment/2026-12-14-more-than-just-a-match-inside-cape-town-s-all-in-one-padel-5-a-side-football-and-cafe-hub/",
       "category": "news",
@@ -497,16 +507,6 @@
       "headline": "Inspiring Pretoria teen (and SA\u2019s \u2018future president\u2019) set for Harvard speech contest",
       "link": "https://www.news24.com/southafrica/good-news/inspiring-pretoria-teen-and-sas-future-president-set-for-harvard-speech-contest-20261224/",
       "category": "politics",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "R100 000 firearms \u2018bribe\u2019 case: Durban security boss granted R5 000 bail",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/r100-000-firearms-bribe-case-durban-security-boss-granted-r5-000-bail-20261224/",
-      "category": "crime",
       "community": false,
       "sources": [
         "News24"
