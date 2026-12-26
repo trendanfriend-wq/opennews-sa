@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-26T06:15:13.872221+02:00",
-  "sa_count": 554,
-  "hero_headline": "Eastern Cape couple who lost baby boy fight to save unborn daughter",
+  "generated_at": "2026-12-26T10:15:16.851390+02:00",
+  "sa_count": 551,
+  "hero_headline": "Gunmen target recently widowed woman, rob family of R50,000",
   "sa_top": [
+    {
+      "headline": "Gunmen target recently widowed woman, rob family of R50,000",
+      "link": "https://www.timeslive.co.za/news/2026-12-26-gunmen-target-recently-widowed-woman-rob-family-of-r50000/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-26T09:57:47+02:00"
+    },
     {
       "headline": "Eastern Cape couple who lost baby boy fight to save unborn daughter",
       "link": "https://www.news24.com/southafrica/news/eastern-cape-couple-who-lost-baby-boy-fight-to-save-unborn-daughter-20261226/",
@@ -114,6 +124,46 @@
       "published_at": "2026-12-26T00:00:00+02:00"
     },
     {
+      "headline": "He nearly became a priest; 40 years later, he\u2019s one of Cape Town\u2019s top cops",
+      "link": "https://www.news24.com/southafrica/news/he-nearly-became-a-priest-40-years-later-hes-one-of-cape-towns-top-cops-20261226/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-26T00:00:00+02:00"
+    },
+    {
+      "headline": "Marsh leaves IPL for record $8.47m PSL deal",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-marsh-leaves-ipl-for-record-847-million-psl-deal/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-26T09:11:56+02:00"
+    },
+    {
+      "headline": "Clarence Munyai helped make South Africa\u2019s relay team world class",
+      "link": "https://www.timeslive.co.za/sport/2026-12-26-clarence-munyai-never-achieved-the-heights-he-seemed-destined-for-but-helped-make-relay-team-world-class/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-26T08:00:00+02:00"
+    },
+    {
+      "headline": "LIVE | Proteas v England, 2nd Test  - Day 1",
+      "link": "https://www.news24.com/sport/cricket/proteas/live-proteas-v-england-2nd-test-20261226/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-26T07:34:42.433Z"
+    },
+    {
       "headline": "\u2018He was born fast\u2019: Former coach mourns death of 200m star, SA record holder Munyai",
       "link": "https://www.news24.com/sport/other-sport/he-was-born-fast-former-coach-mourns-death-of-200m-star-sa-record-holder-munyai-20261226/",
       "category": "sport",
@@ -154,16 +204,6 @@
       "published_at": "2026-12-25T11:26:26+02:00"
     },
     {
-      "headline": "Drones, robots and rescue tech: the new wave of beach safety",
-      "link": "https://www.timeslive.co.za/news/sci-tech/2026-12-25-drones-robots-and-rescue-tech-the-new-wave-of-beach-safety/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-25T10:00:00+02:00"
-    },
-    {
       "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
       "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
       "category": "sport",
@@ -174,6 +214,16 @@
       "published_at": "2027-01-03T00:00:00+02:00"
     },
     {
+      "headline": "LIVE | Australia v New Zealand, 2nd Test - Day 1",
+      "link": "https://www.news24.com/sport/cricket/live-australia-v-new-zealand-2nd-test-20261226/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-26T00:00:00+02:00"
+    },
+    {
       "headline": "What makes high flying AmaZulu tick",
       "link": "https://www.timeslive.co.za/sport/soccer/2026-12-25-what-makes-high-flying-amazulu-tick/",
       "category": "sport",
@@ -182,36 +232,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-25T11:29:23+02:00"
-    },
-    {
-      "headline": "From chasing trophies to fearing the drop, Man Utd face mental battle",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-25-from-chasing-trophies-to-fearing-the-drop-man-utd-face-mental-battle/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-25T09:28:44+02:00"
-    },
-    {
-      "headline": "Cummins, Hazlewood return to bolster Australia for Boxing Day test against New Zealand",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-25-cummins-hazlewood-return-to-bolster-australia-for-boxing-day-test-against-new-zealand/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-25T09:27:51+02:00"
-    },
-    {
-      "headline": "Zimbabwean activist one of two men killed in Atteridgeville shooting",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/zimbabwean-activist-one-of-two-men-killed-in-atteridgeville-shooting-20261224/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T05:18:32.812Z"
     },
     {
       "headline": "Post Office referred 1 349 cases to police in 32 months, more than R16.4m in claimed losses",
@@ -288,6 +308,16 @@
         "News24"
       ],
       "published_at": "2026-12-15T00:00:00+02:00"
+    },
+    {
+      "headline": "Zimbabwean activist one of two men killed in Atteridgeville shooting",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/zimbabwean-activist-one-of-two-men-killed-in-atteridgeville-shooting-20261224/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T05:18:32.812Z"
     },
     {
       "headline": "\u2018A wild, wild west movie\u2019: Toekomsrus woman takes cover as zama zamas wage war in her yard",
@@ -480,36 +510,6 @@
         "EWN"
       ],
       "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Six killed by lightning while playing soccer at Limpopo village sports ground",
-      "link": "https://www.news24.com/southafrica/weather/six-killed-by-lightning-while-playing-soccer-at-limpopo-village-sports-ground-20261223/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T18:33:25.783Z"
-    },
-    {
-      "headline": "Is KZN rates enforcer a rates dodger? IFP councillor\u2019s family business faces R1.95m bill",
-      "link": "https://www.news24.com/politics/is-kzn-rates-enforcer-a-rates-dodger-ifp-councillors-family-business-faces-r195m-bill-20261223/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "Police at scene of suspected mass shooting in Joburg's West Rand",
-      "link": "https://www.ewn.co.za/2026/12/23/police-at-scene-of-suspected-mass-shooting-in-joburgs-west-rand",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
     }
   ]
 }
