@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-27T10:15:14.176741+02:00",
+  "generated_at": "2026-12-27T14:15:17.384467+02:00",
   "sa_count": 553,
-  "hero_headline": "In Sunday. | Gauteng pact limbo, Fish Hoek feud, and Princess Charlene\u2019s SA charity fades",
+  "hero_headline": "Fans killed in crush at rapper Tiakola\u2019s concert in Cameroon",
   "sa_top": [
+    {
+      "headline": "Fans killed in crush at rapper Tiakola\u2019s concert in Cameroon",
+      "link": "https://www.timeslive.co.za/news/2026-12-27-fans-killed-in-crush-at-rapper-tiakolas-concert-in-cameroon/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-27T14:14:03+02:00"
+    },
+    {
+      "headline": "Zeda weighs empowerment deal to win bigger slice of state leasing",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-27-zeda-weighs-empowerment-deal-to-win-bigger-slice-of-state-leasing/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-27T12:58:38+02:00"
+    },
+    {
+      "headline": "Festive season fire toll: 9 dead, thousands homeless as blazes sweep across SA",
+      "link": "https://www.news24.com/southafrica/news/festive-season-fire-toll-9-dead-thousands-homeless-as-blazes-sweep-across-sa-20261227/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-27T11:03:05.166Z"
+    },
     {
       "headline": "In Sunday. | Gauteng pact limbo, Fish Hoek feud, and Princess Charlene\u2019s SA charity fades",
       "link": "https://www.news24.com/southafrica/in-sunday-gauteng-pact-limbo-fish-hoek-feud-and-princess-charlenes-sa-charity-fades-20261227/",
@@ -34,16 +64,6 @@
       "published_at": "2026-12-27T02:44:00Z"
     },
     {
-      "headline": "Jonathan Jansen | Rigged race: Gwarube\u2019s matric metrics reward privilege, punish the poor",
-      "link": "https://www.news24.com/opinions/columnists/jonathan-jansen-rigged-race-gwarubes-matric-metrics-reward-privilege-punish-the-poor-20261227/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-27T00:00:00+02:00"
-    },
-    {
       "headline": "Unpacking party donations",
       "link": "https://www.dailymaverick.co.za/article/3001243-unpacking-party-donations",
       "category": "news",
@@ -62,6 +82,96 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-27T06:00+02:00"
+    },
+    {
+      "headline": "Rabada leads fightback as Proteas try to stay in contention",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-27-rabada-leads-fightback-as-proteas-try-to-stay-in-contention/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-27T12:06:19+02:00"
+    },
+    {
+      "headline": "Iraola and Gomez criticise officiating after disputed equaliser",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-27-iraola-and-gomez-criticise-officiating-after-disputed-equaliser/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-27T11:44:32+02:00"
+    },
+    {
+      "headline": "Maresca concedes error-riddled Donnarumma may need to be dropped",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-27-maresca-concedes-error-riddled-donnarumma-may-need-to-be-dropped/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-27T08:54:24+02:00"
+    },
+    {
+      "headline": "Lorch can\u2019t wait to deliver for new team, Yanga",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-27-lorch-cant-wait-to-deliver-for-new-team-yanga/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-27T08:16:22+02:00"
+    },
+    {
+      "headline": "Jonathan Jansen | Rigged race: Gwarube\u2019s matric metrics reward privilege, punish the poor",
+      "link": "https://www.news24.com/opinions/columnists/jonathan-jansen-rigged-race-gwarubes-matric-metrics-reward-privilege-punish-the-poor-20261227/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-27T00:00:00+02:00"
+    },
+    {
+      "headline": "South Africa urges US and Cuba to return to dialogue",
+      "link": "https://www.ewn.co.za/2026/12/27/south-africa-urges-us-and-cuba-to-return-to-dialogue",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-27T00:00:00+02:00"
+    },
+    {
+      "headline": "LeBron and Bronny James make NBA history as father and son face off for the first time",
+      "link": "https://www.ewn.co.za/2026/12/27/lebron-and-bronny-james-make-nba-history-as-father-and-son-face-off-for-the-first-time",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-27T00:00:00+02:00"
+    },
+    {
+      "headline": "Thembinkosi Lorch joins Tanzanian giants Young Africans SC",
+      "link": "https://www.ewn.co.za/2026/12/27/thembinkosi-lorch-joins-tanzanian-giants-young-africans-sc",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2026-12-27T00:00:00+02:00"
+    },
+    {
+      "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
+      "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-03T00:00:00+02:00"
     },
     {
       "headline": "UNREAD SPECIAL | 2026, what a year it\u2019s been",
@@ -144,109 +254,29 @@
       "published_at": "2026-12-27T00:00:00+02:00"
     },
     {
-      "headline": "Maresca concedes error-riddled Donnarumma may need to be dropped",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-27-maresca-concedes-error-riddled-donnarumma-may-need-to-be-dropped/",
-      "category": "sport",
+      "headline": "OPINION | On being human as AI \u2018takes over\u2019: A reading list",
+      "link": "https://www.news24.com/business/tech/opinion-on-being-human-as-ai-takes-over-a-reading-list-20261227/",
+      "category": "tech",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "News24"
       ],
-      "published_at": "2026-12-27T08:54:24+02:00"
+      "published_at": "2026-12-27T00:00:00+02:00"
     },
     {
-      "headline": "Lorch can\u2019t wait to deliver for new team, Yanga",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-27-lorch-cant-wait-to-deliver-for-new-team-yanga/",
-      "category": "sport",
+      "headline": "Credit card details stolen in latest hack on Australian retailer",
+      "link": "https://www.news24.com/business/tech/credit-card-details-stolen-in-latest-hack-on-australian-retailer-20261227/",
+      "category": "business",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "News24"
       ],
-      "published_at": "2026-12-27T08:16:22+02:00"
+      "published_at": "2026-12-27T00:00:00+02:00"
     },
     {
-      "headline": "K9 tracker dog finds missing three-year-old girl alive after two-day search",
-      "link": "https://www.timeslive.co.za/news/2026-12-26-k9-tracker-dog-finds-missing-three-year-old-girl-alive-after-two-day-search/",
+      "headline": "Why 2026 was a good year for the climate, despite many setbacks",
+      "link": "https://www.news24.com/business/climate-future/news/why-2026-was-a-good-year-for-climate-change-despite-many-setbacks-20261227/",
       "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-26T14:00:00+02:00"
-    },
-    {
-      "headline": "Unlicensed gambling firms face Premier League sponsorship ban from 2027",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-26-unlicensed-gambling-firms-face-premier-league-sponsorship-ban-from-2027/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-26T12:23:04+02:00"
-    },
-    {
-      "headline": "Joburg wins court battle over claims by mothers of children who drowned in manhole",
-      "link": "https://www.timeslive.co.za/news/2026-12-26-joburg-wins-court-battle-over-claims-by-mothers-of-children-who-drowned-in-manhole/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-26T12:00:00+02:00"
-    },
-    {
-      "headline": "Award-winning journalist Russel Molefe dies aged 57",
-      "link": "https://www.timeslive.co.za/news/2026-12-26-award-winning-journalist-russel-molefe-dies-aged-57/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-26T11:33:52+02:00"
-    },
-    {
-      "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
-      "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2027-01-03T00:00:00+02:00"
-    },
-    {
-      "headline": "ANALYSIS | Bavuma stands tall, again, as SA ponder wasteful opening day",
-      "link": "https://www.news24.com/sport/cricket/proteas/analysis-bavuma-stands-tall-again-as-sa-ponder-wasteful-opening-day-20261227/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-27T00:00:00+02:00"
-    },
-    {
-      "headline": "Revealed | Dricus\u2019 next fight is in March against bitter American rival\u2026",
-      "link": "https://www.news24.com/sport/other-sport/knockout/revealed-dricus-next-fight-is-in-march-against-bitter-american-rival-20261227/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-27T00:00:00+02:00"
-    },
-    {
-      "headline": "On-field champions, off-field chaos: SA sport in 2026",
-      "link": "https://www.news24.com/sport/soccer/bafana-bafana-and-banyana-banyana/on-field-champions-off-field-chaos-sa-sports-2026-20261227/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-27T00:00:00+02:00"
-    },
-    {
-      "headline": "From 3 bottles of brandy to new hope: Former Bulls loosie tackles his demons head on",
-      "link": "https://www.news24.com/sport/rugby/from-3-bottles-of-brandy-to-new-hope-former-bulls-loosie-tackles-his-demons-head-on-20261227/",
-      "category": "sport",
       "community": false,
       "sources": [
         "News24"
@@ -294,14 +324,44 @@
       "published_at": "2026-12-26T18:54:00.722Z"
     },
     {
-      "headline": "England seamers punish brainless Proteas top order",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-england-seamers-punish-brainless-proteas-top-order/",
+      "headline": "ANALYSIS | Bavuma stands tall, again, as SA ponder wasteful opening day",
+      "link": "https://www.news24.com/sport/cricket/proteas/analysis-bavuma-stands-tall-again-as-sa-ponder-wasteful-opening-day-20261227/",
       "category": "sport",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "News24"
       ],
-      "published_at": "2026-12-26T12:13:41+02:00"
+      "published_at": "2026-12-27T00:00:00+02:00"
+    },
+    {
+      "headline": "Revealed | Dricus\u2019 next fight is in March against bitter American rival\u2026",
+      "link": "https://www.news24.com/sport/other-sport/knockout/revealed-dricus-next-fight-is-in-march-against-bitter-american-rival-20261227/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-27T00:00:00+02:00"
+    },
+    {
+      "headline": "On-field champions, off-field chaos: SA sport in 2026",
+      "link": "https://www.news24.com/sport/soccer/bafana-bafana-and-banyana-banyana/on-field-champions-off-field-chaos-sa-sports-2026-20261227/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-27T00:00:00+02:00"
+    },
+    {
+      "headline": "From 3 bottles of brandy to new hope: Former Bulls loosie tackles his demons head on",
+      "link": "https://www.news24.com/sport/rugby/from-3-bottles-of-brandy-to-new-hope-former-bulls-loosie-tackles-his-demons-head-on-20261227/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-27T00:00:00+02:00"
     },
     {
       "headline": "Eastern Cape couple who lost baby boy fight to save unborn daughter",
@@ -450,66 +510,6 @@
         "News24"
       ],
       "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Devastating fire leaves Cape Town's Langa township residence homeless",
-      "link": "https://www.ewn.co.za/2026/12/24/devastating-fire-leaves-cape-towns-langa-township-residence-homeless",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "COGTA bemoans customary summer initiation deaths in SA",
-      "link": "https://www.ewn.co.za/2026/12/24/cogta-bemoans-customary-summer-initiation-deaths-in-sa",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-24T00:00:00+02:00"
-    },
-    {
-      "headline": "Dirco warns SA travellers after families hit by Seychelles luggage scam",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/dirco-warns-sa-travellers-after-families-hit-by-seychelles-luggage-scam-20261223/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T14:57:25.637Z"
-    },
-    {
-      "headline": "Maumela asks High Court to slam brakes on any resale of his R10.1m Ferrari",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/maumela-asks-high-court-to-slam-brakes-on-any-resale-of-his-r101m-ferrari-20261223/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T11:35:43.225Z"
-    },
-    {
-      "headline": "\u2018He chose to be buried with me\u2019: Widow fights family over Thando Mngomeni Cape Town burial",
-      "link": "https://www.news24.com/southafrica/news/he-chose-to-be-buried-with-me-widow-fights-family-over-thando-mngomeni-cape-town-burial-20261223/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T09:57:52.763Z"
-    },
-    {
-      "headline": "Is KZN rates enforcer a rates dodger? IFP councillor\u2019s family business faces R1.95m bill",
-      "link": "https://www.news24.com/politics/is-kzn-rates-enforcer-a-rates-dodger-ifp-councillors-family-business-faces-r195m-bill-20261223/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
     }
   ]
 }
