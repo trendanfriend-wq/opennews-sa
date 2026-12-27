@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:15:15.590692+02:00",
+  "generated_at": "2026-12-27T10:15:14.176741+02:00",
   "sa_count": 553,
   "hero_headline": "In Sunday. | Gauteng pact limbo, Fish Hoek feud, and Princess Charlene\u2019s SA charity fades",
   "sa_top": [
@@ -42,6 +42,16 @@
         "News24"
       ],
       "published_at": "2026-12-27T00:00:00+02:00"
+    },
+    {
+      "headline": "Unpacking party donations",
+      "link": "https://www.dailymaverick.co.za/article/3001243-unpacking-party-donations",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-27T08:19+02:00"
     },
     {
       "headline": "Walking among dragons, gargoyles and satyrs in the surreal Cederberg",
@@ -124,54 +134,34 @@
       "published_at": "2026-12-27T00:00:00+02:00"
     },
     {
-      "headline": "Batting failures piles pressure on Proteas bowlers",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-batting-failures-piles-pressure-on-proteas-bowlers/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-26T19:51:38+02:00"
-    },
-    {
-      "headline": "Brighton crush Fulham 4-0 to climb to second",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-26-brighton-crush-fulham-4-0-to-climb-to-second/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-26T19:39:18+02:00"
-    },
-    {
-      "headline": "Shambolic batting leaves Proteas fighting to stay in series",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-shambolic-batting-leaves-proteas-fighting-to-stay-in-series/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-26T19:09:05+02:00"
-    },
-    {
-      "headline": "From 13 December to Boxing Day: Joburg\u2019s backlog of broken substations",
-      "link": "https://www.news24.com/southafrica/news/from-13-december-to-boxing-day-joburgs-backlog-of-broken-substations-20261226/",
-      "category": "sport",
+      "headline": "AI-powered hack hits over 50 payment firms in first known major hit on China",
+      "link": "https://www.news24.com/business/tech/ai-powered-hack-hits-over-50-payment-firms-in-first-known-major-hit-on-china-20261227/",
+      "category": "tech",
       "community": false,
       "sources": [
         "News24"
       ],
-      "published_at": "2026-12-26T18:54:00.722Z"
+      "published_at": "2026-12-27T00:00:00+02:00"
     },
     {
-      "headline": "\u2018A frustrating day\u2019: Dismal batting hurts Proteas... again",
-      "link": "https://www.news24.com/sport/cricket/proteas/a-frustrating-day-dismal-batting-hurts-proteas-again-20261226/",
+      "headline": "Maresca concedes error-riddled Donnarumma may need to be dropped",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-27-maresca-concedes-error-riddled-donnarumma-may-need-to-be-dropped/",
       "category": "sport",
       "community": false,
       "sources": [
-        "News24"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-26T18:32:48.743Z"
+      "published_at": "2026-12-27T08:54:24+02:00"
+    },
+    {
+      "headline": "Lorch can\u2019t wait to deliver for new team, Yanga",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-27-lorch-cant-wait-to-deliver-for-new-team-yanga/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-27T08:16:22+02:00"
     },
     {
       "headline": "K9 tracker dog finds missing three-year-old girl alive after two-day search",
@@ -212,16 +202,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-26T11:33:52+02:00"
-    },
-    {
-      "headline": "Gunmen target recently widowed woman, rob family of R50,000",
-      "link": "https://www.timeslive.co.za/news/2026-12-26-gunmen-target-recently-widowed-woman-rob-family-of-r50000/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-26T09:57:47+02:00"
     },
     {
       "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
@@ -274,6 +254,46 @@
       "published_at": "2026-12-27T00:00:00+02:00"
     },
     {
+      "headline": "Batting failures piles pressure on Proteas bowlers",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-batting-failures-piles-pressure-on-proteas-bowlers/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-26T19:51:38+02:00"
+    },
+    {
+      "headline": "Brighton crush Fulham 4-0 to climb to second",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-26-brighton-crush-fulham-4-0-to-climb-to-second/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-26T19:39:18+02:00"
+    },
+    {
+      "headline": "Shambolic batting leaves Proteas fighting to stay in series",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-shambolic-batting-leaves-proteas-fighting-to-stay-in-series/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-26T19:09:05+02:00"
+    },
+    {
+      "headline": "From 13 December to Boxing Day: Joburg\u2019s backlog of broken substations",
+      "link": "https://www.news24.com/southafrica/news/from-13-december-to-boxing-day-joburgs-backlog-of-broken-substations-20261226/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-26T18:54:00.722Z"
+    },
+    {
       "headline": "England seamers punish brainless Proteas top order",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-england-seamers-punish-brainless-proteas-top-order/",
       "category": "sport",
@@ -282,26 +302,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-26T12:13:41+02:00"
-    },
-    {
-      "headline": "Marsh leaves IPL for record $8.47m PSL deal",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-26-marsh-leaves-ipl-for-record-847-million-psl-deal/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-26T09:11:56+02:00"
-    },
-    {
-      "headline": "Clarence Munyai helped make South Africa\u2019s relay team world class",
-      "link": "https://www.timeslive.co.za/sport/2026-12-26-clarence-munyai-never-achieved-the-heights-he-seemed-destined-for-but-helped-make-relay-team-world-class/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-26T08:00:00+02:00"
     },
     {
       "headline": "Eastern Cape couple who lost baby boy fight to save unborn daughter",
@@ -400,16 +400,6 @@
       "published_at": "2026-12-15T00:00:00+02:00"
     },
     {
-      "headline": "Zimbabwean activist one of two men killed in Atteridgeville shooting",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/zimbabwean-activist-one-of-two-men-killed-in-atteridgeville-shooting-20261224/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-24T05:18:32.812Z"
-    },
-    {
       "headline": "Inside Cape Town\u2019s most divisive new hotel",
       "link": "https://athlonenews.co.za/entertainment/2026-12-14-more-than-just-a-match-inside-cape-town-s-all-in-one-padel-5-a-side-football-and-cafe-hub/",
       "category": "news",
@@ -440,6 +430,16 @@
         "News24"
       ],
       "published_at": "2026-12-25T00:00:00+02:00"
+    },
+    {
+      "headline": "Zimbabwean activist one of two men killed in Atteridgeville shooting",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/zimbabwean-activist-one-of-two-men-killed-in-atteridgeville-shooting-20261224/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-24T05:18:32.812Z"
     },
     {
       "headline": "\u2018A wild, wild west movie\u2019: Toekomsrus woman takes cover as zama zamas wage war in her yard",
