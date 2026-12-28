@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-28T10:15:14.446181+02:00",
-  "sa_count": 557,
-  "hero_headline": "Thando Mngomeni\u2019s family confirms his funeral arrangements",
+  "generated_at": "2026-12-28T14:15:15.080695+02:00",
+  "sa_count": 556,
+  "hero_headline": "N2 reopens after tanker explosion in Amanzimtoti",
   "sa_top": [
+    {
+      "headline": "N2 reopens after tanker explosion in Amanzimtoti",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-28-n2-reopens-after-tanker-explosion-in-amanzimtoti/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-28T11:03:16+02:00"
+    },
     {
       "headline": "Thando Mngomeni\u2019s family confirms his funeral arrangements",
       "link": "https://www.ewn.co.za/2026/12/28/thando-mngomeni-s-family-confirms-his-funeral-arrangements",
@@ -13,6 +24,76 @@
         "News24"
       ],
       "published_at": "2026-12-28T00:00:00+02:00"
+    },
+    {
+      "headline": "North West police probe \u2018dancing\u2019 officer after viral station video",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-28-north-west-police-probe-dancing-officer-after-viral-station-video/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-28T12:40:13+02:00"
+    },
+    {
+      "headline": "87,951 GBVF cases identified under audit",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-28-87951-gbvf-cases-identified-under-audit/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-28T12:33:37+02:00"
+    },
+    {
+      "headline": "Pretoria Boys High teen helps surf swimmer in trouble in Jeffreys Bay",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-28-pretoria-boys-high-teen-helps-surf-swimmer-in-trouble-in-jeffreys-bay/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-28T11:58:29+02:00"
+    },
+    {
+      "headline": "\u2018Planned disaster\u2019: The false Cape Town fire claim behind a R17.99 Facebook badge hustle",
+      "link": "https://www.news24.com/southafrica/debunking/planned-disaster-the-false-cape-town-fire-claim-behind-a-r1799-facebook-badge-hustle-20261228/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-28T11:25:49.77Z"
+    },
+    {
+      "headline": "Damonsville residents warned as search for lion enters fourth day",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-28-damonsville-residents-warned-as-search-for-lion-enters-fourth-day/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-28T11:20:16+02:00"
+    },
+    {
+      "headline": "SA condemns US strikes on Cuba as \u2018act of aggression\u2019, demands special UN session",
+      "link": "https://www.news24.com/politics/sa-condemns-us-strikes-on-cuba-as-act-of-aggression-demands-special-un-session-20261228/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-28T10:52:35.471Z"
+    },
+    {
+      "headline": "Restaurant partner apologises after viral video shows him assaulting employee",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-28-restaurant-partner-apologises-after-viral-video-shows-him-assaulting-employee/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-28T10:46:30+02:00"
     },
     {
       "headline": "How well do African countries support nature?",
@@ -113,6 +194,176 @@
         "News24"
       ],
       "published_at": "2026-12-28T02:00:00Z"
+    },
+    {
+      "headline": "Eastern Cape beaches \u2014 Blue Flag status offers hope amid pollution concerns",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-28-eastern-cape-beaches-blue-flag-status-offers-hope-amid-pollution-concerns/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-28T12:31+02:00"
+    },
+    {
+      "headline": "Movement of the Year Winner: The Palestine solidarity movement",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-28-movement-of-the-year-winner-the-palestine-solidarity-movement/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-28T12:27+02:00"
+    },
+    {
+      "headline": "Watch \u2013 After years of load shedding, Eskom has spare power for data centres",
+      "link": "https://www.dailymaverick.co.za/video/2026-12-28-watch-after-years-of-load-shedding-eskom-has-spare-power-for-data-centres/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-28T12:12+02:00"
+    },
+    {
+      "headline": "Earth Champion of the Year winner: Desmond D\u2019Sa",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-28-earth-champion-of-the-year-winner-desmond-dsa/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-28T11:11+02:00"
+    },
+    {
+      "headline": "Earth Dirtbag of the Year: Donald Trump",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-28-earth-dirtbag-of-the-year-donald-trump/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-28T11:07+02:00"
+    },
+    {
+      "headline": "Business Person of the Year: Busisiwe Mavuso",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-28-business-person-of-the-year-busisiwe-mavuso/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-28T11:04+02:00"
+    },
+    {
+      "headline": "US hit military targets in Cuba, says Trump",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-28-us-hit-military-targets-in-cuba-says-trump/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-28T10:21+02:00"
+    },
+    {
+      "headline": "Online Voice of the Year Winner: Brent Lindeque",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-28-online-voice-of-the-year-winner-brent-lindeque/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-28T10:19+02:00"
+    },
+    {
+      "headline": "Artist of the Year: James Delaney",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-28-artist-of-the-year-james-delaney/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-28T10:13+02:00"
+    },
+    {
+      "headline": "Artist of the Year 2nd runner-up: Macklemore",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-28-artist-of-the-year-2nd-runner-up-macklemore/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-28T10:13+02:00"
+    },
+    {
+      "headline": "Community Champion of the Year \u2014 Dr Kara Mackay, a tireless fighter for women",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-28-community-champion-of-the-year-dr-kara-mackay-a-tireless-fighter-for-women/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-28T08:58+02:00"
+    },
+    {
+      "headline": "People of the Year 2026",
+      "link": "https://www.dailymaverick.co.za/page/people-of-the-year-2026/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-28T05:00+02:00"
+    },
+    {
+      "headline": "England call up Leach for third Test in Cape Town",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-28-england-call-up-leach-for-third-test-in-cape-town/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-28T14:02:00+02:00"
+    },
+    {
+      "headline": "Bedingham boosts Proteas with second Test century",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-28-bedingham-boosts-proteas-with-second-test-century/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-28T12:19:22+02:00"
+    },
+    {
+      "headline": "Arsenal rue lack of cutting edge in draw at battling Palace",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-28-arsenal-rue-lack-of-cutting-edge-in-draw-at-battling-palace/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-28T11:04:58+02:00"
+    },
+    {
+      "headline": "Dipheko and Mshoza to enjoy home turf advantage in Steve Tshwete boxing semis",
+      "link": "https://www.timeslive.co.za/sport/2026-12-28-dipheko-and-mshoza-to-enjoy-home-turf-advantage-in-steve-tshwete-boxing-semis/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-28T09:00:00+02:00"
+    },
+    {
+      "headline": "Verstappen says he considered retirement over F1 engine changes",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-28-verstappen-says-he-considered-retirement-over-f1-engine-changes/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-28T07:48:49+02:00"
     },
     {
       "headline": "Traditional leaders worried initiation-related deaths becoming the norm",
@@ -225,119 +476,9 @@
       "published_at": "2026-12-28T00:00:00+02:00"
     },
     {
-      "headline": "Community Champion of the Year \u2014 Dr Kara Mackay, a tireless fighter for women",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-28-community-champion-of-the-year-dr-kara-mackay-a-tireless-fighter-for-women/",
+      "headline": "More than a belt: Bonita van Jaarsveld's fight back to the ring",
+      "link": "https://www.ewn.co.za/2026/12/28/more-than-a-belt-bonita-van-jaarsvelds-fight-back-to-the-ring",
       "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-28T08:58+02:00"
-    },
-    {
-      "headline": "People of the Year 2026",
-      "link": "https://www.dailymaverick.co.za/page/people-of-the-year-2026/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-28T05:00+02:00"
-    },
-    {
-      "headline": "Ayra Starr on Grammy nods, rebellion, and blocking out the noise",
-      "link": "https://www.news24.com/southafrica/ayra-starr-on-grammy-nods-rebellion-and-blocking-out-the-noise-20261228/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-28T00:00:00+02:00"
-    },
-    {
-      "headline": "Thula Thula on high alert after poachers kill beloved rhino Ntombi and her calf Jabulani",
-      "link": "https://www.news24.com/southafrica/news/thula-thula-on-high-alert-after-poachers-kill-beloved-rhino-ntombi-and-her-calf-jabulani-20261228/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-28T00:00:00+02:00"
-    },
-    {
-      "headline": "OPINION | Bond investors are betting against Reserve Bank\u2019s 3% inflation target",
-      "link": "https://www.news24.com/business/opinion/opinion-bond-investors-are-betting-against-reserve-banks-3-inflation-target-20261228/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-28T00:00:00+02:00"
-    },
-    {
-      "headline": "Upgrade your sleep with House & Home",
-      "link": "https://www.news24.com/brandstory/partner-content/upgrade-your-sleep-with-house-home-20261228/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-28T00:00:00+02:00"
-    },
-    {
-      "headline": "Last chance to enjoy six exclusive service benefits with HUAWEI Service Month",
-      "link": "https://www.news24.com/brandstory/partner-content/last-chance-to-enjoy-six-exclusive-service-benefits-with-huawei-service-month-20261228/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-28T00:00:00+02:00"
-    },
-    {
-      "headline": "Company founded by Nvidia CEO\u2019s mistress charged in Singapore for chip-smuggling",
-      "link": "https://www.news24.com/business/tech/company-founded-by-nvidia-ceos-mistress-charged-in-singapore-for-chip-smuggling-20261228/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-28T00:00:00+02:00"
-    },
-    {
-      "headline": "A rising flame \u2013 why VUUR\u2019s Malaika du Plessis is a chef to watch",
-      "link": "https://www.news24.com/eat-out/a-rising-flame-why-vuurs-malaika-du-plessis-is-a-chef-to-watch-20261228/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-28T00:00:00+02:00"
-    },
-    {
-      "headline": "Dipheko and Mshoza to enjoy home turf advantage in Steve Tshwete boxing semis",
-      "link": "https://www.timeslive.co.za/sport/2026-12-28-dipheko-and-mshoza-to-enjoy-home-turf-advantage-in-steve-tshwete-boxing-semis/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-28T09:00:00+02:00"
-    },
-    {
-      "headline": "Verstappen says he considered retirement over F1 engine changes",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-28-verstappen-says-he-considered-retirement-over-f1-engine-changes/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-28T07:48:49+02:00"
-    },
-    {
-      "headline": "McKenzie urges football tournament organisers to prioritise players\u2019 safety after 6 deaths in Limpopo",
-      "link": "https://www.ewn.co.za/2026/12/28/mckenzie-urges-football-tournament-organisers-to-prioritise-players-safety-after-6-deaths-in-limpopo",
-      "category": "sport",
       "community": false,
       "sources": [
         "EWN"
@@ -345,9 +486,9 @@
       "published_at": "2026-12-28T00:00:00+02:00"
     },
     {
-      "headline": "South Africa take 60-run lead after eventful day two of Boxing Day Test",
-      "link": "https://www.ewn.co.za/2026/12/28/south-africa-take-60-run-lead-after-eventful-day-two-of-boxing-day-test",
-      "category": "sport",
+      "headline": "Hangwani Maumela bid to prevent sale of R10m Ferrari falls flat",
+      "link": "https://www.ewn.co.za/2026/12/28/hangwani-maumela-bid-to-prevent-sale-of-r10m-ferrari-falls-flat",
+      "category": "news",
       "community": false,
       "sources": [
         "EWN"
@@ -355,154 +496,14 @@
       "published_at": "2026-12-28T00:00:00+02:00"
     },
     {
-      "headline": "At least 21 killed in crush at rapper Tiakola\u2019s concert in Cameroon",
-      "link": "https://www.timeslive.co.za/news/2026-12-27-at-least-21-killed-in-crush-at-rapper-tiakolas-concert-in-cameroon/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-27T17:30:15+02:00"
-    },
-    {
-      "headline": "MAVUSO MSIMANG | Annus horribilis: the ANC\u2019s 2026",
-      "link": "https://www.timeslive.co.za/politics/2026-12-27-mavuso-msimang-annus-horribilis-the-ancs-2026/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-27T14:25:45+02:00"
-    },
-    {
-      "headline": "Chilean court orders extension of shutdown at Anglo American\u2019s copper mine",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-27-chilean-court-orders-extension-of-shutdown-at-anglo-americans-copper-mine/",
+      "headline": "Investigators explore different angles in Sbahle Mpisane murder case",
+      "link": "https://www.ewn.co.za/2026/12/28/investigators-explore-different-angles-in-sbahle-mpisane-murder-case",
       "category": "business",
       "community": false,
       "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-27T14:15:00+02:00"
-    },
-    {
-      "headline": "Zeda weighs empowerment deal to win bigger slice of state leasing",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-27-zeda-weighs-empowerment-deal-to-win-bigger-slice-of-state-leasing/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-27T12:58:38+02:00"
-    },
-    {
-      "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
-      "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2027-01-03T00:00:00+02:00"
-    },
-    {
-      "headline": "In pictures: Johannesburg\u2019s Golden City Rollers empower women through sport",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-28-johannesburgs-golden-city-rollers-empower-women-through-sport/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-28T05:30+02:00"
-    },
-    {
-      "headline": "ANALYSIS | When it rains, it pours... bat throw sanction looms for struggling Markram",
-      "link": "https://www.news24.com/sport/cricket/proteas/analysis-when-it-rains-it-pours-bat-throw-sanction-looms-for-struggling-markram-20261228/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
+        "EWN"
       ],
       "published_at": "2026-12-28T00:00:00+02:00"
-    },
-    {
-      "headline": "Tiger Woods hopes to return to Majors, play more golf tournaments in 2027",
-      "link": "https://www.news24.com/sport/golf/tiger-woods-hopes-to-return-to-majors-play-more-golf-tournaments-in-2027-20261228/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-28T00:00:00+02:00"
-    },
-    {
-      "headline": "Owning the education agenda: Turning generational aspirations into opportunities",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-27-owning-the-education-agenda-turning-generational-aspirations-into-opportunities/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-27T20:12+02:00"
-    },
-    {
-      "headline": "South Africa urges dialogue as US-Cuba tensions escalate",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-27-south-africa-urges-dialogue-as-us-cuba-tensions-escalate/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-27T19:58+02:00"
-    },
-    {
-      "headline": "Murdered Zim activist was involved in court battle over defending Zanu-PF",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-27-murdered-zim-activist-was-involved-in-court-battle-over-defending-zanu-pf/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-27T19:29+02:00"
-    },
-    {
-      "headline": "Person of the Year Winner: Lieutenant-General Nhlanhla Mkhwanazi",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-27-person-of-the-year-winner-lieutenant-general-nhlanhla-mkhwanazi/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-27T18:56+02:00"
-    },
-    {
-      "headline": "Milestones on paper, crises at the gate as school placement blocks inclusive education",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-27-milestones-on-paper-crises-at-the-gate-as-school-placement-blocks-inclusive-education/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-27T14:33+02:00"
-    },
-    {
-      "headline": "Cape Town counts every drop, but must think ecologically about water security",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-27-cape-town-counts-every-drop-but-must-think-ecologically-about-water-security/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-27T14:18+02:00"
-    },
-    {
-      "headline": "Proteas sweating over Bavuma injury as tension builds in second Test",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-27-proteas-sweating-on-bavuma-injury-as-tension-build-in-second-test/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-27T19:55:57+02:00"
     }
   ]
 }
