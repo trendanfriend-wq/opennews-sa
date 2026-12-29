@@ -1,19 +1,20 @@
 {
-  "generated_at": "2026-12-29T20:29:20.574516+02:00",
-  "sa_count": 414,
-  "hero_headline": "Bavuma proud as Bedingham, Rabada blow England away to set up Test series decider",
+  "generated_at": "2026-12-29T22:15:27.433160+02:00",
+  "sa_count": 417,
+  "hero_headline": "Rabada and Nortje pace blows England away as Proteas pull level in Test series",
   "sa_top": [
     {
-      "headline": "Bavuma proud as Bedingham, Rabada blow England away to set up Test series decider",
-      "link": "https://www.ewn.co.za/2026/12/17/bavuma-returns-as-proteas-prepare-for-england-test-series",
+      "headline": "Rabada and Nortje pace blows England away as Proteas pull level in Test series",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-29-rabada-and-nortje-pace-blows-england-away-as-proteas-pull-level-in-test-series/",
       "category": "sport",
       "community": false,
       "sources": [
+        "Daily Maverick",
         "EWN",
         "News24",
         "TimesLIVE"
       ],
-      "published_at": "2026-12-29T18:17:23.148Z"
+      "published_at": "2026-12-29T21:09+02:00"
     },
     {
       "headline": "Klopse clash: Rival Tweede Nuwe Jaar parades head for showdown with City of Cape Town",
@@ -62,6 +63,17 @@
       "published_at": "2026-12-29T12:12:49+02:00"
     },
     {
+      "headline": "Bavuma proud as Bedingham, Rabada blow England away to set up Test series decider",
+      "link": "https://www.news24.com/sport/cricket/proteas/bavuma-proud-as-bedingham-rabada-blow-england-away-to-set-up-test-series-decider-20261229/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-29T18:17:23.148Z"
+    },
+    {
       "headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
       "link": "https://www.ewn.co.za/2026/12/12/orlando-pirates-retain-carling-knockout-cup-after-3-1-soweto-derby-victory-over-kaizer-chiefs",
       "category": "sport",
@@ -75,18 +87,6 @@
       "published_at": "2026-12-12T11:42:56.808Z"
     },
     {
-      "headline": "Proteas and England exchange blows in Boxing Day cricket Test",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-27-proteas-and-england-exchange-blows-in-boxing-day-cricket-test/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-27T19:44+02:00"
-    },
-    {
       "headline": "Three-time Comrades marathon winner Vladimir Kotov dies",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-29-three-time-comrades-marathon-winner-vladimir-kotov-dies/",
       "category": "news",
@@ -98,6 +98,28 @@
       "published_at": "2026-12-29T08:15:39+02:00"
     },
     {
+      "headline": "LIVE | Premier League - Everton v Manchester City",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/man-city-appeal-ruling-set-for-2027-as-premier-league-releases-full-judgement-20261207-0300",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Sport24",
+        "News24"
+      ],
+      "published_at": "2026-12-29T00:00:00+02:00"
+    },
+    {
+      "headline": "SA condemns US strikes on Cuba as act of aggression",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-28-sa-condemns-us-strikes-on-cuba-as-act-of-aggression/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-28T20:12:33+02:00"
+    },
+    {
       "headline": "Hangwani Maumela loses bid to stop sale of R10m Ferrari",
       "link": "https://www.ewn.co.za/2026/12/28/hangwani-maumela-bid-to-prevent-sale-of-r10m-ferrari-falls-flat",
       "category": "news",
@@ -107,17 +129,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-28T14:54:38+02:00"
-    },
-    {
-      "headline": "Bedingham boosts Proteas with second Test century",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-28-bedingham-boosts-proteas-with-second-test-century/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-28T12:19:22+02:00"
     },
     {
       "headline": "J&J moves forward with $5.5bn talc settlement",
@@ -272,6 +283,18 @@
       "published_at": "2026-12-23T14:02:42+02:00"
     },
     {
+      "headline": "Judgment expected regarding Brown Mogotsi's bail bid",
+      "link": "https://www.ewn.co.za/2026/12/23/judgment-expected-regarding-brown-mogotsis-bail-bid",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T00:00:00+02:00"
+    },
+    {
       "headline": "Mabuyane reshuffles Eastern Cape cabinet as ANC acknowledges service delivery failures",
       "link": "https://www.ewn.co.za/2026/12/21/mabuyane-shakes-up-eastern-cape-cabinet-to-tackle-persistent-service-delivery-woes",
       "category": "politics",
@@ -308,38 +331,24 @@
       "published_at": "2026-12-15T13:58:05+02:00"
     },
     {
-      "headline": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
+      "headline": "The rise, fall and resurrection of the frozen yoghurt franchise",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-29-the-rise-fall-and-resurrection-of-the-frozen-yoghurt-franchise/",
       "category": "news",
       "community": false,
       "sources": [
-        "Daily Maverick",
-        "EWN",
-        "TimesLIVE"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-07T21:47+02:00"
+      "published_at": "2026-12-29T21:51+02:00"
     },
     {
-      "headline": "LIVE | Premier League - Manchester United v Nottingham Forest",
-      "link": "https://www.news24.com/test/live-champions-league-manchester-united-v-rb-leipzig-20261207-1156",
-      "category": "politics",
+      "headline": "Eldos wants to stop waiting for ambulances as gang violence claims lives",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-29-eldos-wants-to-stop-waiting-for-ambulances-as-gang-violence-claims-lives/",
+      "category": "news",
       "community": false,
       "sources": [
-        "Sport24",
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-27T00:00:00+02:00"
-    },
-    {
-      "headline": "LIVE | Premier League - Coventry City v Chelsea",
-      "link": "https://www.news24.com/sport/soccer/english-premier-league/man-city-appeal-ruling-set-for-2027-as-premier-league-releases-full-judgement-20261207-0300",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Sport24",
-        "News24"
-      ],
-      "published_at": "2026-12-27T00:00:00+02:00"
+      "published_at": "2026-12-29T21:22+02:00"
     },
     {
       "headline": "Moegoe of the Year runner-up: Pete Hegseth",
@@ -442,26 +451,6 @@
       "published_at": "2026-12-29T11:35+02:00"
     },
     {
-      "headline": "Movement of the Year runners-up: Youth protest movements",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-29-movement-of-the-year-runners-up-youth-protest-movements/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-29T09:39+02:00"
-    },
-    {
-      "headline": "Community Champion of the Year runner-up: Gerard Bester",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-29-community-champion-of-the-year-runner-up-gerard-bester/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-29T09:28+02:00"
-    },
-    {
       "headline": "Series tied, but Proteas still have room for improvement",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-29-series-tied-but-proteas-still-have-room-for-improvement/",
       "category": "sport",
@@ -522,14 +511,28 @@
       "published_at": "2026-12-29T11:18:04+02:00"
     },
     {
-      "headline": "Eight shy of 1,000 goals, Cristiano Ronaldo is feeling the pressure",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-29-eight-shy-of-1000-goals-cristiano-ronaldo-is-feeling-the-pressure/",
+      "headline": "England face stern test of new Fleming-Root era against in-form Proteas",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-englands-post-bazball-era-begins-with-test-tussle-against-world-champion-proteas/",
       "category": "sport",
       "community": false,
       "sources": [
-        "TimesLIVE"
+        "Daily Maverick",
+        "TimesLIVE",
+        "News24"
       ],
-      "published_at": "2026-12-29T09:37:21+02:00"
+      "published_at": "2026-12-16T14:45:00+02:00"
+    },
+    {
+      "headline": "Key facts about Sundowns\u2019 opponents PSG ahead of Intercontinental final",
+      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-16T12:30:00+02:00"
     }
   ]
 }
