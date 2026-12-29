@@ -2,10 +2,17 @@
 <rss version="2.0">
   <channel>
     <title>OpenNews SA — South Africa Headlines</title>
-    <link>https://trendanfriend-wq.github.io/opennews-sa/</link>
+    <link>https://opennews-sa.pages.dev/</link>
     <description>South African headlines from 22 national &amp; community newsrooms with direct links back to publishers.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:15:33 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:29:20 +0200</lastBuildDate>
+    <item>
+      <title>Bavuma proud as Bedingham, Rabada blow England away to set up Test series decider</title>
+      <link>https://www.ewn.co.za/2026/12/17/bavuma-returns-as-proteas-prepare-for-england-test-series</link>
+      <guid isPermaLink="true">https://www.ewn.co.za/2026/12/17/bavuma-returns-as-proteas-prepare-for-england-test-series</guid>
+      <description>Bavuma proud as Bedingham, Rabada blow England away to set up Test series decider — Source: EWN, News24, TimesLIVE</description>
+      <pubDate>Tue, 29 Dec 2026 20:17:23 +0200</pubDate>
+    </item>
     <item>
       <title>Klopse clash: Rival Tweede Nuwe Jaar parades head for showdown with City of Cape Town</title>
       <link>https://athlonenews.co.za/news/2026-12-28-cape-town-gears-up-for-tweede-nuwe-jaar-parade/</link>
@@ -35,13 +42,6 @@
       <pubDate>Tue, 29 Dec 2026 12:12:49 +0200</pubDate>
     </item>
     <item>
-      <title>Three-time Comrades marathon winner Vladimir Kotov dies</title>
-      <link>https://www.timeslive.co.za/news/south-africa/2026-12-29-three-time-comrades-marathon-winner-vladimir-kotov-dies/</link>
-      <guid isPermaLink="true">https://www.timeslive.co.za/news/south-africa/2026-12-29-three-time-comrades-marathon-winner-vladimir-kotov-dies/</guid>
-      <description>Three-time Comrades marathon winner Vladimir Kotov dies — Source: TimesLIVE, News24</description>
-      <pubDate>Tue, 29 Dec 2026 08:15:39 +0200</pubDate>
-    </item>
-    <item>
       <title>LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs</title>
       <link>https://www.ewn.co.za/2026/12/12/orlando-pirates-retain-carling-knockout-cup-after-3-1-soweto-derby-victory-over-kaizer-chiefs</link>
       <guid isPermaLink="true">https://www.ewn.co.za/2026/12/12/orlando-pirates-retain-carling-knockout-cup-after-3-1-soweto-derby-victory-over-kaizer-chiefs</guid>
@@ -49,25 +49,18 @@
       <pubDate>Sat, 12 Dec 2026 13:42:56 +0200</pubDate>
     </item>
     <item>
-      <title>SA condemns US strikes on Cuba as act of aggression</title>
-      <link>https://www.timeslive.co.za/news/south-africa/2026-12-28-sa-condemns-us-strikes-on-cuba-as-act-of-aggression/</link>
-      <guid isPermaLink="true">https://www.timeslive.co.za/news/south-africa/2026-12-28-sa-condemns-us-strikes-on-cuba-as-act-of-aggression/</guid>
-      <description>SA condemns US strikes on Cuba as act of aggression — Source: TimesLIVE, News24</description>
-      <pubDate>Mon, 28 Dec 2026 20:12:33 +0200</pubDate>
+      <title>Proteas and England exchange blows in Boxing Day cricket Test</title>
+      <link>https://www.dailymaverick.co.za/article/2026-12-27-proteas-and-england-exchange-blows-in-boxing-day-cricket-test/</link>
+      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-27-proteas-and-england-exchange-blows-in-boxing-day-cricket-test/</guid>
+      <description>Proteas and England exchange blows in Boxing Day cricket Test — Source: Daily Maverick, News24, TimesLIVE</description>
+      <pubDate>Sun, 27 Dec 2026 19:44:00 +0200</pubDate>
     </item>
     <item>
-      <title>I definitely felt this was my last chance, says batting star Bedingham</title>
-      <link>https://www.timeslive.co.za/sport/cricket/2026-12-28-i-definitely-felt-this-was-my-last-chance-says-batting-star-bedingham/</link>
-      <guid isPermaLink="true">https://www.timeslive.co.za/sport/cricket/2026-12-28-i-definitely-felt-this-was-my-last-chance-says-batting-star-bedingham/</guid>
-      <description>I definitely felt this was my last chance, says batting star Bedingham — Source: TimesLIVE, News24</description>
-      <pubDate>Mon, 28 Dec 2026 19:57:10 +0200</pubDate>
-    </item>
-    <item>
-      <title>Brilliance of Bedingham on show in second Test against England</title>
-      <link>https://www.timeslive.co.za/sport/cricket/2026-12-28-brilliance-of-bedingham-on-show-in-second-test-against-england/</link>
-      <guid isPermaLink="true">https://www.timeslive.co.za/sport/cricket/2026-12-28-brilliance-of-bedingham-on-show-in-second-test-against-england/</guid>
-      <description>Brilliance of Bedingham on show in second Test against England — Source: TimesLIVE, News24</description>
-      <pubDate>Mon, 28 Dec 2026 18:30:39 +0200</pubDate>
+      <title>Three-time Comrades marathon winner Vladimir Kotov dies</title>
+      <link>https://www.timeslive.co.za/news/south-africa/2026-12-29-three-time-comrades-marathon-winner-vladimir-kotov-dies/</link>
+      <guid isPermaLink="true">https://www.timeslive.co.za/news/south-africa/2026-12-29-three-time-comrades-marathon-winner-vladimir-kotov-dies/</guid>
+      <description>Three-time Comrades marathon winner Vladimir Kotov dies — Source: TimesLIVE, News24</description>
+      <pubDate>Tue, 29 Dec 2026 08:15:39 +0200</pubDate>
     </item>
     <item>
       <title>Hangwani Maumela loses bid to stop sale of R10m Ferrari</title>
@@ -75,6 +68,34 @@
       <guid isPermaLink="true">https://www.ewn.co.za/2026/12/28/hangwani-maumela-bid-to-prevent-sale-of-r10m-ferrari-falls-flat</guid>
       <description>Hangwani Maumela loses bid to stop sale of R10m Ferrari — Source: EWN, TimesLIVE</description>
       <pubDate>Mon, 28 Dec 2026 14:54:38 +0200</pubDate>
+    </item>
+    <item>
+      <title>Bedingham boosts Proteas with second Test century</title>
+      <link>https://www.timeslive.co.za/sport/cricket/2026-12-28-bedingham-boosts-proteas-with-second-test-century/</link>
+      <guid isPermaLink="true">https://www.timeslive.co.za/sport/cricket/2026-12-28-bedingham-boosts-proteas-with-second-test-century/</guid>
+      <description>Bedingham boosts Proteas with second Test century — Source: TimesLIVE, News24</description>
+      <pubDate>Mon, 28 Dec 2026 12:19:22 +0200</pubDate>
+    </item>
+    <item>
+      <title>J&amp;J moves forward with $5.5bn talc settlement</title>
+      <link>https://www.timeslive.co.za/news/business/2026-12-29-jj-moves-forward-with-55bn-talc-settlement/</link>
+      <guid isPermaLink="true">https://www.timeslive.co.za/news/business/2026-12-29-jj-moves-forward-with-55bn-talc-settlement/</guid>
+      <description>J&amp;J moves forward with $5.5bn talc settlement — Source: TimesLIVE</description>
+      <pubDate>Tue, 29 Dec 2026 19:52:33 +0200</pubDate>
+    </item>
+    <item>
+      <title>Mother arrested after newborn rescued from pit latrine near Qonce</title>
+      <link>https://www.timeslive.co.za/news/south-africa/2026-12-29-mother-arrested-after-newborn-rescued-from-pit-latrine-near-qonce/</link>
+      <guid isPermaLink="true">https://www.timeslive.co.za/news/south-africa/2026-12-29-mother-arrested-after-newborn-rescued-from-pit-latrine-near-qonce/</guid>
+      <description>Mother arrested after newborn rescued from pit latrine near Qonce — Source: TimesLIVE</description>
+      <pubDate>Tue, 29 Dec 2026 18:55:15 +0200</pubDate>
+    </item>
+    <item>
+      <title>Data indicates 2027 to be a banner year for M&amp;A, say bankers</title>
+      <link>https://www.timeslive.co.za/news/business/2026-12-29-data-indicates-2027-to-be-a-banner-year-for-ma-say-bankers/</link>
+      <guid isPermaLink="true">https://www.timeslive.co.za/news/business/2026-12-29-data-indicates-2027-to-be-a-banner-year-for-ma-say-bankers/</guid>
+      <description>Data indicates 2027 to be a banner year for M&amp;A, say bankers — Source: TimesLIVE</description>
+      <pubDate>Tue, 29 Dec 2026 18:22:17 +0200</pubDate>
     </item>
     <item>
       <title>Cable theft disrupts supply of clean linen to Free State hospitals</title>
@@ -154,46 +175,11 @@
       <pubDate>Tue, 29 Dec 2026 11:14:32 +0200</pubDate>
     </item>
     <item>
-      <title>‘We dared to disrupt’: Richard Friedland signs off at Netcare</title>
-      <link>https://www.timeslive.co.za/news/business/2026-12-29-we-dared-to-disrupt-richard-friedland-signs-off-at-netcare/</link>
-      <guid isPermaLink="true">https://www.timeslive.co.za/news/business/2026-12-29-we-dared-to-disrupt-richard-friedland-signs-off-at-netcare/</guid>
-      <description>‘We dared to disrupt’: Richard Friedland signs off at Netcare — Source: TimesLIVE</description>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>South African family traumatised after doctor’s arrest in Seychelles over disputed bag</title>
-      <link>https://www.timeslive.co.za/news/south-africa/2026-12-29-south-african-family-traumatised-after-doctors-arrest-in-seychelles-over-disputed-bag/</link>
-      <guid isPermaLink="true">https://www.timeslive.co.za/news/south-africa/2026-12-29-south-african-family-traumatised-after-doctors-arrest-in-seychelles-over-disputed-bag/</guid>
-      <description>South African family traumatised after doctor’s arrest in Seychelles over disputed bag — Source: TimesLIVE</description>
-      <pubDate>Tue, 29 Dec 2026 07:39:24 +0200</pubDate>
-    </item>
-    <item>
-      <title>Missing Mpumalanga baby found safe, woman arrested</title>
-      <link>https://www.timeslive.co.za/news/south-africa/2026-12-29-missing-mpumalanga-baby-found-safe-woman-arrested/</link>
-      <guid isPermaLink="true">https://www.timeslive.co.za/news/south-africa/2026-12-29-missing-mpumalanga-baby-found-safe-woman-arrested/</guid>
-      <description>Missing Mpumalanga baby found safe, woman arrested — Source: TimesLIVE</description>
-      <pubDate>Tue, 29 Dec 2026 07:15:40 +0200</pubDate>
-    </item>
-    <item>
-      <title>Reunert eyes disciplined investment for 2027 turnaround</title>
-      <link>https://www.timeslive.co.za/news/business/2026-12-29-reunert-eyes-disciplined-investment-for-2027-turnaround/</link>
-      <guid isPermaLink="true">https://www.timeslive.co.za/news/business/2026-12-29-reunert-eyes-disciplined-investment-for-2027-turnaround/</guid>
-      <description>Reunert eyes disciplined investment for 2027 turnaround — Source: TimesLIVE</description>
-      <pubDate>Tue, 29 Dec 2026 06:52:00 +0200</pubDate>
-    </item>
-    <item>
       <title>Nine killed in suspected zama zama shooting on West Rand</title>
       <link>https://www.ewn.co.za/2026/12/23/police-at-scene-of-suspected-mass-shooting-in-joburgs-west-rand</link>
       <guid isPermaLink="true">https://www.ewn.co.za/2026/12/23/police-at-scene-of-suspected-mass-shooting-in-joburgs-west-rand</guid>
       <description>Nine killed in suspected zama zama shooting on West Rand — Source: EWN, TimesLIVE, News24</description>
       <pubDate>Wed, 23 Dec 2026 14:02:42 +0200</pubDate>
-    </item>
-    <item>
-      <title>Judgment expected regarding Brown Mogotsi's bail bid</title>
-      <link>https://www.ewn.co.za/2026/12/23/judgment-expected-regarding-brown-mogotsis-bail-bid</link>
-      <guid isPermaLink="true">https://www.ewn.co.za/2026/12/23/judgment-expected-regarding-brown-mogotsis-bail-bid</guid>
-      <description>Judgment expected regarding Brown Mogotsi's bail bid — Source: EWN, News24, TimesLIVE</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0200</pubDate>
     </item>
     <item>
       <title>Mabuyane reshuffles Eastern Cape cabinet as ANC acknowledges service delivery failures</title>
@@ -210,13 +196,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0200</pubDate>
     </item>
     <item>
-      <title>ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case</title>
-      <link>https://www.dailymaverick.co.za/article/2026-12-15-concourt-rules-parts-of-sexual-offences-act-unconstitutional-in-landmark-rape-laws-case/</link>
-      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-15-concourt-rules-parts-of-sexual-offences-act-unconstitutional-in-landmark-rape-laws-case/</guid>
-      <description>ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case — Source: Daily Maverick, EWN, News24</description>
-      <pubDate>Tue, 15 Dec 2026 17:10:00 +0200</pubDate>
-    </item>
-    <item>
       <title>ANC mourns liberation stalwart and celebrated poet Wally Serote</title>
       <link>https://www.ewn.co.za/2026/12/15/anc-mourns-death-of-anti-apartheid-stalwart-and-poet-dr-mongane-wally-serote</link>
       <guid isPermaLink="true">https://www.ewn.co.za/2026/12/15/anc-mourns-death-of-anti-apartheid-stalwart-and-poet-dr-mongane-wally-serote</guid>
@@ -224,11 +203,11 @@
       <pubDate>Tue, 15 Dec 2026 13:58:05 +0200</pubDate>
     </item>
     <item>
-      <title>Proteas and England exchange blows in Boxing Day cricket Test</title>
-      <link>https://www.dailymaverick.co.za/article/2026-12-27-proteas-and-england-exchange-blows-in-boxing-day-cricket-test/</link>
-      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-27-proteas-and-england-exchange-blows-in-boxing-day-cricket-test/</guid>
-      <description>Proteas and England exchange blows in Boxing Day cricket Test — Source: Daily Maverick, News24</description>
-      <pubDate>Sun, 27 Dec 2026 19:44:00 +0200</pubDate>
+      <title>Joburg has eight days of cash left as Mashaba unveils 100-day action plan</title>
+      <link>https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/</link>
+      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/</guid>
+      <description>Joburg has eight days of cash left as Mashaba unveils 100-day action plan — Source: Daily Maverick, EWN, TimesLIVE</description>
+      <pubDate>Mon, 07 Dec 2026 21:47:00 +0200</pubDate>
     </item>
     <item>
       <title>LIVE | Premier League - Manchester United v Nottingham Forest</title>
@@ -236,6 +215,48 @@
       <guid isPermaLink="true">https://www.news24.com/test/live-champions-league-manchester-united-v-rb-leipzig-20261207-1156</guid>
       <description>LIVE | Premier League - Manchester United v Nottingham Forest — Source: Sport24, News24</description>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0200</pubDate>
+    </item>
+    <item>
+      <title>LIVE | Premier League - Coventry City v Chelsea</title>
+      <link>https://www.news24.com/sport/soccer/english-premier-league/man-city-appeal-ruling-set-for-2027-as-premier-league-releases-full-judgement-20261207-0300</link>
+      <guid isPermaLink="true">https://www.news24.com/sport/soccer/english-premier-league/man-city-appeal-ruling-set-for-2027-as-premier-league-releases-full-judgement-20261207-0300</guid>
+      <description>LIVE | Premier League - Coventry City v Chelsea — Source: Sport24, News24</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0200</pubDate>
+    </item>
+    <item>
+      <title>Moegoe of the Year runner-up: Pete Hegseth</title>
+      <link>https://www.dailymaverick.co.za/article/2026-12-29-moegoe-of-the-year-runner-up-pete-hegseth/</link>
+      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-29-moegoe-of-the-year-runner-up-pete-hegseth/</guid>
+      <description>Moegoe of the Year runner-up: Pete Hegseth — Source: Daily Maverick</description>
+      <pubDate>Tue, 29 Dec 2026 19:32:00 +0200</pubDate>
+    </item>
+    <item>
+      <title>Hot air in the Republic of ‘We Will’</title>
+      <link>https://www.dailymaverick.co.za/article/2026-12-29-hot-air-in-the-republic-of-we-will/</link>
+      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-29-hot-air-in-the-republic-of-we-will/</guid>
+      <description>Hot air in the Republic of ‘We Will’ — Source: Daily Maverick</description>
+      <pubDate>Tue, 29 Dec 2026 19:30:00 +0200</pubDate>
+    </item>
+    <item>
+      <title>A little summer advice for our visiting British friends</title>
+      <link>https://www.dailymaverick.co.za/article/2026-12-29-a-little-summer-advice-for-our-visiting-british-friends/</link>
+      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-29-a-little-summer-advice-for-our-visiting-british-friends/</guid>
+      <description>A little summer advice for our visiting British friends — Source: Daily Maverick</description>
+      <pubDate>Tue, 29 Dec 2026 19:30:00 +0200</pubDate>
+    </item>
+    <item>
+      <title>Moegoe of the Year runner-up: Andrea Johnson</title>
+      <link>https://www.dailymaverick.co.za/article/2026-12-29-moegoe-of-the-year-runner-up-andrea-johnson/</link>
+      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-29-moegoe-of-the-year-runner-up-andrea-johnson/</guid>
+      <description>Moegoe of the Year runner-up: Andrea Johnson — Source: Daily Maverick</description>
+      <pubDate>Tue, 29 Dec 2026 19:26:00 +0200</pubDate>
+    </item>
+    <item>
+      <title>Moegoe of the Year winner: Fikile Mbalula</title>
+      <link>https://www.dailymaverick.co.za/article/2026-12-29-moegoe-of-the-year-winner-fikile-mbalula/</link>
+      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-29-moegoe-of-the-year-winner-fikile-mbalula/</guid>
+      <description>Moegoe of the Year winner: Fikile Mbalula — Source: Daily Maverick</description>
+      <pubDate>Tue, 29 Dec 2026 19:23:00 +0200</pubDate>
     </item>
     <item>
       <title>Durban’s fight for flights — the campaign to make King Shaka more international</title>
@@ -264,27 +285,6 @@
       <guid isPermaLink="true">https://www.dailymaverick.co.za/opinionista/2026-12-29-johannesburg-made-them-rich-so-gold-miners-have-a-duty-to-help-fix-it/</guid>
       <description>Johannesburg made them rich, so gold miners have a duty to help fix it — Source: Daily Maverick</description>
       <pubDate>Tue, 29 Dec 2026 11:54:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>Soweto Marathon prize money finally paid, but not all athletes are in the clear</title>
-      <link>https://www.dailymaverick.co.za/article/2026-12-29-soweto-marathon-prize-money-finally-paid-but-not-all-athletes-are-in-the-clear/</link>
-      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-29-soweto-marathon-prize-money-finally-paid-but-not-all-athletes-are-in-the-clear/</guid>
-      <description>Soweto Marathon prize money finally paid, but not all athletes are in the clear — Source: Daily Maverick</description>
-      <pubDate>Tue, 29 Dec 2026 11:35:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>Movement of the Year runners-up: Youth protest movements</title>
-      <link>https://www.dailymaverick.co.za/article/2026-12-29-movement-of-the-year-runners-up-youth-protest-movements/</link>
-      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-29-movement-of-the-year-runners-up-youth-protest-movements/</guid>
-      <description>Movement of the Year runners-up: Youth protest movements — Source: Daily Maverick</description>
-      <pubDate>Tue, 29 Dec 2026 09:39:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>Community Champion of the Year runner-up: Gerard Bester</title>
-      <link>https://www.dailymaverick.co.za/article/2026-12-29-community-champion-of-the-year-runner-up-gerard-bester/</link>
-      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-29-community-champion-of-the-year-runner-up-gerard-bester/</guid>
-      <description>Community Champion of the Year runner-up: Gerard Bester — Source: Daily Maverick</description>
-      <pubDate>Tue, 29 Dec 2026 09:28:00 +0200</pubDate>
     </item>
   </channel>
 </rss>
