@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T18:15:25.379371+02:00",
-  "sa_count": 411,
+  "generated_at": "2026-12-30T22:15:28.277795+02:00",
+  "sa_count": 401,
   "hero_headline": "Proteas level Test series with commanding 191-run victory over England",
   "sa_top": [
     {
@@ -63,17 +63,6 @@
       "published_at": "2026-12-30T13:09:19+02:00"
     },
     {
-      "headline": "Rain settles Boxing Day epic as third Australia-New Zealand Test drawn",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-30-rain-settles-boxing-day-epic-as-third-australia-new-zealand-test-drawn/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-30T10:53:06+02:00"
-    },
-    {
       "headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
       "link": "https://www.ewn.co.za/2026/12/12/orlando-pirates-retain-carling-knockout-cup-after-3-1-soweto-derby-victory-over-kaizer-chiefs",
       "category": "sport",
@@ -87,26 +76,35 @@
       "published_at": "2026-12-12T11:42:56.808Z"
     },
     {
-      "headline": "LIVE | Premier League - Everton v Manchester City",
-      "link": "https://www.news24.com/sport/soccer/english-premier-league/man-city-appeal-ruling-set-for-2027-as-premier-league-releases-full-judgement-20261207-0300",
+      "headline": "LIVE | Premier League - Manchester United v Sunderland",
+      "link": "https://www.news24.com/test/live-champions-league-manchester-united-v-rb-leipzig-20261207-1156",
       "category": "politics",
       "community": false,
       "sources": [
         "Sport24",
         "News24"
       ],
-      "published_at": "2026-12-29T00:00:00+02:00"
+      "published_at": "2026-12-30T00:00:00+02:00"
     },
     {
-      "headline": "SA condemns US strikes on Cuba as act of aggression",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-28-sa-condemns-us-strikes-on-cuba-as-act-of-aggression/",
-      "category": "news",
+      "headline": "Three arrested with detonators in Randburg, police say",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-30-three-arrested-with-detonators-in-randburg-police-say/",
+      "category": "crime",
       "community": false,
       "sources": [
-        "TimesLIVE",
-        "News24"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-28T20:12:33+02:00"
+      "published_at": "2026-12-30T19:21:32+02:00"
+    },
+    {
+      "headline": "WeBuyCars confirms Beukes as CEO from January 1",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-30-webuycars-confirms-beukes-as-ceo-from-january-1/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-30T18:43:42+02:00"
     },
     {
       "headline": "Kering CEO apologises after insulting Gucci\u2019s wealthiest customers",
@@ -269,26 +267,6 @@
       "published_at": "2026-12-30T10:30:00+02:00"
     },
     {
-      "headline": "Blood stocks are at three days, five required",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-30-blood-stocks-are-at-three-days-five-required/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-30T09:30:39+02:00"
-    },
-    {
-      "headline": "Authorities arrest more than 8,500 drivers since start of festive season",
-      "link": "https://www.timeslive.co.za/motoring/2026-12-30-authorities-arrest-more-than-8500-drivers-since-start-of-festive-season/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-30T08:25:08+02:00"
-    },
-    {
       "headline": "Nine killed in suspected zama zama shooting on West Rand",
       "link": "https://www.ewn.co.za/2026/12/23/police-at-scene-of-suspected-mass-shooting-in-joburgs-west-rand",
       "category": "business",
@@ -361,16 +339,15 @@
       "published_at": "2026-12-15T13:58:05+02:00"
     },
     {
-      "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/",
-      "category": "business",
+      "headline": "SA condemns US strikes on Cuba as act of aggression",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-28-sa-condemns-us-strikes-on-cuba-as-act-of-aggression/",
+      "category": "news",
       "community": false,
       "sources": [
-        "Daily Maverick",
-        "Fin24",
+        "TimesLIVE",
         "News24"
       ],
-      "published_at": "2026-12-07T10:59:04+02:00"
+      "published_at": "2026-12-28T20:12:33+02:00"
     },
     {
       "headline": "Hangwani Maumela loses bid to stop sale of R10m Ferrari",
@@ -382,6 +359,46 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-28T14:54:38+02:00"
+    },
+    {
+      "headline": "Snap to pay up to $500m, overhaul Snapchat in US teen safety harm settlement",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-30-snap-to-pay-up-to-500m-overhaul-snapchat-in-us-teen-safety-harm-settlement/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-30T22:08+02:00"
+    },
+    {
+      "headline": "From water crises to AI threats: 10 forces recasting South Africa\u2019s future",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-30-from-water-crises-to-ai-threats-10-forces-recasting-south-africas-future/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-30T21:56+02:00"
+    },
+    {
+      "headline": "\u2018Let Cuba live\u2019: South Africans demand action after US strikes",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-30-let-cuba-live-south-africans-demand-action-after-us-strikes/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-30T21:42+02:00"
+    },
+    {
+      "headline": "Graffiti with a message \u2014 Bay artist turns activist to spotlight GBV",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-30-graffiti-with-a-message-bay-artist-turns-activist-to-spotlight-gbv/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-30T21:02+02:00"
     },
     {
       "headline": "Guardians of the baobab",
@@ -402,6 +419,16 @@
         "Daily Maverick"
       ],
       "published_at": "2026-12-30T10:24+02:00"
+    },
+    {
+      "headline": "\u2018He was very loved\u2019: Clarence Munyai\u2019s family, athletics fraternity bid emotional farewell",
+      "link": "https://www.news24.com/sport/other-sport/athletics/he-was-very-loved-clarence-munyais-family-athletics-fraternity-bid-emotional-farewell-20261230/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-30T20:04:03.855Z"
     },
     {
       "headline": "Ecuadorian ace M\u00e9ndez joins Mamelodi Sundowns",
@@ -474,6 +501,16 @@
       "published_at": "2026-12-30T09:15:16.191Z"
     },
     {
+      "headline": "Rain settles Boxing Day epic as third Australia-New Zealand Test drawn",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-30-rain-settles-boxing-day-epic-as-third-australia-new-zealand-test-drawn/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-30T10:53:06+02:00"
+    },
+    {
       "headline": "Ballooning student demand: The billions of extra funds required",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-30-ballooning-student-demand-the-billions-of-extra-funds-required/",
       "category": "sport",
@@ -484,57 +521,16 @@
       "published_at": "2026-12-30T10:34:44+02:00"
     },
     {
-      "headline": "Man City held by Everton after goalkeeper Donnarumma dropped",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-30-man-city-held-by-everton-after-goalkeeper-donnarumma-dropped/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-30T09:06:35+02:00"
-    },
-    {
-      "headline": "Key facts about Sundowns\u2019 opponents PSG ahead of Intercontinental final",
-      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-16T12:30:00+02:00"
-    },
-    {
-      "headline": "Proteas and England exchange blows in Boxing Day cricket Test",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-27-proteas-and-england-exchange-blows-in-boxing-day-cricket-test/",
+      "headline": "England face stern test of new Fleming-Root era against in-form Proteas",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-englands-post-bazball-era-begins-with-test-tussle-against-world-champion-proteas/",
       "category": "sport",
       "community": false,
       "sources": [
         "Daily Maverick",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-27T19:44+02:00"
-    },
-    {
-      "headline": "Joburg, Tshwane, Msunduzi, Emfuleni: New mayors cut power and chase debtors",
-      "link": "https://www.news24.com/politics/joburg-tshwane-msunduzi-emfuleni-new-mayors-cut-power-and-chase-debtors-20261230/",
-      "category": "politics",
-      "community": false,
-      "sources": [
+        "TimesLIVE",
         "News24"
       ],
-      "published_at": "2026-12-30T02:00:00Z"
-    },
-    {
-      "headline": "Siviwe Gwarube | Beyond the matric pass rate: What South Africa owes its children",
-      "link": "https://www.news24.com/opinions/columnists/siviwe-gwarube-beyond-the-matric-pass-rate-what-south-africa-owes-its-children-20261230/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-30T00:00:00+02:00"
+      "published_at": "2026-12-16T14:45:00+02:00"
     }
   ]
 }
