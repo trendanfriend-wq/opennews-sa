@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T22:15:27.433160+02:00",
-  "sa_count": 417,
+  "generated_at": "2026-12-30T02:15:27.133029+02:00",
+  "sa_count": 382,
   "hero_headline": "Rabada and Nortje pace blows England away as Proteas pull level in Test series",
   "sa_top": [
     {
@@ -41,28 +41,6 @@
       "published_at": "2026-12-29T00:00:00+02:00"
     },
     {
-      "headline": "WATCH | Humpback whale in critical condition in Knysna estuary",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-29-watch-humpback-whale-in-critical-condition-in-knysna-estuary/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-29T12:41:53+02:00"
-    },
-    {
-      "headline": "970 people killed in road accidents this December",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-29-970-people-killed-in-road-accidents-this-december/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-29T12:12:49+02:00"
-    },
-    {
       "headline": "Bavuma proud as Bedingham, Rabada blow England away to set up Test series decider",
       "link": "https://www.news24.com/sport/cricket/proteas/bavuma-proud-as-bedingham-rabada-blow-england-away-to-set-up-test-series-decider-20261229/",
       "category": "sport",
@@ -87,17 +65,6 @@
       "published_at": "2026-12-12T11:42:56.808Z"
     },
     {
-      "headline": "Three-time Comrades marathon winner Vladimir Kotov dies",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-29-three-time-comrades-marathon-winner-vladimir-kotov-dies/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-29T08:15:39+02:00"
-    },
-    {
       "headline": "LIVE | Premier League - Everton v Manchester City",
       "link": "https://www.news24.com/sport/soccer/english-premier-league/man-city-appeal-ruling-set-for-2027-as-premier-league-releases-full-judgement-20261207-0300",
       "category": "politics",
@@ -109,17 +76,6 @@
       "published_at": "2026-12-29T00:00:00+02:00"
     },
     {
-      "headline": "SA condemns US strikes on Cuba as act of aggression",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-28-sa-condemns-us-strikes-on-cuba-as-act-of-aggression/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-28T20:12:33+02:00"
-    },
-    {
       "headline": "Hangwani Maumela loses bid to stop sale of R10m Ferrari",
       "link": "https://www.ewn.co.za/2026/12/28/hangwani-maumela-bid-to-prevent-sale-of-r10m-ferrari-falls-flat",
       "category": "news",
@@ -129,6 +85,17 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-28T14:54:38+02:00"
+    },
+    {
+      "headline": "Bedingham boosts Proteas with second Test century",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-28-bedingham-boosts-proteas-with-second-test-century/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-28T12:19:22+02:00"
     },
     {
       "headline": "J&J moves forward with $5.5bn talc settlement",
@@ -211,78 +178,6 @@
       "published_at": "2026-12-29T14:50:32+02:00"
     },
     {
-      "headline": "Durban man arrested with seven weapons and hand grenade",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-29-durban-man-arrested-with-seven-weapons-and-hand-grenade/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-29T13:18:31+02:00"
-    },
-    {
-      "headline": "SA plans potential evacuation of nationals after US strikes Cuba",
-      "link": "https://www.timeslive.co.za/news/2026-12-29-sa-plans-potential-evacuation-of-nationals-after-us-strikes-cuba/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-29T13:16:26+02:00"
-    },
-    {
-      "headline": "SCA lays down law in VAT inclusive contracts",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-29-sca-lays-down-law-in-vat-inclusive-contracts/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-29T13:10:47+02:00"
-    },
-    {
-      "headline": "Police sergeant arrested for attempted murder, armed robbery in George",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-29-police-sergeant-arrested-for-attempted-murder-armed-robbery-in-george/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-29T12:44:30+02:00"
-    },
-    {
-      "headline": "Police seek help identifying two men shot dead in Walmer",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-29-police-seek-help-identifying-two-men-shot-dead-in-walmer/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-29T12:17:27+02:00"
-    },
-    {
-      "headline": "No, schools aren\u2019t reopening early... but 2027 calendar does include a bonus long weekend",
-      "link": "https://www.news24.com/southafrica/no-schools-arent-reopening-early-but-2027-calendar-does-include-a-bonus-long-weekend-20261229/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-29T09:14:32.987Z"
-    },
-    {
-      "headline": "Nine killed in suspected zama zama shooting on West Rand",
-      "link": "https://www.ewn.co.za/2026/12/23/police-at-scene-of-suspected-mass-shooting-in-joburgs-west-rand",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-23T14:02:42+02:00"
-    },
-    {
       "headline": "Judgment expected regarding Brown Mogotsi's bail bid",
       "link": "https://www.ewn.co.za/2026/12/23/judgment-expected-regarding-brown-mogotsis-bail-bid",
       "category": "news",
@@ -293,6 +188,18 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-23T00:00:00+02:00"
+    },
+    {
+      "headline": "Special official funeral service for renowned poet, liberation struggle veteran Wally Serote",
+      "link": "https://www.ewn.co.za/2026/12/22/special-official-funeral-service-for-renowned-poet-liberation-struggle-veteran-wally-serote",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
     },
     {
       "headline": "Mabuyane reshuffles Eastern Cape cabinet as ANC acknowledges service delivery failures",
@@ -307,6 +214,18 @@
       "published_at": "2026-12-21T20:30:15+02:00"
     },
     {
+      "headline": "LIVE | Premier League: Liverpool v Tottenham Hotspur",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-chelsea-v-liverpool-20261205-0596",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Sport24",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T00:00:00+02:00"
+    },
+    {
       "headline": "Third time unlucky: Court rejects Fannie Nkosi\u2019s latest bid for bail",
       "link": "https://www.ewn.co.za/2026/12/18/court-dismisses-fannie-nkosi-s-latest-bail-bid",
       "category": "crime",
@@ -319,16 +238,64 @@
       "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
-      "headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
-      "link": "https://www.ewn.co.za/2026/12/15/anc-mourns-death-of-anti-apartheid-stalwart-and-poet-dr-mongane-wally-serote",
-      "category": "politics",
+      "headline": "Tesla, SpaceX call off merger talks over valuation deadlock",
+      "link": "https://www.news24.com/business/tech/tesla-spacex-call-off-merger-talks-over-valuation-deadlock-20261207-0769",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Fin24",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-07T14:53:19+02:00"
+    },
+    {
+      "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "Fin24",
+        "News24"
+      ],
+      "published_at": "2026-12-07T10:59:04+02:00"
+    },
+    {
+      "headline": "South Africa's Transnet declares force\u00a0majeure after cybersecurity incident",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-06T21:42+02:00"
+    },
+    {
+      "headline": "\u2018Bittersweet\u2019 for Blitzboks after Cape Town Sevens final disaster",
+      "link": "https://dfa.co.za/sport/2026-12-04-blitzboks-need-consistency-to-defend-cape-town-sevens-title/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Diamond Fields Advertiser",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-06T19:52:13+02:00"
+    },
+    {
+      "headline": "Two South Africans executed by captors after attack on Pakistan mine",
+      "link": "https://www.ewn.co.za/2026/12/06/two-south-africans-killed-in-terror-attack-on-pakistans-reko-diq-mining-project",
+      "category": "news",
       "community": false,
       "sources": [
         "EWN",
         "TimesLIVE",
         "News24"
       ],
-      "published_at": "2026-12-15T13:58:05+02:00"
+      "published_at": "2026-12-06T14:54:27+02:00"
     },
     {
       "headline": "The rise, fall and resurrection of the frozen yoghurt franchise",
@@ -411,46 +378,6 @@
       "published_at": "2026-12-29T16:34+02:00"
     },
     {
-      "headline": "Madlanga Commission shows how prosecutorial missteps can put our constitutional rights at risk",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-29-madlanga-commission-shows-how-prosecutorial-missteps-can-put-our-constitutional-rights-at-risk/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-29T12:58+02:00"
-    },
-    {
-      "headline": "Few new officials for Gauteng\u2019s metros have portfolio-relevant qualifications",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-29-few-new-officials-for-gautengs-metros-have-portfolio-relevant-qualifications/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-29T12:45+02:00"
-    },
-    {
-      "headline": "Johannesburg made them rich, so gold miners have a duty to help fix it",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-29-johannesburg-made-them-rich-so-gold-miners-have-a-duty-to-help-fix-it/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-29T11:54+02:00"
-    },
-    {
-      "headline": "Soweto Marathon prize money finally paid, but not all athletes are in the clear",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-29-soweto-marathon-prize-money-finally-paid-but-not-all-athletes-are-in-the-clear/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-29T11:35+02:00"
-    },
-    {
       "headline": "Series tied, but Proteas still have room for improvement",
       "link": "https://www.timeslive.co.za/sport/cricket/2026-12-29-series-tied-but-proteas-still-have-room-for-improvement/",
       "category": "sport",
@@ -469,46 +396,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-29T16:36:13+02:00"
-    },
-    {
-      "headline": "Man United could be heading to SA for post-season tour",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-29-man-united-could-be-heading-to-sa-for-post-season-tour/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-29T13:37:30+02:00"
-    },
-    {
-      "headline": "Rabada batters England top order",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-29-rabada-batters-england-top-order/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-29T12:55:53+02:00"
-    },
-    {
-      "headline": "Markram docked 20% of his match fee after flinging his bat",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-29-markram-docked-20-of-his-match-fee-after-flinging-his-bat/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-29T12:01:46+02:00"
-    },
-    {
-      "headline": "Woods hopes to return to majors, play more tournaments in 2027",
-      "link": "https://www.timeslive.co.za/sport/2026-12-29-woods-hopes-to-return-to-majors-play-more-tournaments-in-2027/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-29T11:18:04+02:00"
     },
     {
       "headline": "England face stern test of new Fleming-Root era against in-form Proteas",
@@ -533,6 +420,128 @@
         "News24"
       ],
       "published_at": "2026-12-16T12:30:00+02:00"
+    },
+    {
+      "headline": "GREG BECKER | How I spent 10 hours at wet Newlands buying Test cricket tickets",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-06-promise-of-more-tickets-for-newlands-test-after-public-outcry/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-14T11:48:58+02:00"
+    },
+    {
+      "headline": "Durban man arrested with seven weapons and hand grenade",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-29-durban-man-arrested-with-seven-weapons-and-hand-grenade/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-29T13:18:31+02:00"
+    },
+    {
+      "headline": "SA plans potential evacuation of nationals after US strikes Cuba",
+      "link": "https://www.timeslive.co.za/news/2026-12-29-sa-plans-potential-evacuation-of-nationals-after-us-strikes-cuba/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-29T13:16:26+02:00"
+    },
+    {
+      "headline": "SCA lays down law in VAT inclusive contracts",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-29-sca-lays-down-law-in-vat-inclusive-contracts/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-29T13:10:47+02:00"
+    },
+    {
+      "headline": "Police sergeant arrested for attempted murder, armed robbery in George",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-29-police-sergeant-arrested-for-attempted-murder-armed-robbery-in-george/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-29T12:44:30+02:00"
+    },
+    {
+      "headline": "WATCH | Humpback whale in critical condition in Knysna estuary",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-29-watch-humpback-whale-in-critical-condition-in-knysna-estuary/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-29T12:41:53+02:00"
+    },
+    {
+      "headline": "Police seek help identifying two men shot dead in Walmer",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-29-police-seek-help-identifying-two-men-shot-dead-in-walmer/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-29T12:17:27+02:00"
+    },
+    {
+      "headline": "970 people killed in road accidents this December",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-29-970-people-killed-in-road-accidents-this-december/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-29T12:12:49+02:00"
+    },
+    {
+      "headline": "No, schools aren\u2019t reopening early... but 2027 calendar does include a bonus long weekend",
+      "link": "https://www.news24.com/southafrica/no-schools-arent-reopening-early-but-2027-calendar-does-include-a-bonus-long-weekend-20261229/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-29T09:14:32.987Z"
+    },
+    {
+      "headline": "Three-time Comrades marathon winner Vladimir Kotov dies",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-29-three-time-comrades-marathon-winner-vladimir-kotov-dies/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-29T08:15:39+02:00"
+    },
+    {
+      "headline": "\u2018We dared to disrupt\u2019: Richard Friedland signs off at Netcare",
+      "link": "https://www.timeslive.co.za/news/business/2026-12-29-we-dared-to-disrupt-richard-friedland-signs-off-at-netcare/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-29T08:00:00+02:00"
+    },
+    {
+      "headline": "South African family traumatised after doctor\u2019s arrest in Seychelles over disputed bag",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-29-south-african-family-traumatised-after-doctors-arrest-in-seychelles-over-disputed-bag/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-29T07:39:24+02:00"
     }
   ]
 }
