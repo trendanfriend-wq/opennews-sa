@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T22:15:28.277795+02:00",
-  "sa_count": 401,
+  "generated_at": "2026-12-31T02:15:26.149750+02:00",
+  "sa_count": 369,
   "hero_headline": "Proteas level Test series with commanding 191-run victory over England",
   "sa_top": [
     {
@@ -17,18 +17,6 @@
       "published_at": "2026-12-30T00:00:00+02:00"
     },
     {
-      "headline": "LIVE | Proteas women v India - 3rd T20I",
-      "link": "https://dfa.co.za/sport/2026-12-23-proteas-women-left-with-many-questions-after-india-complete-3-0-odi-whitewash/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Diamond Fields Advertiser",
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-30T00:00:00+02:00"
-    },
-    {
       "headline": "Klopse clash: Rival Tweede Nuwe Jaar parades head for showdown with City of Cape Town",
       "link": "https://athlonenews.co.za/news/2026-12-28-cape-town-gears-up-for-tweede-nuwe-jaar-parade/",
       "category": "news",
@@ -41,29 +29,19 @@
       "published_at": "2026-12-29T02:00:00Z"
     },
     {
-      "headline": "Mpumalanga records 31 fewer festive season road deaths than last year",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-30-mpumalanga-records-31-fewer-festive-season-road-deaths-than-last-year/",
-      "category": "news",
+      "headline": "LIVE | Proteas women v India - 3rd T20I",
+      "link": "https://dfa.co.za/sport/2026-12-23-proteas-women-left-with-many-questions-after-india-complete-3-0-odi-whitewash/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "TimesLIVE",
+        "Diamond Fields Advertiser",
+        "EWN",
         "News24"
       ],
-      "published_at": "2026-12-30T15:27:50+02:00"
+      "published_at": "2026-12-30T00:00:00+02:00"
     },
     {
-      "headline": "South Africa condemns massacre of Christians in Mozambique",
-      "link": "https://www.ewn.co.za/2026/12/30/sa-condemns-killing-of-34-christians-in-mozambique",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-30T13:09:19+02:00"
-    },
-    {
-      "headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
+      "headline": "BIG READ | Can academy graduates drive Pirates and Chiefs to glory in Soweto derby Carling Knockout final?",
       "link": "https://www.ewn.co.za/2026/12/12/orlando-pirates-retain-carling-knockout-cup-after-3-1-soweto-derby-victory-over-kaizer-chiefs",
       "category": "sport",
       "community": false,
@@ -73,11 +51,44 @@
         "Diamond Fields Advertiser",
         "News24"
       ],
-      "published_at": "2026-12-12T11:42:56.808Z"
+      "published_at": "2026-12-12T09:16:03.962Z"
+    },
+    {
+      "headline": "Rain settles Boxing Day epic as third Australia-New Zealand Test drawn",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-30-rain-settles-boxing-day-epic-as-third-australia-new-zealand-test-drawn/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-30T10:53:06+02:00"
+    },
+    {
+      "headline": "LIVE | Premier League - Aston Villa v Liverpool",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-chelsea-v-liverpool-20261205-0596",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Sport24",
+        "News24"
+      ],
+      "published_at": "2026-12-30T00:00:00+02:00"
     },
     {
       "headline": "LIVE | Premier League - Manchester United v Sunderland",
-      "link": "https://www.news24.com/test/live-champions-league-manchester-united-v-rb-leipzig-20261207-1156",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-manchester-united-v-coventry-city-20261205-0701",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Sport24",
+        "News24"
+      ],
+      "published_at": "2026-12-30T00:00:00+02:00"
+    },
+    {
+      "headline": "LIVE | Premier League - Fulham v Arsenal",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-tottenham-hotspur-v-arsenal-20261206-0681",
       "category": "politics",
       "community": false,
       "sources": [
@@ -157,6 +168,16 @@
       "published_at": "2026-12-30T13:48:17.724Z"
     },
     {
+      "headline": "Mpumalanga records 31 fewer festive season road deaths than last year",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-30-mpumalanga-records-31-fewer-festive-season-road-deaths-than-last-year/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-30T15:27:50+02:00"
+    },
+    {
       "headline": "South Africa condemns Mozambique \u2018terrorism\u2019 after church beheadings",
       "link": "https://www.news24.com/politics/south-africa-condemns-mozambique-terrorism-after-church-beheadings-20261230/",
       "category": "news",
@@ -177,6 +198,233 @@
       "published_at": "2026-12-30T15:02:16+02:00"
     },
     {
+      "headline": "LIVE | Premier League - Coventry City v Chelsea",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/man-city-appeal-ruling-set-for-2027-as-premier-league-releases-full-judgement-20261207-0300",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Sport24",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-27T00:00:00+02:00"
+    },
+    {
+      "headline": "Nine killed in suspected zama zama shooting on West Rand",
+      "link": "https://www.ewn.co.za/2026/12/23/police-at-scene-of-suspected-mass-shooting-in-joburgs-west-rand",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-23T14:02:42+02:00"
+    },
+    {
+      "headline": "Judgment expected regarding Brown Mogotsi's bail bid",
+      "link": "https://www.ewn.co.za/2026/12/23/judgment-expected-regarding-brown-mogotsis-bail-bid",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T00:00:00+02:00"
+    },
+    {
+      "headline": "Mabuyane reshuffles Eastern Cape cabinet as ANC acknowledges service delivery failures",
+      "link": "https://www.ewn.co.za/2026/12/21/mabuyane-shakes-up-eastern-cape-cabinet-to-tackle-persistent-service-delivery-woes",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-21T20:30:15+02:00"
+    },
+    {
+      "headline": "Third time unlucky: Court rejects Fannie Nkosi\u2019s latest bid for bail",
+      "link": "https://www.ewn.co.za/2026/12/18/court-dismisses-fannie-nkosi-s-latest-bail-bid",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-18T00:00:00+02:00"
+    },
+    {
+      "headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
+      "link": "https://www.ewn.co.za/2026/12/15/anc-mourns-death-of-anti-apartheid-stalwart-and-poet-dr-mongane-wally-serote",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-15T13:58:05+02:00"
+    },
+    {
+      "headline": "Pakistan PM sends condolences after militants killed two South Africans",
+      "link": "https://www.ewn.co.za/2026/12/06/two-south-africans-killed-in-terror-attack-on-pakistans-reko-diq-mining-project",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-08T11:54:25+02:00"
+    },
+    {
+      "headline": "Tesla, SpaceX call off merger talks over valuation deadlock",
+      "link": "https://www.news24.com/business/tech/tesla-spacex-call-off-merger-talks-over-valuation-deadlock-20261207-0769",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Fin24",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-07T14:53:19+02:00"
+    },
+    {
+      "headline": "\u2018Bittersweet\u2019 for Blitzboks after Cape Town Sevens final disaster",
+      "link": "https://dfa.co.za/sport/2026-12-04-blitzboks-need-consistency-to-defend-cape-town-sevens-title/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Diamond Fields Advertiser",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-06T19:52:13+02:00"
+    },
+    {
+      "headline": "Hangwani Maumela loses bid to stop sale of R10m Ferrari",
+      "link": "https://www.ewn.co.za/2026/12/28/hangwani-maumela-bid-to-prevent-sale-of-r10m-ferrari-falls-flat",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-28T14:54:38+02:00"
+    },
+    {
+      "headline": "Snap to pay up to $500m, overhaul Snapchat in US teen safety harm settlement",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-30-snap-to-pay-up-to-500m-overhaul-snapchat-in-us-teen-safety-harm-settlement/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-30T22:08+02:00"
+    },
+    {
+      "headline": "From water crises to AI threats: 10 forces recasting South Africa\u2019s future",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-30-from-water-crises-to-ai-threats-10-forces-recasting-south-africas-future/",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-30T21:56+02:00"
+    },
+    {
+      "headline": "\u2018Let Cuba live\u2019: South Africans demand action after US strikes",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-30-let-cuba-live-south-africans-demand-action-after-us-strikes/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-30T21:42+02:00"
+    },
+    {
+      "headline": "Graffiti with a message \u2014 Bay artist turns activist to spotlight GBV",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-30-graffiti-with-a-message-bay-artist-turns-activist-to-spotlight-gbv/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Daily Maverick"
+      ],
+      "published_at": "2026-12-30T21:02+02:00"
+    },
+    {
+      "headline": "\u2018He was very loved\u2019: Clarence Munyai\u2019s family, athletics fraternity bid emotional farewell",
+      "link": "https://www.news24.com/sport/other-sport/athletics/he-was-very-loved-clarence-munyais-family-athletics-fraternity-bid-emotional-farewell-20261230/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-30T20:04:03.855Z"
+    },
+    {
+      "headline": "Ecuadorian ace M\u00e9ndez joins Mamelodi Sundowns",
+      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-30-ecuadorian-ace-mendez-joins-mamelodi-sundowns/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-30T16:01:56+02:00"
+    },
+    {
+      "headline": "England face stern test of new Fleming-Root era against in-form Proteas",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-englands-post-bazball-era-begins-with-test-tussle-against-world-champion-proteas/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-16T14:45:00+02:00"
+    },
+    {
+      "headline": "Key facts about Sundowns\u2019 opponents PSG ahead of Intercontinental final",
+      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-16T12:30:00+02:00"
+    },
+    {
+      "headline": "GREG BECKER | How I spent 10 hours at wet Newlands buying Test cricket tickets",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-06-promise-of-more-tickets-for-newlands-test-after-public-outcry/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-14T11:48:58+02:00"
+    },
+    {
+      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
+      "link": "https://www.ewn.co.za/2026/12/09/petersen-kaizer-chiefs-ready-for-carling-knockout-cup-final-showdown-against-orlando-pirates",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "Diamond Fields Advertiser",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T14:39:00+02:00"
+    },
+    {
       "headline": "\u2018We thought we had so much time\u2019: Mpisane\u2019s friend reflects on their six-year friendship",
       "link": "https://www.timeslive.co.za/news/south-africa/2026-12-30-we-thought-we-had-so-much-time-mpisanes-friend-reflects-on-their-six-year-friendship/",
       "category": "news",
@@ -185,6 +433,16 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-30T13:17:56+02:00"
+    },
+    {
+      "headline": "South Africa condemns massacre of Christians in Mozambique",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-30-south-africa-condemns-massacre-of-christians-in-mozambique/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-30T13:09:19+02:00"
     },
     {
       "headline": "\u2018Let Sbahle be the face of GBV\u2019: Men urged to lead the fight",
@@ -267,270 +525,24 @@
       "published_at": "2026-12-30T10:30:00+02:00"
     },
     {
-      "headline": "Nine killed in suspected zama zama shooting on West Rand",
-      "link": "https://www.ewn.co.za/2026/12/23/police-at-scene-of-suspected-mass-shooting-in-joburgs-west-rand",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-23T14:02:42+02:00"
-    },
-    {
-      "headline": "Judgment expected regarding Brown Mogotsi's bail bid",
-      "link": "https://www.ewn.co.za/2026/12/23/judgment-expected-regarding-brown-mogotsis-bail-bid",
+      "headline": "Blood stocks are at three days, five required",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-30-blood-stocks-are-at-three-days-five-required/",
       "category": "news",
       "community": false,
       "sources": [
-        "EWN",
-        "News24",
         "TimesLIVE"
       ],
-      "published_at": "2026-12-23T00:00:00+02:00"
+      "published_at": "2026-12-30T09:30:39+02:00"
     },
     {
-      "headline": "Mabuyane reshuffles Eastern Cape cabinet as ANC acknowledges service delivery failures",
-      "link": "https://www.ewn.co.za/2026/12/21/mabuyane-shakes-up-eastern-cape-cabinet-to-tackle-persistent-service-delivery-woes",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-21T20:30:15+02:00"
-    },
-    {
-      "headline": "Third time unlucky: Court rejects Fannie Nkosi\u2019s latest bid for bail",
-      "link": "https://www.ewn.co.za/2026/12/18/court-dismisses-fannie-nkosi-s-latest-bail-bid",
+      "headline": "Authorities arrest more than 8,500 drivers since start of festive season",
+      "link": "https://www.timeslive.co.za/motoring/2026-12-30-authorities-arrest-more-than-8500-drivers-since-start-of-festive-season/",
       "category": "crime",
       "community": false,
       "sources": [
-        "EWN",
-        "News24",
         "TimesLIVE"
       ],
-      "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-concourt-rules-parts-of-sexual-offences-act-unconstitutional-in-landmark-rape-laws-case/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-15T17:10+02:00"
-    },
-    {
-      "headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
-      "link": "https://www.ewn.co.za/2026/12/15/anc-mourns-death-of-anti-apartheid-stalwart-and-poet-dr-mongane-wally-serote",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-15T13:58:05+02:00"
-    },
-    {
-      "headline": "SA condemns US strikes on Cuba as act of aggression",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-28-sa-condemns-us-strikes-on-cuba-as-act-of-aggression/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-28T20:12:33+02:00"
-    },
-    {
-      "headline": "Hangwani Maumela loses bid to stop sale of R10m Ferrari",
-      "link": "https://www.ewn.co.za/2026/12/28/hangwani-maumela-bid-to-prevent-sale-of-r10m-ferrari-falls-flat",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-28T14:54:38+02:00"
-    },
-    {
-      "headline": "Snap to pay up to $500m, overhaul Snapchat in US teen safety harm settlement",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-30-snap-to-pay-up-to-500m-overhaul-snapchat-in-us-teen-safety-harm-settlement/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-30T22:08+02:00"
-    },
-    {
-      "headline": "From water crises to AI threats: 10 forces recasting South Africa\u2019s future",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-30-from-water-crises-to-ai-threats-10-forces-recasting-south-africas-future/",
-      "category": "tech",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-30T21:56+02:00"
-    },
-    {
-      "headline": "\u2018Let Cuba live\u2019: South Africans demand action after US strikes",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-30-let-cuba-live-south-africans-demand-action-after-us-strikes/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-30T21:42+02:00"
-    },
-    {
-      "headline": "Graffiti with a message \u2014 Bay artist turns activist to spotlight GBV",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-30-graffiti-with-a-message-bay-artist-turns-activist-to-spotlight-gbv/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-30T21:02+02:00"
-    },
-    {
-      "headline": "Guardians of the baobab",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-30-guardians-of-the-baobab/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-30T10:28+02:00"
-    },
-    {
-      "headline": "Nersa weighs confidential Eskom deals as hundreds of jobs hang in balance",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-30-nersa-weighs-confidential-eskom-deals-as-hundreds-of-jobs-hang-in-balance/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick"
-      ],
-      "published_at": "2026-12-30T10:24+02:00"
-    },
-    {
-      "headline": "\u2018He was very loved\u2019: Clarence Munyai\u2019s family, athletics fraternity bid emotional farewell",
-      "link": "https://www.news24.com/sport/other-sport/athletics/he-was-very-loved-clarence-munyais-family-athletics-fraternity-bid-emotional-farewell-20261230/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-30T20:04:03.855Z"
-    },
-    {
-      "headline": "Ecuadorian ace M\u00e9ndez joins Mamelodi Sundowns",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-30-ecuadorian-ace-mendez-joins-mamelodi-sundowns/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-30T16:01:56+02:00"
-    },
-    {
-      "headline": "Nasty Nortje has English batters on the hop",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-30-nasty-nortje-has-english-batters-on-the-hop/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-30T14:05:00+02:00"
-    },
-    {
-      "headline": "Fuzile takes on undefeated Tanzanian boxing prospect in Dar es Salaam",
-      "link": "https://www.timeslive.co.za/sport/2026-12-30-fuzile-takes-on-undefeated-tanzanian-boxing-prospect-in-dar-es-salaam/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-30T13:19:25+02:00"
-    },
-    {
-      "headline": "Pogba urges Man Utd greats to stop criticising struggling players",
-      "link": "https://www.timeslive.co.za/sport/2026-12-30-pogba-urges-man-utd-greats-to-stop-criticising-struggling-players/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-30T12:47:00+02:00"
-    },
-    {
-      "headline": "Usuthu win big as PSL confirms monthly awards winners",
-      "link": "https://www.timeslive.co.za/sport/soccer/2026-12-30-usuthu-win-big-as-psl-confirms-monthly-awards-winners/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-30T12:36:35+02:00"
-    },
-    {
-      "headline": "\u2018He sits at the core of what this team\u2019s about\u2019: Conrad hails Bavuma\u2019s character",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-30-he-sits-at-the-core-of-what-this-teams-about-conrad-hails-bavumas-character/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-30T11:32:08+02:00"
-    },
-    {
-      "headline": "How Naas Botha lured ex-Bok Gary Botha to spark India\u2019s rugby revival",
-      "link": "https://www.news24.com/sport/rugby/how-naas-botha-lured-ex-bok-gary-botha-to-spark-indias-rugby-revival-20261230/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-30T09:15:16.191Z"
-    },
-    {
-      "headline": "Rain settles Boxing Day epic as third Australia-New Zealand Test drawn",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-30-rain-settles-boxing-day-epic-as-third-australia-new-zealand-test-drawn/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-30T10:53:06+02:00"
-    },
-    {
-      "headline": "Ballooning student demand: The billions of extra funds required",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-30-ballooning-student-demand-the-billions-of-extra-funds-required/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-30T10:34:44+02:00"
-    },
-    {
-      "headline": "England face stern test of new Fleming-Root era against in-form Proteas",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-englands-post-bazball-era-begins-with-test-tussle-against-world-champion-proteas/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-16T14:45:00+02:00"
+      "published_at": "2026-12-30T08:25:08+02:00"
     }
   ]
 }
