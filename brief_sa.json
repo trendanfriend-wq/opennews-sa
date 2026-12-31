@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T10:15:26.655658+02:00",
-  "sa_count": 396,
+  "generated_at": "2026-12-31T14:15:25.156962+02:00",
+  "sa_count": 403,
   "hero_headline": "Proteas level Test series with commanding 191-run victory over England",
   "sa_top": [
     {
@@ -29,38 +29,28 @@
       "published_at": "2026-12-31T09:04:01+02:00"
     },
     {
-      "headline": "Klopse clash: Rival Tweede Nuwe Jaar parades head for showdown with City of Cape Town",
-      "link": "https://athlonenews.co.za/news/2026-12-28-cape-town-gears-up-for-tweede-nuwe-jaar-parade/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Athlone News",
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-29T02:00:00Z"
-    },
-    {
-      "headline": "2026 Proteas Review | Tests conquered and mace in sight, except the ICC World Cup hurdle",
-      "link": "https://www.news24.com/sport/cricket/proteas/2026-proteas-review-tests-conquered-and-mace-in-sight-except-the-icc-world-cup-hurdle-20261231/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
       "headline": "Proteas Women clinch T20 series against India after impressive seven-wicket victory",
       "link": "https://www.ewn.co.za/2026/12/31/proteas-women-clinch-t20-series-against-india-after-impressive-seven-wicket-victory",
       "category": "sport",
       "community": false,
       "sources": [
         "EWN",
-        "News24"
+        "News24",
+        "TimesLIVE"
       ],
       "published_at": "2026-12-31T00:00:00+02:00"
+    },
+    {
+      "headline": "LIVE | Premier League - Aston Villa v Liverpool",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-chelsea-v-liverpool-20261205-0596",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Sport24",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-30T00:00:00+02:00"
     },
     {
       "headline": "BIG READ | Can academy graduates drive Pirates and Chiefs to glory in Soweto derby Carling Knockout final?",
@@ -76,15 +66,26 @@
       "published_at": "2026-12-12T09:16:03.962Z"
     },
     {
-      "headline": "Rain settles Boxing Day epic as third Australia-New Zealand Test drawn",
-      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-30-rain-settles-boxing-day-epic-as-third-australia-new-zealand-test-drawn/",
-      "category": "sport",
+      "headline": "Trump signs bill banning Chinese car imports",
+      "link": "https://www.ewn.co.za/2026/12/31/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
+      "category": "business",
       "community": false,
       "sources": [
-        "TimesLIVE",
+        "EWN",
         "News24"
       ],
-      "published_at": "2026-12-30T10:53:06+02:00"
+      "published_at": "2026-12-31T00:00:00+02:00"
+    },
+    {
+      "headline": "Green Point Tweede Nuwe Jaar parade to go ahead despite court ban on CBD march",
+      "link": "https://www.ewn.co.za/2026/12/31/green-point-tweede-nuwe-jaar-parade-to-go-ahead-despite-court-ban-on-cbd-march",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "Athlone News"
+      ],
+      "published_at": "2026-12-31T00:00:00+02:00"
     },
     {
       "headline": "LIVE | Premier League - Manchester United v Sunderland",
@@ -107,6 +108,96 @@
         "News24"
       ],
       "published_at": "2026-12-30T00:00:00+02:00"
+    },
+    {
+      "headline": "One dead, 11 injured in N8 crash in Bloemfontein",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-31-one-dead-11-injured-in-n8-crash-in-bloemfontein/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-31T14:00:11+02:00"
+    },
+    {
+      "headline": "Ramaphosa says 2027 must be the year change is felt by South Africans",
+      "link": "https://www.news24.com/politics/ramaphosa-says-2027-must-be-the-year-change-is-felt-by-south-africans-20261231/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-31T11:46:09.078Z"
+    },
+    {
+      "headline": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+      "link": "https://www.timeslive.co.za/news/2026-12-31-microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-31T12:30:51+02:00"
+    },
+    {
+      "headline": "South Africans to welcome New Year with wet, cooler conditions",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-31-south-africans-to-welcome-new-year-with-wet-cooler-conditions/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-31T12:06:34+02:00"
+    },
+    {
+      "headline": "Cuba strike was far away from 192 South Africa medical students: Motsoaledi",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-31-cuba-strike-was-far-away-from-192-south-africa-medical-students-motsoaledi/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-31T12:01:49+02:00"
+    },
+    {
+      "headline": "eThekwini residents usher in New Year with water crisis protest",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-31-ethekwini-residents-usher-in-new-year-with-water-crisis-protest/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-31T11:34:13+02:00"
+    },
+    {
+      "headline": "47-year-old man arrested after deadly Dobsonville explosion",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-31-a-47-year-old-man-arrested-after-deadly-dobsonville-explosion/",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-31T11:24:04+02:00"
+    },
+    {
+      "headline": "Ramaphosa calls 2027 'a year of action'",
+      "link": "https://www.timeslive.co.za/politics/2026-12-31-ramaphosa-calls-2027-a-year-of-action/",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-31T11:24:00+02:00"
+    },
+    {
+      "headline": "Brown Mogotsi to remain behind bars despite R20 000 bail in perjury case",
+      "link": "https://www.news24.com/southafrica/news/brown-mogotsi-to-remain-behind-bars-despite-r20-000-bail-in-perjury-case-20261231/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-31T08:34:03.369Z"
     },
     {
       "headline": "Sars stops medicine imports at Joburg airport",
@@ -149,116 +240,6 @@
       "published_at": "2026-12-31T02:00:00Z"
     },
     {
-      "headline": "Jamie McGeever | Super-sized global trade imbalances are a ticking time bomb",
-      "link": "https://www.news24.com/business/opinion/jamie-mcgeever-super-sized-global-trade-imbalances-are-a-ticking-time-bomb-20261231/",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "Joseph Sekhampu | Shifting AGOA posts: The world is learning to do without South Africa",
-      "link": "https://www.news24.com/opinions/columnists/joseph-sekhampu-shifting-agoa-posts-the-world-is-learning-to-do-without-south-africa-20261231/",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "ANALYSIS | Greylisting review: What will it take for SA to get on top of money laundering?",
-      "link": "https://www.news24.com/opinions/analysis/analysis-greylisting-review-what-will-it-take-for-sa-to-get-on-top-of-money-laundering-20261231/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "Powerful explosion leaves trail of destruction in Soweto",
-      "link": "https://www.ewn.co.za/2026/12/31/powerful-explosion-leaves-trail-of-destruction-in-soweto",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "Experts toil over festive season to identify bodies linked to WC funeral parlour fraud",
-      "link": "https://www.ewn.co.za/2026/12/31/experts-toil-over-festive-season-to-identify-bodies-linked-to-wc-funeral-parlour-fraud",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "SA\u2019s parole system under renewed scrutiny in 2026",
-      "link": "https://www.ewn.co.za/2026/12/31/sa-s-parole-system-under-renewed-scrutiny-in-2026",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "50 coaches later, Chippa United has nothing to show for it",
-      "link": "https://www.ewn.co.za/2026/12/31/50-coaches-later-chippa-united-has-nothing-to-show-for-it",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "Thando Mngomeni to be laid to rest in Cape Town",
-      "link": "https://www.ewn.co.za/2026/12/31/thando-mngomeni-to-be-laid-to-rest-in-cape-town",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "Man (47) netted in connection with explosion that destroyed 2 homes in Soweto",
-      "link": "https://www.ewn.co.za/2026/12/31/man-arrested-in-soweto-after-explosion-that-destroyed-2-homes",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "US military action against Cuba could further destabilise international relations: ANC",
-      "link": "https://www.ewn.co.za/2026/12/31/us-military-action-against-cuba-could-further-destabilise-international-relations-anc",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "Simelane takes aim at CoCT over its failure to upgrade informal settlements",
-      "link": "https://www.ewn.co.za/2026/12/31/simelane-takes-aim-at-coct-over-its-failure-to-upgrade-informal-settlements",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
       "headline": "Nine killed in suspected zama zama shooting on West Rand",
       "link": "https://www.ewn.co.za/2026/12/23/police-at-scene-of-suspected-mass-shooting-in-joburgs-west-rand",
       "category": "business",
@@ -269,6 +250,18 @@
         "News24"
       ],
       "published_at": "2026-12-23T14:02:42+02:00"
+    },
+    {
+      "headline": "Special official funeral service for renowned poet, liberation struggle veteran Wally Serote",
+      "link": "https://www.ewn.co.za/2026/12/22/special-official-funeral-service-for-renowned-poet-liberation-struggle-veteran-wally-serote",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
     },
     {
       "headline": "Mabuyane reshuffles Eastern Cape cabinet as ANC acknowledges service delivery failures",
@@ -307,16 +300,16 @@
       "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
-      "headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
-      "link": "https://www.ewn.co.za/2026/12/15/anc-mourns-death-of-anti-apartheid-stalwart-and-poet-dr-mongane-wally-serote",
-      "category": "politics",
+      "headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-concourt-rules-parts-of-sexual-offences-act-unconstitutional-in-landmark-rape-laws-case/",
+      "category": "crime",
       "community": false,
       "sources": [
+        "Daily Maverick",
         "EWN",
-        "TimesLIVE",
         "News24"
       ],
-      "published_at": "2026-12-15T13:58:05+02:00"
+      "published_at": "2026-12-15T17:10+02:00"
     },
     {
       "headline": "Pakistan PM sends condolences after militants killed two South Africans",
@@ -331,6 +324,18 @@
       "published_at": "2026-12-08T11:54:25+02:00"
     },
     {
+      "headline": "Tesla, SpaceX call off merger talks over valuation deadlock",
+      "link": "https://www.news24.com/business/tech/tesla-spacex-call-off-merger-talks-over-valuation-deadlock-20261207-0769",
+      "category": "tech",
+      "community": false,
+      "sources": [
+        "Fin24",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-07T14:53:19+02:00"
+    },
+    {
       "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
       "link": "https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/",
       "category": "business",
@@ -343,16 +348,15 @@
       "published_at": "2026-12-07T10:59:04+02:00"
     },
     {
-      "headline": "South Africa's Transnet declares force\u00a0majeure after cybersecurity incident",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/",
-      "category": "tech",
+      "headline": "Klopse clash: Rival Tweede Nuwe Jaar parades head for showdown with City of Cape Town",
+      "link": "https://www.news24.com/southafrica/news/klopse-turf-war-rival-tweede-nuwe-jaar-parades-head-for-showdown-with-city-of-cape-town-20261229/",
+      "category": "news",
       "community": false,
       "sources": [
-        "Daily Maverick",
-        "TimesLIVE",
-        "News24"
+        "News24",
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-06T21:42+02:00"
+      "published_at": "2026-12-29T02:00:00Z"
     },
     {
       "headline": "SA condemns US strikes on Cuba as act of aggression",
@@ -377,134 +381,74 @@
       "published_at": "2026-12-28T14:54:38+02:00"
     },
     {
-      "headline": "Hamilton the \u2018Cape lion lookalike\u2019 joins Eastern Cape reserve, creating second pride",
-      "link": "https://www.news24.com/southafrica/good-news/hamilton-the-cape-lion-lookalike-joins-eastern-cape-reserve-creating-second-pride-20261231/",
+      "headline": "Dunusa\u2019s thrift culture survives evictions, but traders struggle to adapt",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-31-dunusas-thrift-culture-survives-evictions-but-traders-struggle-to-adapt/",
       "category": "news",
       "community": false,
       "sources": [
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-31T00:00:00+02:00"
+      "published_at": "2026-12-31T12:31+02:00"
     },
     {
-      "headline": "Busiest year: Mountain rescues in Western Cape hit record 298 cases",
-      "link": "https://www.news24.com/southafrica/news/busiest-year-mountain-rescues-in-western-cape-hit-record-298-cases-20261231/",
+      "headline": "Free education needs shared funding, tighter oversight and a rethink on spending student aid",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-31-free-education-needs-shared-funding-tighter-oversight-and-a-rethink-on-spending-student-aid/",
       "category": "news",
       "community": false,
       "sources": [
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-31T00:00:00+02:00"
+      "published_at": "2026-12-31T11:56+02:00"
     },
     {
-      "headline": "The talked-about KwaZulu-Natal court cases that defined 2026",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/the-talked-about-kwazulu-natal-court-cases-that-defined-2026-20261231/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "From Charli xcx to Olivia Rodrigo: The best albums of 2026",
-      "link": "https://www.news24.com/southafrica/news/from-charli-xcx-to-olivia-rodrigo-the-best-albums-of-2026-20261231/",
+      "headline": "Readers\u2019 Wildcard Winner: IEC",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-31-readers-wildcard-winner-iec/",
       "category": "news",
       "community": false,
       "sources": [
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-31T00:00:00+02:00"
+      "published_at": "2026-12-31T11:33+02:00"
     },
     {
-      "headline": "When dogs stop barking: Toekomsrus numbed by zama zama gunfire as residents beg army to stay",
-      "link": "https://www.news24.com/southafrica/news/when-dogs-stop-barking-toekomsrus-numbed-by-zama-zama-gunfire-as-residents-beg-army-to-stay-20261231/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "More for onions and potatoes, less for meat: How food prices changed in 2026",
-      "link": "https://www.news24.com/business/economy/more-for-onions-and-potatoes-less-for-meat-how-food-prices-changed-in-2026-20261231/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "Joburg\u2019s great December exodus is over, and its restaurants are cashing in",
-      "link": "https://www.news24.com/business/companies/joburgs-great-december-exodus-is-over-and-its-restaurants-are-cashing-in-20261231/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "Trade wars, fuel shocks and AI warnings: 9 business stories that rocked SA in 2026",
-      "link": "https://www.news24.com/business/economy/trade-wars-fuel-shocks-and-ai-warnings-9-business-stories-that-rocked-sa-in-2026-20261231/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "Have a laugh: These were the funniest animal pics of the past year",
-      "link": "https://www.news24.com/life/have-a-laugh-these-were-the-funniest-animal-pics-of-the-past-year-20261231/",
+      "headline": "1947: A hidden gem in Soweto that comes with a side order of history",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-31-1947-a-hidden-gem-in-soweto-that-comes-with-a-side-order-of-history/",
       "category": "news",
       "community": false,
       "sources": [
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-31T00:00:00+02:00"
+      "published_at": "2026-12-31T11:31+02:00"
     },
     {
-      "headline": "Cheers, 2026, that\u2019s a wrap! The things that gave us that warm,  fuzzy feeling this year",
-      "link": "https://www.news24.com/life/cheers-2026-thats-a-wrap-the-things-that-gave-us-that-warm-fuzzy-feeling-this-year-20261231/",
+      "headline": "Read the newsroom",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-31-read-the-newsroom/",
       "category": "news",
       "community": false,
       "sources": [
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-31T00:00:00+02:00"
+      "published_at": "2026-12-31T11:27+02:00"
     },
     {
-      "headline": "Jozi parents: tick off your stationery list for less",
-      "link": "https://www.news24.com/brandstory/partner-content/jozi-parents-tick-off-your-stationery-list-for-less-20261231/",
+      "headline": "\u2018Worse than crisis point\u2019: Hospitals face January blood shortages as festive trauma surges",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-31-worse-than-crisis-point-hospitals-face-january-blood-shortages-as-festive-trauma-surges/",
       "category": "news",
       "community": false,
       "sources": [
-        "News24"
+        "Daily Maverick"
       ],
-      "published_at": "2026-12-31T00:00:00+02:00"
+      "published_at": "2026-12-31T11:25+02:00"
     },
     {
-      "headline": "\u2018My baby deserves peace\u2019: Sarah Langa slams online bullying after pregnancy announcement",
-      "link": "https://www.news24.com/southafrica/news/my-baby-deserves-peace-sarah-langa-slams-online-bullying-after-pregnancy-announcement-20261231/",
-      "category": "news",
+      "headline": "Bavuma\u2019s dignified, tough leadership marks good Test year for Proteas in 2026",
+      "link": "https://www.timeslive.co.za/sport/cricket/2026-12-31-bavumas-dignified-tough-leadership-marks-good-test-year-for-proteas-in-2026/",
+      "category": "sport",
       "community": false,
       "sources": [
-        "News24"
+        "TimesLIVE"
       ],
-      "published_at": "2026-12-31T00:00:00+02:00"
-    },
-    {
-      "headline": "Rand crosses R18/$ barrier as most Fed officials see the need for 2027 rate hikes",
-      "link": "https://www.news24.com/business/markets/currencies/rand-crosses-r18-barrier-as-most-fed-officials-see-the-need-for-further-rate-hikes-in-2027-20261231/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2026-12-31T00:00:00+02:00"
+      "published_at": "2026-12-31T11:29:28+02:00"
     },
     {
       "headline": "Arsenal go six points clear, Man United on the rise after second festive win",
@@ -535,6 +479,74 @@
         "News24"
       ],
       "published_at": "2026-12-31T02:00:00Z"
+    },
+    {
+      "headline": "Jansen and Mulder must bounce back as Proteas seek redemption against England",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-23-jansen-and-mulder-must-bounce-back-as-proteas-seek-redemption-against-england/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-23T18:18+02:00"
+    },
+    {
+      "headline": "England face stern test of new Fleming-Root era against in-form Proteas",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-englands-post-bazball-era-begins-with-test-tussle-against-world-champion-proteas/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-16T14:45:00+02:00"
+    },
+    {
+      "headline": "GREG BECKER | How I spent 10 hours at wet Newlands buying Test cricket tickets",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-06-promise-of-more-tickets-for-newlands-test-after-public-outcry/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-14T11:48:58+02:00"
+    },
+    {
+      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
+      "link": "https://www.ewn.co.za/2026/12/09/petersen-kaizer-chiefs-ready-for-carling-knockout-cup-final-showdown-against-orlando-pirates",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "Diamond Fields Advertiser",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T14:39:00+02:00"
+    },
+    {
+      "headline": "Jamie McGeever | Super-sized global trade imbalances are a ticking time bomb",
+      "link": "https://www.news24.com/business/opinion/jamie-mcgeever-super-sized-global-trade-imbalances-are-a-ticking-time-bomb-20261231/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-31T00:00:00+02:00"
+    },
+    {
+      "headline": "Joseph Sekhampu | Shifting AGOA posts: The world is learning to do without South Africa",
+      "link": "https://www.news24.com/opinions/columnists/joseph-sekhampu-shifting-agoa-posts-the-world-is-learning-to-do-without-south-africa-20261231/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2026-12-31T00:00:00+02:00"
     }
   ]
 }

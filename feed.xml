@@ -5,7 +5,7 @@
     <link>https://opennews-sa.pages.dev/</link>
     <description>South African headlines from 22 national &amp; community newsrooms with direct links back to publishers.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:15:26 +0200</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:15:25 +0200</lastBuildDate>
     <item>
       <title>Proteas level Test series with commanding 191-run victory over England</title>
       <link>https://www.ewn.co.za/2026/12/30/proteas-level-test-series-with-commanding-191-run-victory-over-england</link>
@@ -21,25 +21,18 @@
       <pubDate>Thu, 31 Dec 2026 09:04:01 +0200</pubDate>
     </item>
     <item>
-      <title>Klopse clash: Rival Tweede Nuwe Jaar parades head for showdown with City of Cape Town</title>
-      <link>https://athlonenews.co.za/news/2026-12-28-cape-town-gears-up-for-tweede-nuwe-jaar-parade/</link>
-      <guid isPermaLink="true">https://athlonenews.co.za/news/2026-12-28-cape-town-gears-up-for-tweede-nuwe-jaar-parade/</guid>
-      <description>Klopse clash: Rival Tweede Nuwe Jaar parades head for showdown with City of Cape Town — Source: Athlone News, News24, TimesLIVE</description>
-      <pubDate>Tue, 29 Dec 2026 04:00:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>2026 Proteas Review | Tests conquered and mace in sight, except the ICC World Cup hurdle</title>
-      <link>https://www.news24.com/sport/cricket/proteas/2026-proteas-review-tests-conquered-and-mace-in-sight-except-the-icc-world-cup-hurdle-20261231/</link>
-      <guid isPermaLink="true">https://www.news24.com/sport/cricket/proteas/2026-proteas-review-tests-conquered-and-mace-in-sight-except-the-icc-world-cup-hurdle-20261231/</guid>
-      <description>2026 Proteas Review | Tests conquered and mace in sight, except the ICC World Cup hurdle — Source: News24, TimesLIVE</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
-    </item>
-    <item>
       <title>Proteas Women clinch T20 series against India after impressive seven-wicket victory</title>
       <link>https://www.ewn.co.za/2026/12/31/proteas-women-clinch-t20-series-against-india-after-impressive-seven-wicket-victory</link>
       <guid isPermaLink="true">https://www.ewn.co.za/2026/12/31/proteas-women-clinch-t20-series-against-india-after-impressive-seven-wicket-victory</guid>
-      <description>Proteas Women clinch T20 series against India after impressive seven-wicket victory — Source: EWN, News24</description>
+      <description>Proteas Women clinch T20 series against India after impressive seven-wicket victory — Source: EWN, News24, TimesLIVE</description>
       <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
+    </item>
+    <item>
+      <title>LIVE | Premier League - Aston Villa v Liverpool</title>
+      <link>https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-chelsea-v-liverpool-20261205-0596</link>
+      <guid isPermaLink="true">https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-chelsea-v-liverpool-20261205-0596</guid>
+      <description>LIVE | Premier League - Aston Villa v Liverpool — Source: Sport24, News24, TimesLIVE</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0200</pubDate>
     </item>
     <item>
       <title>BIG READ | Can academy graduates drive Pirates and Chiefs to glory in Soweto derby Carling Knockout final?</title>
@@ -49,11 +42,18 @@
       <pubDate>Sat, 12 Dec 2026 11:16:03 +0200</pubDate>
     </item>
     <item>
-      <title>Rain settles Boxing Day epic as third Australia-New Zealand Test drawn</title>
-      <link>https://www.timeslive.co.za/sport/cricket/2026-12-30-rain-settles-boxing-day-epic-as-third-australia-new-zealand-test-drawn/</link>
-      <guid isPermaLink="true">https://www.timeslive.co.za/sport/cricket/2026-12-30-rain-settles-boxing-day-epic-as-third-australia-new-zealand-test-drawn/</guid>
-      <description>Rain settles Boxing Day epic as third Australia-New Zealand Test drawn — Source: TimesLIVE, News24</description>
-      <pubDate>Wed, 30 Dec 2026 10:53:06 +0200</pubDate>
+      <title>Trump signs bill banning Chinese car imports</title>
+      <link>https://www.ewn.co.za/2026/12/31/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years</link>
+      <guid isPermaLink="true">https://www.ewn.co.za/2026/12/31/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years</guid>
+      <description>Trump signs bill banning Chinese car imports — Source: EWN, News24</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
+    </item>
+    <item>
+      <title>Green Point Tweede Nuwe Jaar parade to go ahead despite court ban on CBD march</title>
+      <link>https://www.ewn.co.za/2026/12/31/green-point-tweede-nuwe-jaar-parade-to-go-ahead-despite-court-ban-on-cbd-march</link>
+      <guid isPermaLink="true">https://www.ewn.co.za/2026/12/31/green-point-tweede-nuwe-jaar-parade-to-go-ahead-despite-court-ban-on-cbd-march</guid>
+      <description>Green Point Tweede Nuwe Jaar parade to go ahead despite court ban on CBD march — Source: EWN, Athlone News</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
     </item>
     <item>
       <title>LIVE | Premier League - Manchester United v Sunderland</title>
@@ -68,6 +68,69 @@
       <guid isPermaLink="true">https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-tottenham-hotspur-v-arsenal-20261206-0681</guid>
       <description>LIVE | Premier League - Fulham v Arsenal — Source: Sport24, News24</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0200</pubDate>
+    </item>
+    <item>
+      <title>One dead, 11 injured in N8 crash in Bloemfontein</title>
+      <link>https://www.timeslive.co.za/news/south-africa/2026-12-31-one-dead-11-injured-in-n8-crash-in-bloemfontein/</link>
+      <guid isPermaLink="true">https://www.timeslive.co.za/news/south-africa/2026-12-31-one-dead-11-injured-in-n8-crash-in-bloemfontein/</guid>
+      <description>One dead, 11 injured in N8 crash in Bloemfontein — Source: TimesLIVE</description>
+      <pubDate>Thu, 31 Dec 2026 14:00:11 +0200</pubDate>
+    </item>
+    <item>
+      <title>Ramaphosa says 2027 must be the year change is felt by South Africans</title>
+      <link>https://www.news24.com/politics/ramaphosa-says-2027-must-be-the-year-change-is-felt-by-south-africans-20261231/</link>
+      <guid isPermaLink="true">https://www.news24.com/politics/ramaphosa-says-2027-must-be-the-year-change-is-felt-by-south-africans-20261231/</guid>
+      <description>Ramaphosa says 2027 must be the year change is felt by South Africans — Source: News24</description>
+      <pubDate>Thu, 31 Dec 2026 13:46:09 +0200</pubDate>
+    </item>
+    <item>
+      <title>Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027</title>
+      <link>https://www.timeslive.co.za/news/2026-12-31-microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/</link>
+      <guid isPermaLink="true">https://www.timeslive.co.za/news/2026-12-31-microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/</guid>
+      <description>Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 — Source: TimesLIVE</description>
+      <pubDate>Thu, 31 Dec 2026 12:30:51 +0200</pubDate>
+    </item>
+    <item>
+      <title>South Africans to welcome New Year with wet, cooler conditions</title>
+      <link>https://www.timeslive.co.za/news/south-africa/2026-12-31-south-africans-to-welcome-new-year-with-wet-cooler-conditions/</link>
+      <guid isPermaLink="true">https://www.timeslive.co.za/news/south-africa/2026-12-31-south-africans-to-welcome-new-year-with-wet-cooler-conditions/</guid>
+      <description>South Africans to welcome New Year with wet, cooler conditions — Source: TimesLIVE</description>
+      <pubDate>Thu, 31 Dec 2026 12:06:34 +0200</pubDate>
+    </item>
+    <item>
+      <title>Cuba strike was far away from 192 South Africa medical students: Motsoaledi</title>
+      <link>https://www.timeslive.co.za/news/south-africa/2026-12-31-cuba-strike-was-far-away-from-192-south-africa-medical-students-motsoaledi/</link>
+      <guid isPermaLink="true">https://www.timeslive.co.za/news/south-africa/2026-12-31-cuba-strike-was-far-away-from-192-south-africa-medical-students-motsoaledi/</guid>
+      <description>Cuba strike was far away from 192 South Africa medical students: Motsoaledi — Source: TimesLIVE</description>
+      <pubDate>Thu, 31 Dec 2026 12:01:49 +0200</pubDate>
+    </item>
+    <item>
+      <title>eThekwini residents usher in New Year with water crisis protest</title>
+      <link>https://www.timeslive.co.za/news/south-africa/2026-12-31-ethekwini-residents-usher-in-new-year-with-water-crisis-protest/</link>
+      <guid isPermaLink="true">https://www.timeslive.co.za/news/south-africa/2026-12-31-ethekwini-residents-usher-in-new-year-with-water-crisis-protest/</guid>
+      <description>eThekwini residents usher in New Year with water crisis protest — Source: TimesLIVE</description>
+      <pubDate>Thu, 31 Dec 2026 11:34:13 +0200</pubDate>
+    </item>
+    <item>
+      <title>47-year-old man arrested after deadly Dobsonville explosion</title>
+      <link>https://www.timeslive.co.za/news/south-africa/2026-12-31-a-47-year-old-man-arrested-after-deadly-dobsonville-explosion/</link>
+      <guid isPermaLink="true">https://www.timeslive.co.za/news/south-africa/2026-12-31-a-47-year-old-man-arrested-after-deadly-dobsonville-explosion/</guid>
+      <description>47-year-old man arrested after deadly Dobsonville explosion — Source: TimesLIVE</description>
+      <pubDate>Thu, 31 Dec 2026 11:24:04 +0200</pubDate>
+    </item>
+    <item>
+      <title>Ramaphosa calls 2027 'a year of action'</title>
+      <link>https://www.timeslive.co.za/politics/2026-12-31-ramaphosa-calls-2027-a-year-of-action/</link>
+      <guid isPermaLink="true">https://www.timeslive.co.za/politics/2026-12-31-ramaphosa-calls-2027-a-year-of-action/</guid>
+      <description>Ramaphosa calls 2027 'a year of action' — Source: TimesLIVE</description>
+      <pubDate>Thu, 31 Dec 2026 11:24:00 +0200</pubDate>
+    </item>
+    <item>
+      <title>Brown Mogotsi to remain behind bars despite R20 000 bail in perjury case</title>
+      <link>https://www.news24.com/southafrica/news/brown-mogotsi-to-remain-behind-bars-despite-r20-000-bail-in-perjury-case-20261231/</link>
+      <guid isPermaLink="true">https://www.news24.com/southafrica/news/brown-mogotsi-to-remain-behind-bars-despite-r20-000-bail-in-perjury-case-20261231/</guid>
+      <description>Brown Mogotsi to remain behind bars despite R20 000 bail in perjury case — Source: News24</description>
+      <pubDate>Thu, 31 Dec 2026 10:34:03 +0200</pubDate>
     </item>
     <item>
       <title>Sars stops medicine imports at Joburg airport</title>
@@ -98,88 +161,18 @@
       <pubDate>Thu, 31 Dec 2026 04:00:00 +0200</pubDate>
     </item>
     <item>
-      <title>Jamie McGeever | Super-sized global trade imbalances are a ticking time bomb</title>
-      <link>https://www.news24.com/business/opinion/jamie-mcgeever-super-sized-global-trade-imbalances-are-a-ticking-time-bomb-20261231/</link>
-      <guid isPermaLink="true">https://www.news24.com/business/opinion/jamie-mcgeever-super-sized-global-trade-imbalances-are-a-ticking-time-bomb-20261231/</guid>
-      <description>Jamie McGeever | Super-sized global trade imbalances are a ticking time bomb — Source: News24</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>Joseph Sekhampu | Shifting AGOA posts: The world is learning to do without South Africa</title>
-      <link>https://www.news24.com/opinions/columnists/joseph-sekhampu-shifting-agoa-posts-the-world-is-learning-to-do-without-south-africa-20261231/</link>
-      <guid isPermaLink="true">https://www.news24.com/opinions/columnists/joseph-sekhampu-shifting-agoa-posts-the-world-is-learning-to-do-without-south-africa-20261231/</guid>
-      <description>Joseph Sekhampu | Shifting AGOA posts: The world is learning to do without South Africa — Source: News24</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>ANALYSIS | Greylisting review: What will it take for SA to get on top of money laundering?</title>
-      <link>https://www.news24.com/opinions/analysis/analysis-greylisting-review-what-will-it-take-for-sa-to-get-on-top-of-money-laundering-20261231/</link>
-      <guid isPermaLink="true">https://www.news24.com/opinions/analysis/analysis-greylisting-review-what-will-it-take-for-sa-to-get-on-top-of-money-laundering-20261231/</guid>
-      <description>ANALYSIS | Greylisting review: What will it take for SA to get on top of money laundering? — Source: News24</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>Powerful explosion leaves trail of destruction in Soweto</title>
-      <link>https://www.ewn.co.za/2026/12/31/powerful-explosion-leaves-trail-of-destruction-in-soweto</link>
-      <guid isPermaLink="true">https://www.ewn.co.za/2026/12/31/powerful-explosion-leaves-trail-of-destruction-in-soweto</guid>
-      <description>Powerful explosion leaves trail of destruction in Soweto — Source: EWN</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>Experts toil over festive season to identify bodies linked to WC funeral parlour fraud</title>
-      <link>https://www.ewn.co.za/2026/12/31/experts-toil-over-festive-season-to-identify-bodies-linked-to-wc-funeral-parlour-fraud</link>
-      <guid isPermaLink="true">https://www.ewn.co.za/2026/12/31/experts-toil-over-festive-season-to-identify-bodies-linked-to-wc-funeral-parlour-fraud</guid>
-      <description>Experts toil over festive season to identify bodies linked to WC funeral parlour fraud — Source: EWN</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>SA’s parole system under renewed scrutiny in 2026</title>
-      <link>https://www.ewn.co.za/2026/12/31/sa-s-parole-system-under-renewed-scrutiny-in-2026</link>
-      <guid isPermaLink="true">https://www.ewn.co.za/2026/12/31/sa-s-parole-system-under-renewed-scrutiny-in-2026</guid>
-      <description>SA’s parole system under renewed scrutiny in 2026 — Source: EWN</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>50 coaches later, Chippa United has nothing to show for it</title>
-      <link>https://www.ewn.co.za/2026/12/31/50-coaches-later-chippa-united-has-nothing-to-show-for-it</link>
-      <guid isPermaLink="true">https://www.ewn.co.za/2026/12/31/50-coaches-later-chippa-united-has-nothing-to-show-for-it</guid>
-      <description>50 coaches later, Chippa United has nothing to show for it — Source: EWN</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>Thando Mngomeni to be laid to rest in Cape Town</title>
-      <link>https://www.ewn.co.za/2026/12/31/thando-mngomeni-to-be-laid-to-rest-in-cape-town</link>
-      <guid isPermaLink="true">https://www.ewn.co.za/2026/12/31/thando-mngomeni-to-be-laid-to-rest-in-cape-town</guid>
-      <description>Thando Mngomeni to be laid to rest in Cape Town — Source: EWN</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>Man (47) netted in connection with explosion that destroyed 2 homes in Soweto</title>
-      <link>https://www.ewn.co.za/2026/12/31/man-arrested-in-soweto-after-explosion-that-destroyed-2-homes</link>
-      <guid isPermaLink="true">https://www.ewn.co.za/2026/12/31/man-arrested-in-soweto-after-explosion-that-destroyed-2-homes</guid>
-      <description>Man (47) netted in connection with explosion that destroyed 2 homes in Soweto — Source: EWN</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>US military action against Cuba could further destabilise international relations: ANC</title>
-      <link>https://www.ewn.co.za/2026/12/31/us-military-action-against-cuba-could-further-destabilise-international-relations-anc</link>
-      <guid isPermaLink="true">https://www.ewn.co.za/2026/12/31/us-military-action-against-cuba-could-further-destabilise-international-relations-anc</guid>
-      <description>US military action against Cuba could further destabilise international relations: ANC — Source: EWN</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
-    </item>
-    <item>
-      <title>Simelane takes aim at CoCT over its failure to upgrade informal settlements</title>
-      <link>https://www.ewn.co.za/2026/12/31/simelane-takes-aim-at-coct-over-its-failure-to-upgrade-informal-settlements</link>
-      <guid isPermaLink="true">https://www.ewn.co.za/2026/12/31/simelane-takes-aim-at-coct-over-its-failure-to-upgrade-informal-settlements</guid>
-      <description>Simelane takes aim at CoCT over its failure to upgrade informal settlements — Source: EWN</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
-    </item>
-    <item>
       <title>Nine killed in suspected zama zama shooting on West Rand</title>
       <link>https://www.ewn.co.za/2026/12/23/police-at-scene-of-suspected-mass-shooting-in-joburgs-west-rand</link>
       <guid isPermaLink="true">https://www.ewn.co.za/2026/12/23/police-at-scene-of-suspected-mass-shooting-in-joburgs-west-rand</guid>
       <description>Nine killed in suspected zama zama shooting on West Rand — Source: EWN, TimesLIVE, News24</description>
       <pubDate>Wed, 23 Dec 2026 14:02:42 +0200</pubDate>
+    </item>
+    <item>
+      <title>Special official funeral service for renowned poet, liberation struggle veteran Wally Serote</title>
+      <link>https://www.ewn.co.za/2026/12/22/special-official-funeral-service-for-renowned-poet-liberation-struggle-veteran-wally-serote</link>
+      <guid isPermaLink="true">https://www.ewn.co.za/2026/12/22/special-official-funeral-service-for-renowned-poet-liberation-struggle-veteran-wally-serote</guid>
+      <description>Special official funeral service for renowned poet, liberation struggle veteran Wally Serote — Source: EWN, TimesLIVE, News24</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0200</pubDate>
     </item>
     <item>
       <title>Mabuyane reshuffles Eastern Cape cabinet as ANC acknowledges service delivery failures</title>
@@ -203,11 +196,11 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0200</pubDate>
     </item>
     <item>
-      <title>ANC mourns liberation stalwart and celebrated poet Wally Serote</title>
-      <link>https://www.ewn.co.za/2026/12/15/anc-mourns-death-of-anti-apartheid-stalwart-and-poet-dr-mongane-wally-serote</link>
-      <guid isPermaLink="true">https://www.ewn.co.za/2026/12/15/anc-mourns-death-of-anti-apartheid-stalwart-and-poet-dr-mongane-wally-serote</guid>
-      <description>ANC mourns liberation stalwart and celebrated poet Wally Serote — Source: EWN, TimesLIVE, News24</description>
-      <pubDate>Tue, 15 Dec 2026 13:58:05 +0200</pubDate>
+      <title>ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case</title>
+      <link>https://www.dailymaverick.co.za/article/2026-12-15-concourt-rules-parts-of-sexual-offences-act-unconstitutional-in-landmark-rape-laws-case/</link>
+      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-15-concourt-rules-parts-of-sexual-offences-act-unconstitutional-in-landmark-rape-laws-case/</guid>
+      <description>ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case — Source: Daily Maverick, EWN, News24</description>
+      <pubDate>Tue, 15 Dec 2026 17:10:00 +0200</pubDate>
     </item>
     <item>
       <title>Pakistan PM sends condolences after militants killed two South Africans</title>
@@ -217,6 +210,13 @@
       <pubDate>Tue, 08 Dec 2026 11:54:25 +0200</pubDate>
     </item>
     <item>
+      <title>Tesla, SpaceX call off merger talks over valuation deadlock</title>
+      <link>https://www.news24.com/business/tech/tesla-spacex-call-off-merger-talks-over-valuation-deadlock-20261207-0769</link>
+      <guid isPermaLink="true">https://www.news24.com/business/tech/tesla-spacex-call-off-merger-talks-over-valuation-deadlock-20261207-0769</guid>
+      <description>Tesla, SpaceX call off merger talks over valuation deadlock — Source: Fin24, TimesLIVE, News24</description>
+      <pubDate>Mon, 07 Dec 2026 14:53:19 +0200</pubDate>
+    </item>
+    <item>
       <title>Wall Street's 23-hour trading era ramps up pressure on rivals</title>
       <link>https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/</link>
       <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/</guid>
@@ -224,11 +224,11 @@
       <pubDate>Mon, 07 Dec 2026 10:59:04 +0200</pubDate>
     </item>
     <item>
-      <title>South Africa's Transnet declares force majeure after cybersecurity incident</title>
-      <link>https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/</link>
-      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/</guid>
-      <description>South Africa's Transnet declares force majeure after cybersecurity incident — Source: Daily Maverick, TimesLIVE, News24</description>
-      <pubDate>Sun, 06 Dec 2026 21:42:00 +0200</pubDate>
+      <title>Klopse clash: Rival Tweede Nuwe Jaar parades head for showdown with City of Cape Town</title>
+      <link>https://www.news24.com/southafrica/news/klopse-turf-war-rival-tweede-nuwe-jaar-parades-head-for-showdown-with-city-of-cape-town-20261229/</link>
+      <guid isPermaLink="true">https://www.news24.com/southafrica/news/klopse-turf-war-rival-tweede-nuwe-jaar-parades-head-for-showdown-with-city-of-cape-town-20261229/</guid>
+      <description>Klopse clash: Rival Tweede Nuwe Jaar parades head for showdown with City of Cape Town — Source: News24, TimesLIVE</description>
+      <pubDate>Tue, 29 Dec 2026 04:00:00 +0200</pubDate>
     </item>
     <item>
       <title>SA condemns US strikes on Cuba as act of aggression</title>
@@ -245,46 +245,46 @@
       <pubDate>Mon, 28 Dec 2026 14:54:38 +0200</pubDate>
     </item>
     <item>
-      <title>Hamilton the ‘Cape lion lookalike’ joins Eastern Cape reserve, creating second pride</title>
-      <link>https://www.news24.com/southafrica/good-news/hamilton-the-cape-lion-lookalike-joins-eastern-cape-reserve-creating-second-pride-20261231/</link>
-      <guid isPermaLink="true">https://www.news24.com/southafrica/good-news/hamilton-the-cape-lion-lookalike-joins-eastern-cape-reserve-creating-second-pride-20261231/</guid>
-      <description>Hamilton the ‘Cape lion lookalike’ joins Eastern Cape reserve, creating second pride — Source: News24</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
+      <title>Dunusa’s thrift culture survives evictions, but traders struggle to adapt</title>
+      <link>https://www.dailymaverick.co.za/article/2026-12-31-dunusas-thrift-culture-survives-evictions-but-traders-struggle-to-adapt/</link>
+      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-31-dunusas-thrift-culture-survives-evictions-but-traders-struggle-to-adapt/</guid>
+      <description>Dunusa’s thrift culture survives evictions, but traders struggle to adapt — Source: Daily Maverick</description>
+      <pubDate>Thu, 31 Dec 2026 12:31:00 +0200</pubDate>
     </item>
     <item>
-      <title>Busiest year: Mountain rescues in Western Cape hit record 298 cases</title>
-      <link>https://www.news24.com/southafrica/news/busiest-year-mountain-rescues-in-western-cape-hit-record-298-cases-20261231/</link>
-      <guid isPermaLink="true">https://www.news24.com/southafrica/news/busiest-year-mountain-rescues-in-western-cape-hit-record-298-cases-20261231/</guid>
-      <description>Busiest year: Mountain rescues in Western Cape hit record 298 cases — Source: News24</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
+      <title>Free education needs shared funding, tighter oversight and a rethink on spending student aid</title>
+      <link>https://www.dailymaverick.co.za/opinionista/2026-12-31-free-education-needs-shared-funding-tighter-oversight-and-a-rethink-on-spending-student-aid/</link>
+      <guid isPermaLink="true">https://www.dailymaverick.co.za/opinionista/2026-12-31-free-education-needs-shared-funding-tighter-oversight-and-a-rethink-on-spending-student-aid/</guid>
+      <description>Free education needs shared funding, tighter oversight and a rethink on spending student aid — Source: Daily Maverick</description>
+      <pubDate>Thu, 31 Dec 2026 11:56:00 +0200</pubDate>
     </item>
     <item>
-      <title>The talked-about KwaZulu-Natal court cases that defined 2026</title>
-      <link>https://www.news24.com/southafrica/crime-and-courts/the-talked-about-kwazulu-natal-court-cases-that-defined-2026-20261231/</link>
-      <guid isPermaLink="true">https://www.news24.com/southafrica/crime-and-courts/the-talked-about-kwazulu-natal-court-cases-that-defined-2026-20261231/</guid>
-      <description>The talked-about KwaZulu-Natal court cases that defined 2026 — Source: News24</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
+      <title>Readers’ Wildcard Winner: IEC</title>
+      <link>https://www.dailymaverick.co.za/article/2026-12-31-readers-wildcard-winner-iec/</link>
+      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-31-readers-wildcard-winner-iec/</guid>
+      <description>Readers’ Wildcard Winner: IEC — Source: Daily Maverick</description>
+      <pubDate>Thu, 31 Dec 2026 11:33:00 +0200</pubDate>
     </item>
     <item>
-      <title>From Charli xcx to Olivia Rodrigo: The best albums of 2026</title>
-      <link>https://www.news24.com/southafrica/news/from-charli-xcx-to-olivia-rodrigo-the-best-albums-of-2026-20261231/</link>
-      <guid isPermaLink="true">https://www.news24.com/southafrica/news/from-charli-xcx-to-olivia-rodrigo-the-best-albums-of-2026-20261231/</guid>
-      <description>From Charli xcx to Olivia Rodrigo: The best albums of 2026 — Source: News24</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
+      <title>1947: A hidden gem in Soweto that comes with a side order of history</title>
+      <link>https://www.dailymaverick.co.za/article/2026-12-31-1947-a-hidden-gem-in-soweto-that-comes-with-a-side-order-of-history/</link>
+      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-31-1947-a-hidden-gem-in-soweto-that-comes-with-a-side-order-of-history/</guid>
+      <description>1947: A hidden gem in Soweto that comes with a side order of history — Source: Daily Maverick</description>
+      <pubDate>Thu, 31 Dec 2026 11:31:00 +0200</pubDate>
     </item>
     <item>
-      <title>When dogs stop barking: Toekomsrus numbed by zama zama gunfire as residents beg army to stay</title>
-      <link>https://www.news24.com/southafrica/news/when-dogs-stop-barking-toekomsrus-numbed-by-zama-zama-gunfire-as-residents-beg-army-to-stay-20261231/</link>
-      <guid isPermaLink="true">https://www.news24.com/southafrica/news/when-dogs-stop-barking-toekomsrus-numbed-by-zama-zama-gunfire-as-residents-beg-army-to-stay-20261231/</guid>
-      <description>When dogs stop barking: Toekomsrus numbed by zama zama gunfire as residents beg army to stay — Source: News24</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
+      <title>Read the newsroom</title>
+      <link>https://www.dailymaverick.co.za/article/2026-12-31-read-the-newsroom/</link>
+      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-31-read-the-newsroom/</guid>
+      <description>Read the newsroom — Source: Daily Maverick</description>
+      <pubDate>Thu, 31 Dec 2026 11:27:00 +0200</pubDate>
     </item>
     <item>
-      <title>More for onions and potatoes, less for meat: How food prices changed in 2026</title>
-      <link>https://www.news24.com/business/economy/more-for-onions-and-potatoes-less-for-meat-how-food-prices-changed-in-2026-20261231/</link>
-      <guid isPermaLink="true">https://www.news24.com/business/economy/more-for-onions-and-potatoes-less-for-meat-how-food-prices-changed-in-2026-20261231/</guid>
-      <description>More for onions and potatoes, less for meat: How food prices changed in 2026 — Source: News24</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0200</pubDate>
+      <title>‘Worse than crisis point’: Hospitals face January blood shortages as festive trauma surges</title>
+      <link>https://www.dailymaverick.co.za/article/2026-12-31-worse-than-crisis-point-hospitals-face-january-blood-shortages-as-festive-trauma-surges/</link>
+      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-12-31-worse-than-crisis-point-hospitals-face-january-blood-shortages-as-festive-trauma-surges/</guid>
+      <description>‘Worse than crisis point’: Hospitals face January blood shortages as festive trauma surges — Source: Daily Maverick</description>
+      <pubDate>Thu, 31 Dec 2026 11:25:00 +0200</pubDate>
     </item>
   </channel>
 </rss>
