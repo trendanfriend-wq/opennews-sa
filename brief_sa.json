@@ -1,20 +1,8 @@
 {
-  "generated_at": "2027-01-01T14:15:28.338659+02:00",
-  "sa_count": 368,
-  "hero_headline": "England ponder changes for series-deciding third Test against Proteas",
+  "generated_at": "2027-01-01T18:15:46.868727+02:00",
+  "sa_count": 375,
+  "hero_headline": "Two killed in Soweto building collapse",
   "sa_top": [
-    {
-      "headline": "England ponder changes for series-deciding third Test against Proteas",
-      "link": "https://www.ewn.co.za/2026/12/17/bavuma-returns-as-proteas-prepare-for-england-test-series",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-31T16:07:24+02:00"
-    },
     {
       "headline": "Two killed in Soweto building collapse",
       "link": "https://www.ewn.co.za/2026/12/31/2-people-killed-in-building-collapse-involving-2-homes-in-soweto",
@@ -26,6 +14,18 @@
         "News24"
       ],
       "published_at": "2026-12-31T09:04:01+02:00"
+    },
+    {
+      "headline": "England ponder changes for series-deciding third Test against Proteas",
+      "link": "https://www.ewn.co.za/2026/12/17/bavuma-returns-as-proteas-prepare-for-england-test-series",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-31T16:07:24+02:00"
     },
     {
       "headline": "Proteas Women clinch T20 series against India after impressive seven-wicket victory",
@@ -63,19 +63,6 @@
       "published_at": "2026-12-30T00:00:00+02:00"
     },
     {
-      "headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
-      "link": "https://www.ewn.co.za/2026/12/12/orlando-pirates-retain-carling-knockout-cup-after-3-1-soweto-derby-victory-over-kaizer-chiefs",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "EWN",
-        "Daily Maverick",
-        "Diamond Fields Advertiser",
-        "News24"
-      ],
-      "published_at": "2026-12-12T11:42:56.808Z"
-    },
-    {
       "headline": "Proteas level Test series with commanding 191-run victory over England",
       "link": "https://www.ewn.co.za/2026/12/30/proteas-level-test-series-with-commanding-191-run-victory-over-england",
       "category": "sport",
@@ -86,6 +73,27 @@
         "News24"
       ],
       "published_at": "2026-12-30T00:00:00+02:00"
+    },
+    {
+      "headline": "Under Investigation: Brown Mogotsi to face Pretoria court in March",
+      "link": "https://www.ewn.co.za/2027/01/01/under-investigation-brown-mogotsi-to-face-pretoria-court-in-march",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE"
+      ],
+      "published_at": "2027-01-01T00:00:00+02:00"
+    },
+    {
+      "headline": "Gold suffers its worst year since 2013 - but what does the new year hold?",
+      "link": "https://www.news24.com/business/markets/commodities/gold-suffers-its-worst-year-since-2013-but-what-does-the-new-year-hold-20270101/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-01T13:52:53.372Z"
     },
     {
       "headline": "Eastern Cape private farmer donates his land as refuge for endangered Amatola toad",
@@ -168,36 +176,6 @@
       "published_at": "2027-01-01T09:09:52+02:00"
     },
     {
-      "headline": "Dobsonville explosion: Neighbours claim blast house was \u2018a hideout for dangerous criminals\u2019",
-      "link": "https://www.news24.com/southafrica/news/dobsonville-explosion-neighbours-claim-blast-house-was-a-hideout-for-dangerous-criminals-20270101/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2027-01-01T02:00:00Z"
-    },
-    {
-      "headline": "\u2018We are exceptionally afraid\u2019: Protests could derail 2027 start at SA\u2019s 26 universities",
-      "link": "https://www.news24.com/southafrica/education/we-are-exceptionally-afraid-protests-could-derail-2027-start-at-sas-26-universities-20270101/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2027-01-01T02:00:00Z"
-    },
-    {
-      "headline": "Adriaan Basson | 10 questions that will shape 2027",
-      "link": "https://www.news24.com/opinions/columnists/adriaan-basson-10-questions-that-will-shape-2027-20270101/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2027-01-01T02:00:00Z"
-    },
-    {
       "headline": "Klopse clash: Rival Tweede Nuwe Jaar parades head for showdown with City of Cape Town",
       "link": "https://athlonenews.co.za/news/2026-12-28-cape-town-gears-up-for-tweede-nuwe-jaar-parade/",
       "category": "news",
@@ -208,18 +186,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-29T02:00:00Z"
-    },
-    {
-      "headline": "Special official funeral service for renowned poet, liberation struggle veteran Wally Serote",
-      "link": "https://www.ewn.co.za/2026/12/22/special-official-funeral-service-for-renowned-poet-liberation-struggle-veteran-wally-serote",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-22T00:00:00+02:00"
     },
     {
       "headline": "Mabuyane reshuffles Eastern Cape cabinet as ANC acknowledges service delivery failures",
@@ -234,6 +200,18 @@
       "published_at": "2026-12-21T20:30:15+02:00"
     },
     {
+      "headline": "Brown Mogotsi\u2019s R10 000 bail bid hangs in balance as court reserves judgment",
+      "link": "https://www.ewn.co.za/2026/12/15/mogotsi-back-in-court-for-bail-bid-in-madlanga-commission-related-case",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-21T10:46:10.002Z"
+    },
+    {
       "headline": "Third time unlucky: Court rejects Fannie Nkosi\u2019s latest bid for bail",
       "link": "https://www.ewn.co.za/2026/12/18/court-dismisses-fannie-nkosi-s-latest-bail-bid",
       "category": "crime",
@@ -244,6 +222,18 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-18T00:00:00+02:00"
+    },
+    {
+      "headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
+      "link": "https://www.ewn.co.za/2026/12/15/anc-mourns-death-of-anti-apartheid-stalwart-and-poet-dr-mongane-wally-serote",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-15T13:58:05+02:00"
     },
     {
       "headline": "Pakistan PM sends condolences after militants killed two South Africans",
@@ -294,17 +284,6 @@
       "published_at": "2026-12-06T19:52:13+02:00"
     },
     {
-      "headline": "LIVE | Premier League - Manchester United v Sunderland",
-      "link": "https://www.news24.com/test/live-champions-league-manchester-united-v-rb-leipzig-20261207-1156",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Sport24",
-        "News24"
-      ],
-      "published_at": "2026-12-30T00:00:00+02:00"
-    },
-    {
       "headline": "LIVE | Premier League - Fulham v Arsenal",
       "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-tottenham-hotspur-v-arsenal-20261206-0681",
       "category": "politics",
@@ -314,6 +293,26 @@
         "News24"
       ],
       "published_at": "2026-12-30T00:00:00+02:00"
+    },
+    {
+      "headline": "Pollard at 10 a concern for Stormers in sold-out derby: \u2018He\u2019s excellent at game management\u2019",
+      "link": "https://www.news24.com/sport/rugby/urc/pollard-at-10-a-concern-for-stormers-in-sold-out-derby-hes-excellent-at-game-management-20270101/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-01T15:24:14.146Z"
+    },
+    {
+      "headline": "How much spin is enough for the Proteas?",
+      "link": "https://www.timeslive.co.za/sport/cricket/2027-01-01-how-much-spin-is-enough-for-the-proteas/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2027-01-01T16:59:11+02:00"
     },
     {
       "headline": "Teenager JJ Gabriel joins Real Madrid after Manchester United exit\u200b",
@@ -348,18 +347,6 @@
       "published_at": "2026-12-16T14:45:00+02:00"
     },
     {
-      "headline": "Key facts about Sundowns\u2019 opponents PSG ahead of Intercontinental final",
-      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-16T12:30:00+02:00"
-    },
-    {
       "headline": "GREG BECKER | How I spent 10 hours at wet Newlands buying Test cricket tickets",
       "link": "https://www.dailymaverick.co.za/article/2026-12-06-promise-of-more-tickets-for-newlands-test-after-public-outcry/",
       "category": "sport",
@@ -370,6 +357,60 @@
         "News24"
       ],
       "published_at": "2026-12-14T11:48:58+02:00"
+    },
+    {
+      "headline": "Makhaula returns in Pirates surprise for Durban final against Chiefs",
+      "link": "https://www.ewn.co.za/2026/12/09/petersen-kaizer-chiefs-ready-for-carling-knockout-cup-final-showdown-against-orlando-pirates",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "Diamond Fields Advertiser",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-12T14:39:00+02:00"
+    },
+    {
+      "headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-11-chiefs-and-pirates-clash-in-mega-knockout-cup-final/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "Daily Maverick",
+        "Diamond Fields Advertiser",
+        "News24"
+      ],
+      "published_at": "2026-12-12T11:42:56.808Z"
+    },
+    {
+      "headline": "Dobsonville explosion: Neighbours claim blast house was \u2018a hideout for dangerous criminals\u2019",
+      "link": "https://www.news24.com/southafrica/news/dobsonville-explosion-neighbours-claim-blast-house-was-a-hideout-for-dangerous-criminals-20270101/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-01T02:00:00Z"
+    },
+    {
+      "headline": "\u2018We are exceptionally afraid\u2019: Protests could derail 2027 start at SA\u2019s 26 universities",
+      "link": "https://www.news24.com/southafrica/education/we-are-exceptionally-afraid-protests-could-derail-2027-start-at-sas-26-universities-20270101/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-01T02:00:00Z"
+    },
+    {
+      "headline": "Adriaan Basson | 10 questions that will shape 2027",
+      "link": "https://www.news24.com/opinions/columnists/adriaan-basson-10-questions-that-will-shape-2027-20270101/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-01T02:00:00Z"
     },
     {
       "headline": "Wandile Sihlobo | The disconnect between sentiment and activity in SA agriculture",
@@ -452,6 +493,26 @@
       "published_at": "2027-01-01T00:00:00+02:00"
     },
     {
+      "headline": "Lost and frightened: SPCA urges Capetonians to catch out for spooked animals",
+      "link": "https://www.ewn.co.za/2027/01/01/lost-and-frightened-spca-urges-capetonians-to-catch-out-for-spooked-animals",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2027-01-01T00:00:00+02:00"
+    },
+    {
+      "headline": "Soweto blast: CoJ steps up to figure out recovery plan",
+      "link": "https://www.ewn.co.za/2027/01/01/soweto-blast-coj-steps-up-to-figure-our-recovery-plan",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN"
+      ],
+      "published_at": "2027-01-01T00:00:00+02:00"
+    },
+    {
       "headline": "2026 WRAP| Homegrown Premier Soccer League goes global... in its 30th year",
       "link": "https://www.news24.com/sport/soccer/psl/2026-wrap-homegrown-premier-soccer-league-goes-global-in-its-30th-year-20261231/",
       "category": "politics",
@@ -462,84 +523,24 @@
       "published_at": "2026-12-31T19:02:07.244Z"
     },
     {
-      "headline": "Bitcoin\u2019s worst year since 2022: analysts cut 2027 forecasts",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-31-bitcoins-worst-year-since-2022-analysts-cut-2027-forecasts/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-31T17:51:43+02:00"
-    },
-    {
-      "headline": "Tau calls AGOA removal \u2018regrettable\u2019; others use much stronger language",
-      "link": "https://www.news24.com/business/economy/tau-calls-agoa-removal-regrettable-others-use-much-stronger-language-20261231/",
-      "category": "business",
+      "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
+      "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
+      "category": "sport",
       "community": false,
       "sources": [
         "News24"
       ],
-      "published_at": "2026-12-31T15:31:34.941Z"
+      "published_at": "2027-01-03T00:00:00+02:00"
     },
     {
-      "headline": "CHRIS VICK | Why SA\u2019s solidarity with Cuba is muscle memory, not Cold War nostalgia",
-      "link": "https://www.timeslive.co.za/opinion/2026-12-31-chris-vick-why-sas-solidarity-with-cuba-is-muscle-memory-not-cold-war-nostalgia/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-31T16:42:00+02:00"
-    },
-    {
-      "headline": "Troubled Msunduzi undertakes crackdown on defaulting councillors, confirms News24 expos\u00e9",
-      "link": "https://www.news24.com/politics/troubled-msunduzi-undertakes-crackdown-on-defaulting-councillors-confirms-news24-expose-20261231/",
-      "category": "news",
+      "headline": "Cape Town man alleges soldiers looking for drugs beat him over 2 crates of beer",
+      "link": "https://www.news24.com/southafrica/crime-and-courts/cape-town-man-alleges-soldiers-looking-for-drugs-beat-him-over-2-crates-of-beer-20270101/",
+      "category": "crime",
       "community": false,
       "sources": [
         "News24"
       ],
-      "published_at": "2026-12-31T14:12:18.783Z"
-    },
-    {
-      "headline": "Starting 2027 with prayer \u2018integral\u2019, Hle says ahead of worship concert",
-      "link": "https://www.timeslive.co.za/tshisa-live/2026-12-31-starting-2027-with-prayer-integral-hle-says-ahead-of-worship-concert/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-31T15:34:41+02:00"
-    },
-    {
-      "headline": "Brown Mogotsi gets R20,000 bail in Madlanga matter but will stay in jail",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-31-brown-mogotsi-gets-r20000-bail-in-madlanga-matter-but-will-stay-in-jail/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-31T15:26:11+02:00"
-    },
-    {
-      "headline": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach",
-      "link": "https://www.timeslive.co.za/news/business/2026-12-31-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-31T15:15:08+02:00"
-    },
-    {
-      "headline": "Lessons, grace and big goals: Mzansi stars share their 2027 resolutions",
-      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-31-lessons-grace-and-big-goals-mzansi-stars-share-their-2027-resolutions/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-31T14:25:47+02:00"
+      "published_at": "2027-01-01T00:00:00+02:00"
     }
   ]
 }
