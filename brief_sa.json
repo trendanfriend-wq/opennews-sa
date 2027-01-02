@@ -1,8 +1,20 @@
 {
-  "generated_at": "2027-01-02T02:15:25.699573+02:00",
-  "sa_count": 353,
-  "hero_headline": "England ponder changes for series-deciding third Test against Proteas",
+  "generated_at": "2027-01-02T06:15:25.574184+02:00",
+  "sa_count": 357,
+  "hero_headline": "Two killed in Soweto building collapse",
   "sa_top": [
+    {
+      "headline": "Two killed in Soweto building collapse",
+      "link": "https://www.ewn.co.za/2026/12/15/at-least-19-killed-in-east-dr-congo-building-collapse",
+      "category": "crime",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-31T09:04:01+02:00"
+    },
     {
       "headline": "England ponder changes for series-deciding third Test against Proteas",
       "link": "https://www.ewn.co.za/2026/12/17/bavuma-returns-as-proteas-prepare-for-england-test-series",
@@ -38,7 +50,7 @@
       "published_at": "2027-01-01T19:03:08+02:00"
     },
     {
-      "headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
+      "headline": "BIG READ | Can academy graduates drive Pirates and Chiefs to glory in Soweto derby Carling Knockout final?",
       "link": "https://www.ewn.co.za/2026/12/12/orlando-pirates-retain-carling-knockout-cup-after-3-1-soweto-derby-victory-over-kaizer-chiefs",
       "category": "sport",
       "community": false,
@@ -48,7 +60,19 @@
         "Diamond Fields Advertiser",
         "News24"
       ],
-      "published_at": "2026-12-12T11:42:56.808Z"
+      "published_at": "2026-12-12T09:16:03.962Z"
+    },
+    {
+      "headline": "Proteas Women clinch T20 series against India after impressive seven-wicket victory",
+      "link": "https://www.ewn.co.za/2026/12/31/proteas-women-clinch-t20-series-against-india-after-impressive-seven-wicket-victory",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-31T00:00:00+02:00"
     },
     {
       "headline": "King Misuzulu\u2019s first wife dies days after the death of his brother",
@@ -73,15 +97,24 @@
       "published_at": "2027-01-01T00:00:00+02:00"
     },
     {
-      "headline": "Two people killed in Joburg building collapse",
-      "link": "https://www.ewn.co.za/2026/12/15/at-least-19-killed-in-east-dr-congo-building-collapse",
-      "category": "crime",
+      "headline": "Six years of red flags: Ramaphosa orders SIU to investigate R370 SRD grants",
+      "link": "https://www.news24.com/business/economy/six-years-of-red-flags-ramaphosa-orders-siu-to-investigate-r370-srd-grants-20270102/",
+      "category": "politics",
       "community": false,
       "sources": [
-        "EWN",
         "News24"
       ],
-      "published_at": "2026-12-31T04:30:03.881Z"
+      "published_at": "2027-01-02T02:00:00Z"
+    },
+    {
+      "headline": "What Department of Basic Education must prioritise this year, according to experts",
+      "link": "https://www.news24.com/southafrica/education/what-department-of-basic-education-must-prioritise-this-year-according-to-experts-20270102/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-02T02:00:00Z"
     },
     {
       "headline": "Queen Ntokozo kaMayisela\u2019s \u2018enduring legacy\u2019 hailed as tributes pour in",
@@ -92,28 +125,6 @@
         "News24"
       ],
       "published_at": "2027-01-01T16:54:17.327Z"
-    },
-    {
-      "headline": "Gold suffers its worst year since 2013 - but what does the new year hold?",
-      "link": "https://www.news24.com/business/markets/commodities/gold-suffers-its-worst-year-since-2013-but-what-does-the-new-year-hold-20270101/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2027-01-01T13:52:53.372Z"
-    },
-    {
-      "headline": "LIVE | Premier League - Aston Villa v Liverpool",
-      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-chelsea-v-liverpool-20261205-0596",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Sport24",
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-30T00:00:00+02:00"
     },
     {
       "headline": "Klopse clash: Rival Tweede Nuwe Jaar parades head for showdown with City of Cape Town",
@@ -152,6 +163,18 @@
       "published_at": "2026-12-21T20:30:15+02:00"
     },
     {
+      "headline": "LIVE | Premier League: Liverpool v Tottenham Hotspur",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-tottenham-hotspur-v-arsenal-20261206-0681",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Sport24",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-19T00:00:00+02:00"
+    },
+    {
       "headline": "Third time unlucky: Court rejects Fannie Nkosi\u2019s latest bid for bail",
       "link": "https://www.ewn.co.za/2026/12/18/court-dismisses-fannie-nkosi-s-latest-bail-bid",
       "category": "crime",
@@ -162,18 +185,6 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-18T00:00:00+02:00"
-    },
-    {
-      "headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-concourt-rules-parts-of-sexual-offences-act-unconstitutional-in-landmark-rape-laws-case/",
-      "category": "crime",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-15T17:10+02:00"
     },
     {
       "headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
@@ -224,6 +235,18 @@
       "published_at": "2026-12-07T10:59:04+02:00"
     },
     {
+      "headline": "\u2018Bittersweet\u2019 for Blitzboks after Cape Town Sevens final disaster",
+      "link": "https://dfa.co.za/sport/2026-12-04-blitzboks-need-consistency-to-defend-cape-town-sevens-title/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "Diamond Fields Advertiser",
+        "News24",
+        "TimesLIVE"
+      ],
+      "published_at": "2026-12-06T19:52:13+02:00"
+    },
+    {
       "headline": "Experts toil over festive season to identify bodies linked to WC funeral parlour fraud",
       "link": "https://www.ewn.co.za/2026/12/31/experts-toil-over-festive-season-to-identify-bodies-linked-to-wc-funeral-parlour-fraud",
       "category": "crime",
@@ -235,24 +258,64 @@
       "published_at": "2026-12-31T00:00:00+02:00"
     },
     {
-      "headline": "Pollard at 10 a concern for Stormers in sold-out derby: \u2018He\u2019s excellent at game management\u2019",
-      "link": "https://www.news24.com/sport/rugby/urc/pollard-at-10-a-concern-for-stormers-in-sold-out-derby-hes-excellent-at-game-management-20270101/",
+      "headline": "\u2018We love Xolani\u2019: Tembisa residents embrace their new drug-busting councillor",
+      "link": "https://www.news24.com/southafrica/news/we-love-xolani-tembisa-residents-embrace-their-new-drug-busting-councillor-20270102/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-02T00:00:00+02:00"
+    },
+    {
+      "headline": "Pok\u00e9mon Go for nature? This app asks players to spot the real thing",
+      "link": "https://www.news24.com/southafrica/news/pokemon-go-for-nature-this-app-asks-players-to-spot-the-real-thing-20270102/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-02T00:00:00+02:00"
+    },
+    {
+      "headline": "Wendy Knowler | Suitcase travelled the world solo for 18 days - how you can prevent it",
+      "link": "https://www.news24.com/business/consumer-lookout/wendy-knowler-suitcase-travelled-the-world-solo-for-18-days-how-you-can-prevent-it-20270102/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-02T00:00:00+02:00"
+    },
+    {
+      "headline": "What world investors fear most in 2027",
+      "link": "https://www.news24.com/business/investing/what-world-investors-fear-most-in-2027-20270102/",
+      "category": "business",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-02T00:00:00+02:00"
+    },
+    {
+      "headline": "The world\u2019s youngest self-made female billionaire at the heart of the Kalshi controversy",
+      "link": "https://www.news24.com/life/the-worlds-youngest-self-made-female-billionaire-at-the-heart-of-the-kalshi-controversy-20270102/",
+      "category": "world",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-02T00:00:00+02:00"
+    },
+    {
+      "headline": "The Newlands spin route: It counts for little if Proteas don\u2019t get runs on the board",
+      "link": "https://www.news24.com/sport/cricket/proteas/the-newlands-spin-route-it-counts-for-little-if-proteas-dont-get-runs-on-the-board-20270102/",
       "category": "sport",
       "community": false,
       "sources": [
         "News24"
       ],
-      "published_at": "2027-01-01T15:24:14.146Z"
-    },
-    {
-      "headline": "How much spin is enough for the Proteas?",
-      "link": "https://www.timeslive.co.za/sport/cricket/2027-01-01-how-much-spin-is-enough-for-the-proteas/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2027-01-01T16:59:11+02:00"
+      "published_at": "2027-01-02T03:00:01Z"
     },
     {
       "headline": "Proteas level Test series with commanding 191-run victory over England",
@@ -267,30 +330,6 @@
       "published_at": "2026-12-30T00:00:00+02:00"
     },
     {
-      "headline": "England face stern test of new Fleming-Root era against in-form Proteas",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-englands-post-bazball-era-begins-with-test-tussle-against-world-champion-proteas/",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-16T14:45:00+02:00"
-    },
-    {
-      "headline": "Key facts about Sundowns\u2019 opponents PSG ahead of Intercontinental final",
-      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-16T12:30:00+02:00"
-    },
-    {
       "headline": "GREG BECKER | How I spent 10 hours at wet Newlands buying Test cricket tickets",
       "link": "https://www.dailymaverick.co.za/article/2026-12-06-promise-of-more-tickets-for-newlands-test-after-public-outcry/",
       "category": "sport",
@@ -303,15 +342,14 @@
       "published_at": "2026-12-14T11:48:58+02:00"
     },
     {
-      "headline": "Proteas Women clinch T20 series against India after impressive seven-wicket victory",
-      "link": "https://www.ewn.co.za/2026/12/31/proteas-women-clinch-t20-series-against-india-after-impressive-seven-wicket-victory",
-      "category": "sport",
+      "headline": "Gold suffers its worst year since 2013 - but what does the new year hold?",
+      "link": "https://www.news24.com/business/markets/commodities/gold-suffers-its-worst-year-since-2013-but-what-does-the-new-year-hold-20270101/",
+      "category": "business",
       "community": false,
       "sources": [
-        "EWN",
-        "TimesLIVE"
+        "News24"
       ],
-      "published_at": "2026-12-31T00:00:00+02:00"
+      "published_at": "2027-01-01T13:52:53.372Z"
     },
     {
       "headline": "Eastern Cape private farmer donates his land as refuge for endangered Amatola toad",
@@ -394,36 +432,6 @@
       "published_at": "2027-01-01T09:09:52+02:00"
     },
     {
-      "headline": "Dobsonville explosion: Neighbours claim blast house was \u2018a hideout for dangerous criminals\u2019",
-      "link": "https://www.news24.com/southafrica/news/dobsonville-explosion-neighbours-claim-blast-house-was-a-hideout-for-dangerous-criminals-20270101/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2027-01-01T02:00:00Z"
-    },
-    {
-      "headline": "\u2018We are exceptionally afraid\u2019: Protests could derail 2027 start at SA\u2019s 26 universities",
-      "link": "https://www.news24.com/southafrica/education/we-are-exceptionally-afraid-protests-could-derail-2027-start-at-sas-26-universities-20270101/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2027-01-01T02:00:00Z"
-    },
-    {
-      "headline": "Adriaan Basson | 10 questions that will shape 2027",
-      "link": "https://www.news24.com/opinions/columnists/adriaan-basson-10-questions-that-will-shape-2027-20270101/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2027-01-01T02:00:00Z"
-    },
-    {
       "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
       "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
       "category": "sport",
@@ -432,6 +440,36 @@
         "News24"
       ],
       "published_at": "2027-01-03T00:00:00+02:00"
+    },
+    {
+      "headline": "Suleiman Hartzenberg\u2019s midfield move at Sharks the reset his career needed",
+      "link": "https://www.news24.com/sport/rugby/urc/suleiman-hartzenbergs-midfield-move-at-sharks-the-reset-his-career-needed-20270102/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-02T00:00:00+02:00"
+    },
+    {
+      "headline": "Pollard at 10 a concern for Stormers in sold-out derby: \u2018He\u2019s excellent at game management\u2019",
+      "link": "https://www.news24.com/sport/rugby/urc/pollard-at-10-a-concern-for-stormers-in-sold-out-derby-hes-excellent-at-game-management-20270101/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-01T15:24:14.146Z"
+    },
+    {
+      "headline": "How much spin is enough for the Proteas?",
+      "link": "https://www.timeslive.co.za/sport/cricket/2027-01-01-how-much-spin-is-enough-for-the-proteas/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2027-01-01T16:59:11+02:00"
     },
     {
       "headline": "Teenager JJ Gabriel joins Real Madrid after Manchester United exit\u200b",
@@ -454,8 +492,8 @@
       "published_at": "2027-01-01T09:49:43+02:00"
     },
     {
-      "headline": "LIVE | Premier League - Manchester United v Sunderland",
-      "link": "https://www.news24.com/test/live-champions-league-manchester-united-v-rb-leipzig-20261207-1156",
+      "headline": "LIVE | Premier League - Fulham v Arsenal",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-brentford-v-arsenal-20261202-0887",
       "category": "politics",
       "community": false,
       "sources": [
@@ -465,15 +503,26 @@
       "published_at": "2026-12-30T00:00:00+02:00"
     },
     {
-      "headline": "LIVE | Premier League - Fulham v Arsenal",
-      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-tottenham-hotspur-v-arsenal-20261206-0681",
+      "headline": "LIVE | Premier League - Everton v Manchester City",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/man-city-appeal-ruling-set-for-2027-as-premier-league-releases-full-judgement-20261207-0300",
       "category": "politics",
       "community": false,
       "sources": [
         "Sport24",
         "News24"
       ],
-      "published_at": "2026-12-30T00:00:00+02:00"
+      "published_at": "2026-12-29T00:00:00+02:00"
+    },
+    {
+      "headline": "SA condemns US strikes on Cuba as act of aggression",
+      "link": "https://www.timeslive.co.za/news/south-africa/2026-12-28-sa-condemns-us-strikes-on-cuba-as-act-of-aggression/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-28T20:12:33+02:00"
     },
     {
       "headline": "Hangwani Maumela loses bid to stop sale of R10m Ferrari",
@@ -487,17 +536,6 @@
       "published_at": "2026-12-28T14:54:38+02:00"
     },
     {
-      "headline": "LIVE | Premier League - Coventry City v Chelsea",
-      "link": "https://www.news24.com/sport/soccer/english-premier-league/man-city-appeal-ruling-set-for-2027-as-premier-league-releases-full-judgement-20261207-0300",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Sport24",
-        "News24"
-      ],
-      "published_at": "2026-12-27T00:00:00+02:00"
-    },
-    {
       "headline": "Shot after exposing corruption, Kingsol Chabalala returns to clean up Emfuleni",
       "link": "https://www.dailymaverick.co.za/article/2026-12-23-shot-after-exposing-corruption-kingsol-chabalala-returns-to-clean-up-emfuleni/",
       "category": "crime",
@@ -507,50 +545,6 @@
         "News24"
       ],
       "published_at": "2026-12-23T19:45+02:00"
-    },
-    {
-      "headline": "Madlanga Commission \u2014 an exercise in public accountability and transparency",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-23-madlanga-commission-an-exercise-in-public-accountability-and-transparency/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-23T19:35+02:00"
-    },
-    {
-      "headline": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-23-clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-23T09:05+02:00"
-    },
-    {
-      "headline": "Judgment expected regarding Brown Mogotsi's bail bid",
-      "link": "https://www.ewn.co.za/2026/12/23/judgment-expected-regarding-brown-mogotsis-bail-bid",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24"
-      ],
-      "published_at": "2026-12-23T00:00:00+02:00"
-    },
-    {
-      "headline": "World leaders push back against Trump over SA\u2019s G20 summit exclusion",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-15-world-leaders-push-back-against-trump-over-sas-g20-summit-exclusion/",
-      "category": "world",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "Fin24"
-      ],
-      "published_at": "2026-12-15T20:56+02:00"
     }
   ]
 }
