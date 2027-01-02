@@ -1,8 +1,20 @@
 {
-  "generated_at": "2027-01-02T06:15:25.574184+02:00",
-  "sa_count": 357,
-  "hero_headline": "Two killed in Soweto building collapse",
+  "generated_at": "2027-01-02T10:15:25.334870+02:00",
+  "sa_count": 353,
+  "hero_headline": "England ponder changes for series-deciding third Test against Proteas",
   "sa_top": [
+    {
+      "headline": "England ponder changes for series-deciding third Test against Proteas",
+      "link": "https://www.ewn.co.za/2026/12/17/bavuma-returns-as-proteas-prepare-for-england-test-series",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-31T16:07:24+02:00"
+    },
     {
       "headline": "Two killed in Soweto building collapse",
       "link": "https://www.ewn.co.za/2026/12/15/at-least-19-killed-in-east-dr-congo-building-collapse",
@@ -16,16 +28,17 @@
       "published_at": "2026-12-31T09:04:01+02:00"
     },
     {
-      "headline": "England ponder changes for series-deciding third Test against Proteas",
-      "link": "https://www.ewn.co.za/2026/12/17/bavuma-returns-as-proteas-prepare-for-england-test-series",
+      "headline": "LIVE | Carling Black Label Knockout Cup Final: Orlando Pirates v Kaizer Chiefs",
+      "link": "https://www.ewn.co.za/2026/12/12/orlando-pirates-retain-carling-knockout-cup-after-3-1-soweto-derby-victory-over-kaizer-chiefs",
       "category": "sport",
       "community": false,
       "sources": [
         "EWN",
-        "TimesLIVE",
+        "Daily Maverick",
+        "Diamond Fields Advertiser",
         "News24"
       ],
-      "published_at": "2026-12-31T16:07:24+02:00"
+      "published_at": "2026-12-12T11:42:56.808Z"
     },
     {
       "headline": "Woman found dead at Table Mountain\u2019s Platteklip Gorge after New Year\u2019s Eve fall",
@@ -50,51 +63,24 @@
       "published_at": "2027-01-01T19:03:08+02:00"
     },
     {
-      "headline": "BIG READ | Can academy graduates drive Pirates and Chiefs to glory in Soweto derby Carling Knockout final?",
-      "link": "https://www.ewn.co.za/2026/12/12/orlando-pirates-retain-carling-knockout-cup-after-3-1-soweto-derby-victory-over-kaizer-chiefs",
-      "category": "sport",
+      "headline": "Two arrested after Winterveld tavern shooting; one linked to rape case",
+      "link": "https://www.timeslive.co.za/news/south-africa/2027-01-02-two-arrested-after-winterveld-tavern-shooting-one-linked-to-rape-case/",
+      "category": "crime",
       "community": false,
       "sources": [
-        "EWN",
-        "Daily Maverick",
-        "Diamond Fields Advertiser",
-        "News24"
-      ],
-      "published_at": "2026-12-12T09:16:03.962Z"
-    },
-    {
-      "headline": "Proteas Women clinch T20 series against India after impressive seven-wicket victory",
-      "link": "https://www.ewn.co.za/2026/12/31/proteas-women-clinch-t20-series-against-india-after-impressive-seven-wicket-victory",
-      "category": "sport",
-      "community": false,
-      "sources": [
-        "EWN",
-        "News24",
         "TimesLIVE"
       ],
-      "published_at": "2026-12-31T00:00:00+02:00"
+      "published_at": "2027-01-02T10:11:15+02:00"
     },
     {
-      "headline": "King Misuzulu\u2019s first wife dies days after the death of his brother",
-      "link": "https://www.timeslive.co.za/news/south-africa/2027-01-01-king-misuzulus-first-wife-dies-days-after-the-death-of-his-brother/",
+      "headline": "Godongwana backs independent grid to lower costs of electricity",
+      "link": "https://www.timeslive.co.za/news/2027-01-02-godongwana-backs-independent-grid-to-lower-costs-of-electricity/",
       "category": "news",
       "community": false,
       "sources": [
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2027-01-01T13:28:44+02:00"
-    },
-    {
-      "headline": "Under Investigation: Brown Mogotsi to face Pretoria court in March",
-      "link": "https://www.ewn.co.za/2027/01/01/under-investigation-brown-mogotsi-to-face-pretoria-court-in-march",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "EWN",
         "TimesLIVE"
       ],
-      "published_at": "2027-01-01T00:00:00+02:00"
+      "published_at": "2027-01-02T07:16:21+02:00"
     },
     {
       "headline": "Six years of red flags: Ramaphosa orders SIU to investigate R370 SRD grants",
@@ -115,16 +101,6 @@
         "News24"
       ],
       "published_at": "2027-01-02T02:00:00Z"
-    },
-    {
-      "headline": "Queen Ntokozo kaMayisela\u2019s \u2018enduring legacy\u2019 hailed as tributes pour in",
-      "link": "https://www.news24.com/southafrica/news/queen-ntokozo-kamayiselas-enduring-legacy-hailed-as-tributes-pour-in-20270101/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "News24"
-      ],
-      "published_at": "2027-01-01T16:54:17.327Z"
     },
     {
       "headline": "Klopse clash: Rival Tweede Nuwe Jaar parades head for showdown with City of Cape Town",
@@ -151,6 +127,18 @@
       "published_at": "2026-12-23T14:02:42+02:00"
     },
     {
+      "headline": "Special official funeral service for renowned poet, liberation struggle veteran Wally Serote",
+      "link": "https://www.ewn.co.za/2026/12/22/special-official-funeral-service-for-renowned-poet-liberation-struggle-veteran-wally-serote",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-22T00:00:00+02:00"
+    },
+    {
       "headline": "Mabuyane reshuffles Eastern Cape cabinet as ANC acknowledges service delivery failures",
       "link": "https://www.ewn.co.za/2026/12/21/mabuyane-shakes-up-eastern-cape-cabinet-to-tackle-persistent-service-delivery-woes",
       "category": "politics",
@@ -161,18 +149,6 @@
         "News24"
       ],
       "published_at": "2026-12-21T20:30:15+02:00"
-    },
-    {
-      "headline": "LIVE | Premier League: Liverpool v Tottenham Hotspur",
-      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-tottenham-hotspur-v-arsenal-20261206-0681",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "Sport24",
-        "News24",
-        "TimesLIVE"
-      ],
-      "published_at": "2026-12-19T00:00:00+02:00"
     },
     {
       "headline": "Third time unlucky: Court rejects Fannie Nkosi\u2019s latest bid for bail",
@@ -187,28 +163,16 @@
       "published_at": "2026-12-18T00:00:00+02:00"
     },
     {
-      "headline": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
-      "link": "https://www.ewn.co.za/2026/12/15/anc-mourns-death-of-anti-apartheid-stalwart-and-poet-dr-mongane-wally-serote",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "EWN",
-        "TimesLIVE",
-        "News24"
-      ],
-      "published_at": "2026-12-15T13:58:05+02:00"
-    },
-    {
-      "headline": "Pakistan PM sends condolences after militants killed two South Africans",
-      "link": "https://www.ewn.co.za/2026/12/06/two-south-africans-killed-in-terror-attack-on-pakistans-reko-diq-mining-project",
+      "headline": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-concourt-rules-parts-of-sexual-offences-act-unconstitutional-in-landmark-rape-laws-case/",
       "category": "crime",
       "community": false,
       "sources": [
+        "Daily Maverick",
         "EWN",
-        "TimesLIVE",
         "News24"
       ],
-      "published_at": "2026-12-08T11:54:25+02:00"
+      "published_at": "2026-12-15T17:10+02:00"
     },
     {
       "headline": "Tesla, SpaceX call off merger talks over valuation deadlock",
@@ -223,18 +187,6 @@
       "published_at": "2026-12-07T14:53:19+02:00"
     },
     {
-      "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/",
-      "category": "business",
-      "community": false,
-      "sources": [
-        "Daily Maverick",
-        "Fin24",
-        "News24"
-      ],
-      "published_at": "2026-12-07T10:59:04+02:00"
-    },
-    {
       "headline": "\u2018Bittersweet\u2019 for Blitzboks after Cape Town Sevens final disaster",
       "link": "https://dfa.co.za/sport/2026-12-04-blitzboks-need-consistency-to-defend-cape-town-sevens-title/",
       "category": "news",
@@ -247,15 +199,16 @@
       "published_at": "2026-12-06T19:52:13+02:00"
     },
     {
-      "headline": "Experts toil over festive season to identify bodies linked to WC funeral parlour fraud",
-      "link": "https://www.ewn.co.za/2026/12/31/experts-toil-over-festive-season-to-identify-bodies-linked-to-wc-funeral-parlour-fraud",
-      "category": "crime",
+      "headline": "Two South Africans executed by captors after attack on Pakistan mine",
+      "link": "https://www.ewn.co.za/2026/12/06/two-south-africans-killed-in-terror-attack-on-pakistans-reko-diq-mining-project",
+      "category": "news",
       "community": false,
       "sources": [
         "EWN",
+        "TimesLIVE",
         "News24"
       ],
-      "published_at": "2026-12-31T00:00:00+02:00"
+      "published_at": "2026-12-06T14:54:27+02:00"
     },
     {
       "headline": "\u2018We love Xolani\u2019: Tembisa residents embrace their new drug-busting councillor",
@@ -308,6 +261,16 @@
       "published_at": "2027-01-02T00:00:00+02:00"
     },
     {
+      "headline": "Real Madrid, CAF, Safa, PSL express condolences after Arthur Sales\u2019 death",
+      "link": "https://www.timeslive.co.za/sport/soccer/2027-01-02-real-madrid-caf-safa-psl-express-condolences-following-arthur-sales-untimely-death/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2027-01-02T09:08:38+02:00"
+    },
+    {
       "headline": "The Newlands spin route: It counts for little if Proteas don\u2019t get runs on the board",
       "link": "https://www.news24.com/sport/cricket/proteas/the-newlands-spin-route-it-counts-for-little-if-proteas-dont-get-runs-on-the-board-20270102/",
       "category": "sport",
@@ -330,6 +293,18 @@
       "published_at": "2026-12-30T00:00:00+02:00"
     },
     {
+      "headline": "Key facts about Sundowns\u2019 opponents PSG ahead of Intercontinental final",
+      "link": "https://www.ewn.co.za/2026/12/15/williams-sundowns-have-earned-their-right-to-face-psg-in-historic-intercontinental-cup-final",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "TimesLIVE",
+        "News24"
+      ],
+      "published_at": "2026-12-16T12:30:00+02:00"
+    },
+    {
       "headline": "GREG BECKER | How I spent 10 hours at wet Newlands buying Test cricket tickets",
       "link": "https://www.dailymaverick.co.za/article/2026-12-06-promise-of-more-tickets-for-newlands-test-after-public-outcry/",
       "category": "sport",
@@ -342,6 +317,27 @@
       "published_at": "2026-12-14T11:48:58+02:00"
     },
     {
+      "headline": "Proteas Women clinch T20 series against India after impressive seven-wicket victory",
+      "link": "https://www.ewn.co.za/2026/12/31/proteas-women-clinch-t20-series-against-india-after-impressive-seven-wicket-victory",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "EWN",
+        "News24"
+      ],
+      "published_at": "2026-12-31T00:00:00+02:00"
+    },
+    {
+      "headline": "Queen Ntokozo kaMayisela\u2019s \u2018enduring legacy\u2019 hailed as tributes pour in",
+      "link": "https://www.news24.com/southafrica/news/queen-ntokozo-kamayiselas-enduring-legacy-hailed-as-tributes-pour-in-20270101/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-01T16:54:17.327Z"
+    },
+    {
       "headline": "Gold suffers its worst year since 2013 - but what does the new year hold?",
       "link": "https://www.news24.com/business/markets/commodities/gold-suffers-its-worst-year-since-2013-but-what-does-the-new-year-hold-20270101/",
       "category": "business",
@@ -350,6 +346,16 @@
         "News24"
       ],
       "published_at": "2027-01-01T13:52:53.372Z"
+    },
+    {
+      "headline": "King Misuzulu\u2019s first wife dies days after the death of his brother",
+      "link": "https://www.timeslive.co.za/news/south-africa/2027-01-01-king-misuzulus-first-wife-dies-days-after-the-death-of-his-brother/",
+      "category": "news",
+      "community": false,
+      "sources": [
+        "TimesLIVE"
+      ],
+      "published_at": "2027-01-01T13:28:44+02:00"
     },
     {
       "headline": "Eastern Cape private farmer donates his land as refuge for endangered Amatola toad",
@@ -402,36 +408,6 @@
       "published_at": "2027-01-01T10:29:32+02:00"
     },
     {
-      "headline": "Father who saved three girls from drowning dies in rip current",
-      "link": "https://www.timeslive.co.za/news/south-africa/2027-01-01-father-who-saved-three-girls-from-drowning-dies-in-rip-current/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2027-01-01T10:11:10+02:00"
-    },
-    {
-      "headline": "Mashaba seeks disaster declaration for blast-hit Dobsonville",
-      "link": "https://www.timeslive.co.za/news/south-africa/2027-01-01-mashaba-seeks-disaster-declaration-for-blast-hit-dobsonville/",
-      "category": "news",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2027-01-01T09:27:09+02:00"
-    },
-    {
-      "headline": "Ramaphosa urges South Africans to enter 2027 with confidence",
-      "link": "https://www.timeslive.co.za/news/2027-01-01-ramaphosa-urges-south-africans-to-enter-2027-with-confidence/",
-      "category": "politics",
-      "community": false,
-      "sources": [
-        "TimesLIVE"
-      ],
-      "published_at": "2027-01-01T09:09:52+02:00"
-    },
-    {
       "headline": "From Star Wars to the Springboks: The blockbuster events set to make 2027 unforgettable",
       "link": "https://www.news24.com/life/lifestyle-trends/from-star-wars-to-the-springboks-the-blockbuster-events-set-to-make-2027-unforgettable-20270103/",
       "category": "sport",
@@ -444,6 +420,16 @@
     {
       "headline": "Suleiman Hartzenberg\u2019s midfield move at Sharks the reset his career needed",
       "link": "https://www.news24.com/sport/rugby/urc/suleiman-hartzenbergs-midfield-move-at-sharks-the-reset-his-career-needed-20270102/",
+      "category": "sport",
+      "community": false,
+      "sources": [
+        "News24"
+      ],
+      "published_at": "2027-01-02T00:00:00+02:00"
+    },
+    {
+      "headline": "\u2018I Play Rocky\u2019: How Anthony Ippolito transformed into Sylvester Stallone by boxing in his grandma\u2019s cellar",
+      "link": "https://www.news24.com/life/arts-and-entertainment/celebrities/i-play-rocky-how-anthony-ippolito-transformed-into-sylvester-stallone-by-boxing-in-his-grandmas-cellar-20270102/",
       "category": "sport",
       "community": false,
       "sources": [
@@ -482,18 +468,19 @@
       "published_at": "2027-01-01T13:22:00+02:00"
     },
     {
-      "headline": "Pietersen wants focus on improvement as Sharks look to rebound against Lions",
-      "link": "https://www.timeslive.co.za/sport/rugby/2027-01-01-pietersen-wants-focus-on-improvement-as-sharks-look-to-rebound-against-lions/",
-      "category": "sport",
+      "headline": "LIVE | Premier League - Aston Villa v Liverpool",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-aston-villa-v-liverpool-20261230/",
+      "category": "politics",
       "community": false,
       "sources": [
+        "News24",
         "TimesLIVE"
       ],
-      "published_at": "2027-01-01T09:49:43+02:00"
+      "published_at": "2026-12-30T00:00:00+02:00"
     },
     {
-      "headline": "LIVE | Premier League - Fulham v Arsenal",
-      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-brentford-v-arsenal-20261202-0887",
+      "headline": "LIVE | Premier League - Manchester United v Sunderland",
+      "link": "https://www.news24.com/test/live-champions-league-manchester-united-v-rb-leipzig-20261207-1156",
       "category": "politics",
       "community": false,
       "sources": [
@@ -503,15 +490,15 @@
       "published_at": "2026-12-30T00:00:00+02:00"
     },
     {
-      "headline": "LIVE | Premier League - Everton v Manchester City",
-      "link": "https://www.news24.com/sport/soccer/english-premier-league/man-city-appeal-ruling-set-for-2027-as-premier-league-releases-full-judgement-20261207-0300",
+      "headline": "LIVE | Premier League - Fulham v Arsenal",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/live-premier-league-tottenham-hotspur-v-arsenal-20261206-0681",
       "category": "politics",
       "community": false,
       "sources": [
         "Sport24",
         "News24"
       ],
-      "published_at": "2026-12-29T00:00:00+02:00"
+      "published_at": "2026-12-30T00:00:00+02:00"
     },
     {
       "headline": "SA condemns US strikes on Cuba as act of aggression",
@@ -534,6 +521,17 @@
         "TimesLIVE"
       ],
       "published_at": "2026-12-28T14:54:38+02:00"
+    },
+    {
+      "headline": "LIVE | Premier League - Coventry City v Chelsea",
+      "link": "https://www.news24.com/sport/soccer/english-premier-league/man-city-appeal-ruling-set-for-2027-as-premier-league-releases-full-judgement-20261207-0300",
+      "category": "politics",
+      "community": false,
+      "sources": [
+        "Sport24",
+        "News24"
+      ],
+      "published_at": "2026-12-27T00:00:00+02:00"
     },
     {
       "headline": "Shot after exposing corruption, Kingsol Chabalala returns to clean up Emfuleni",
